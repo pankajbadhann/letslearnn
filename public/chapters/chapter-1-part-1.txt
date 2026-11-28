@@ -1,0 +1,141 @@
+Chapter: Assignment - Banking Fundamentals DRA Exam
+
+Q1. Which among the Acts given defines the term “Banking”?
+A) The Reserve bank of India Act 1934
+B) The Banking Regulation Act 1949
+C) The Negotiable Instrument Act 1881
+D) The Bankers’ Book Evidence Act 1891
+Answer: B
+
+Q2. Which one among the following is not the feature of Banking?
+A) Dealing in money
+B) Accepting Deposits
+C) Escrow services
+D) Regulatory functions
+Answer: D
+
+Q3. The major functions of the Banks include
+A) Accepting Deposits / Lending loans
+B) Creating credit /money
+C) Both (A) and (B) above
+D) Only (A) above
+Answer: C
+
+Q4. What are the four main components of the Indian Financial System?
+A) Assets / Liabilities/ Receipts /Payments
+B) Financial Institutions/ Financial Assets/ Financial Services/Financial Markets
+C) RBI/ SEBI/IRDAI/PFRDA
+D) GoI/ Finance Ministry/ RBI/ NITI Aayog
+Answer: B
+
+Q5. Which one of the statements is more appropriate as regards Reserve Bank of India (RBI)?
+A) Central Banking Authority
+B) Banker to the Government
+C) Lender of Last Resort
+D) Development Bank
+Answer: A
+
+Q6. The Regulatory Authority for “Capital Market” is
+A) Reserve Bank of India (RBI)
+B) Securities and Exchange Board of India (SEBI)
+C) Insurance Regulatory and Development Authority of India (IRDAI)
+D) Pension Funds Regulatory and Development Authority of India (PFRDA)
+Answer: B
+
+Q7. Investment Bankers are also termed as
+A) Equity and Debt raisers
+B) Merchant Bankers
+C) Brokers
+D) Foreign Institutional Investors (FIIs)
+Answer: B
+
+Q8. RBI’s Monetary Policy is a set of policies announced to
+A) Control the overall money supply of the Nation
+B) Managing inflation and achieve economic growth
+C) Both (A) and (B)
+D) forecast the Govt. budgetary provisions for Nation
+Answer: C
+
+Q9. Which one out of the following is not a Commercial Bank?
+A) State Bank of India
+B) HDFC
+C) NABARD
+D) Indian Bank
+Answer: C
+
+Q10. Which one out of the following statements is not applicable to Public Sector Banks?
+A) They are owned by Government of India
+B) Majority of the PSUs is listed in the stock market
+C) They come under the category of Commercial Banks
+D) They do Currency Management
+Answer: B
+
+Q11. Which one out of the following is applicable to Payment Banks?
+A) They cannot accept deposits of more than Rs.2 lakhs
+B) They are allowed to provide only demand deposits
+C) They can accept Term deposits with certain restrictions
+D) Both (A) and (B)
+Answer: D
+
+Q12. Regional Rural Banks are jointly owned by Government of India, Local State Government and the Sponsoring Commercial Bank. Their respective shareholding stakes are:
+A) Government of India (15%) / Local State Government (50%) / Sponsoring Bank (35%)
+B) Government of India (50 %) /Local State Government (15 %) /Sponsoring Bank (35%)
+C) Government of India (15%) / Local State Government (35%) / Sponsoring Bank (50%)
+D) Government of India (50%) / Local State Government (35%) / Sponsoring Bank (15%)
+Answer: B
+
+Q13. The regulatory authority for Cooperative Banks comprise
+A) Only RBI
+B) Only NABARD
+C) Both RBI and NABARD on a shared arrangement basis
+D) Local State Government
+Answer: C
+
+Q14. Which one out of the following is a non-traditional function of Banks?
+A) Acceptance of deposits
+B) Lending Loans and advances
+C) Paying Insurance Premium and Utility Bills
+D) Offering Remittance Services
+Answer: C
+
+Q15. Small Finance Banks should
+A) Extend minimum of 75% of its Adjusted Net Bank Credit (ANBC) to Priority Sector
+B) Extend loans to small borrowers at least 50% of which should constitute loans upto Rs.25 lakhs
+C) Both (A) and (B)
+D) Extend all serves like that of a Commercial Bank without any restrictions
+Answer: C
+
+Q16. Which among the following is the regulatory body responsible for regulation of the Indian Banking System?
+A) RBI
+B) SEBI
+C) Government of India
+D) IRDAI
+Answer: A
+
+Q17. A bank with restricted or limited functions is known as
+A) Payment Banks
+B) Small Finance Banks
+C) Private Sector Banks
+D) Public Sector Banks
+Answer: A
+
+Q18. Which among the following, is not the joint owner of RRBs?
+A) Government of India
+B) RBI
+C) Sponsoring Bank
+D) State Government
+Answer: B
+
+Q19. The offering of service by Banks through designated App is known as
+A) Tele-Banking
+B) Branch Banking
+C) Internet Banking
+D) Mobile Banking
+Answer: D
+
+Q20. The savings account with simplified KYC and does not prescribe minimum balance is known as
+A) Bronze Savings Bank deposit account
+B) Common Savings Bank deposit account
+C) Basic Savings Bank Deposit Account
+D) Gold Savings Bank Deposit Account
+Answer: C

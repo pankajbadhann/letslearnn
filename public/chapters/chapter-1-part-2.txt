@@ -1,0 +1,141 @@
+Chapter: Assignment - Banking Fundamentals DRA Exam
+
+Q1. The Regulator for controlling the shares, stock exchanges is
+A) NSDL
+B) NSE
+C) RBI
+D) SEBI
+Answer: D
+
+Q2. Debt and cash management for Central and State Governments is one of the functions of
+A) NSDL
+B) DFS
+C) RBI
+D) SEBI
+Answer: C
+
+Q3. Which one of the following is the Regulator for NBFCs?
+A) SEBI
+B) PFRDA
+C) RBI
+D) SEBI
+Answer: C
+
+Q4. Which one of the following is the Authority to formulate and implement Monetary and Credit Policies in the country?
+A) Government of India
+B) RBI
+C) Parliament
+D) State Assembly
+Answer: B
+
+Q5. Small Finance Banks are required to lend at least 50% of its loan portfolio to small borrowers with credit limits upto what amount?
+A) Rs.10 lakh
+B) Rs.25 lakh
+C) Rs.50 lakh
+D) Rs.100 lakh
+Answer: B
+
+Q6. Registration and Management activities of Urban Co-operative Banks are managed by whom?
+A) RBI
+B) State Government
+C) Registrar of Cooperative Societies
+D) Lead Banker of the district
+Answer: C
+
+Q7. What is the nature of risk when a bank is unable to meet its payment obligations on time
+A) Default risk
+B) Liquidity risk
+C) Market risk
+D) Operational risk
+Answer: B
+
+Q8. Which one of the following is not a main component of the Indian Financial System?
+A) Financial Institutions
+B) Financial Assets
+C) Financial Inclusion
+D) Financial Services
+Answer: C
+
+Q9. Which one of the following is not regulated by SEBI?
+A) Stock market
+B) Mutual Funds
+C) Insurance business
+D) Merchant bankers
+Answer: C
+
+Q10. What is the percentage of shareholding of a Sponsor Bank in the RRB sponsored by it?
+A) 100%
+B) 35%
+C) 65%
+D) 15%
+Answer: B
+
+Q11. What is the type of risk called when an employee of a bank fraudulently withdraws money from a customer's account?
+A) Fraud risk
+B) Market risk
+C) Operational risk
+D) Money at risk
+Answer: C
+
+Q12. What are the objectives of Monetary Policy?
+A) To control money supply
+B) Manage inflation
+C) Achieve economic growth
+D) All the above
+Answer: D
+
+Q13. All the banking activities of Co-operative banks are regulated by whom?
+A) RBI
+B) NABARD
+C) NHB
+D) NABARD and RBI
+Answer: A
+
+Q14. As regards Nationalised Banks in India, which of the following statements are true?
+A) The entire shareholding of nationalized banks is held by Government of India
+B) The G O I is holding shares to the extent of controlling interest namely 26% shares of nationalized banks
+C) The G O I holds majority (more than 51%) shares in Nationalized banks
+D) The Central Government and RBI are together holding the majority shares of Nationalised banks
+Answer: C
+
+Q15. Choose the Bank that is not a Payment bank from below -:
+A) Airtel Payments Bank
+B) India Post Payments Bank Ltd
+C) Jio Payments Bank
+D) Canara Bank
+Answer: D
+
+Q16. Which activities can be performed through ATM's ?
+A) Withdrawal of cash and mini statement
+B) Transfer funds and pay credit card bills
+C) Deposit cash and make balance inquiry
+D) All of the above
+Answer: D
+
+Q17. Risk Management in banking involves analysing and managing below risks-:
+A) Liquidity risk
+B) Market risk
+C) Credit/Default risk & Operational risk
+D) All of the above
+Answer: D
+
+Q18. Customer retention, satisfaction, brand reputation can be summarized as a result of which recent trend of banking?
+A) Financial inclusion
+B) Income recognition and Asset classification
+C) Customer service
+D) Risk Management
+Answer: C
+
+Q19. How can we focus on enabling customer satisfaction in Banking?
+A) Effective complaint resolution
+B) Personalisation of products to suit customer's needs
+C) Staying compliant to industry regulations
+D) All of the above
+Answer: D
+
+Q20. Shadow banking means-:
+A) Following a particular bank's services
+B) Term used to describe bank like activities that take place outside banking sector
+C) Collaborating with other banks to carry out services
+D) None of the above
+Answer: B

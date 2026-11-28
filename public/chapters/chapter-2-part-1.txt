@@ -1,0 +1,141 @@
+Chapter: Assignment - Banking Fundamentals DRA Exam
+
+Q1. Customer of bank could be
+A) A Real person
+B) A Legal entity
+C) Both (A) and (B)
+D) A person whose credit worthiness for banking activities is beyond doubt
+Answer: C
+
+Q2. The customer relationship starts when he/she
+A) Visits and talks to the Branch Manager of the Bank
+B) Receives account opening form from the Branch of the Bank
+C) Opens an account, maintains the same by doing banking activity
+D) Has been introduced to the Branch Manager by an existing customer
+Answer: C
+
+Q3. Which one among the given statements is not correct?
+A) A minor can open an account with the Bank along with a guardian
+B) An individual can open account – one in his name and another as “Sole Proprietor of a Firm in his name”
+C) More than one individual can open accounts jointly
+D) An illiterate person or a Blind person cannot open an account with the Bank
+Answer: D
+
+Q4. Joint accounts can be operated by
+A) Either or Survivor
+B) Former or Survivor
+C) Both jointly or survivor
+D) Any of the above mode as per operational instructions given in the account opening form by the account holders
+Answer: D
+
+Q5. As regards bank accounts opened in the name of a “Minor”, which one out of the given statements is not correct?
+A) Minors above the age of 10 years but below 18 years can operate the savings account independently
+B) On attaining majority the erstwhile Minor should confirm the balance in his/her account
+C) Minor is permitted to execute the bank agreement documents independently
+D) Additional banking facilities such as ATM/Debit card/Internet Banking are allowed in Minors account with certain precautions
+Answer: C
+
+Q6. As regards accounts opened for Blind persons, choose any of the given statements which is more relevant
+A) Joint account can be opened with a close relative and the account opening form is stamped as “Blind Person”
+B) Cash receipts should be made in the presence of witness preferably a Bank customer
+C) For withdrawal of the amount the account holder need not come personally
+D) Both (A) and (B)
+Answer: D
+
+Q7. As regards “Partnership Firm” the number of Partners is
+A) Minimum two and maximum 7
+B) Minimum two and maximum 20
+C) Minimum two and maximum 50 as prescribed by Central Government and 100 as per Section 464 of Companies Act
+D) Minimum two and no cap on maximum
+Answer: C
+
+Q8. Which one out of the following statements is not applicable to Limited Liability Partnership (LLP)?
+A) Partners have the right to manage the business directly
+B) The provisions of Indian Partnership Act 1932 is applicable to LLP
+C) LLP should have minimum 2 Partners – out of whom one should be a resident of India
+D) Registrar of Companies (RoC) shall be having the authority over the incorporation of LLP
+Answer: B
+
+Q9. A Public Company is formed with a minimum of ----- persons and maximum of -----persons
+A) 2 and 100 respectively for minimum and maximum number of persons
+B) 2 and 200 respectively for minimum and maximum number of persons
+C) 2 and no cap respectively for minimum and maximum number of persons
+D) 2 and 50 respectively for minimum and maximum number of persons
+Answer: No correct option (Public Company requires a minimum of 7 members and has no maximum limit)
+
+Q10. As regards “One Person Company (OPC)” which one out of the given features is not applicable?
+A) OPC is one type of company which has only one person as member who is distinct from its owner
+B) OPC is a hybrid of “Sole Proprietorship” concern
+C) Non Resident Indian is not allowed to incorporate OPC
+D) OPC has only one share holder
+Answer: C
+
+Q11. When a Bank extend a loan to its customer, the relationship between the customer and the Bank is
+A) Creditor and Debtor
+B) Debtor and Creditor
+C) Agent and Principal
+D) Beneficiary and Trustee
+Answer: B
+
+Q12. The relationship between the Bank and the Customer when the transaction involved is “Collection of Bills/Cheques/ Standing Instruction”?
+A) Debtor and Creditor
+B) Trustee and Beneficiary
+C) Agent and Principal
+D) Assignee and Assignor
+Answer: C
+
+Q13. Under which situation a Banker is not justified in making disclosure of data/information related to its customer?
+A) When the disclosures are done as permitted by Law
+B) When the disclosures are made under expressed or implied consent of the customer
+C) When the disclosures are made in the Bank’s interest
+D) When the press/ Social media persons call for certain details of the customer to make public
+Answer: D
+
+Q14. The Right of the Banker to combine two or more accounts having debit and credit balance of the customer accounts is ----------
+A) Right of General Lien
+B) Right of Set-Off
+C) Right of Appropriation
+D) Right to act as per mandate
+Answer: B
+
+Q15. Differentiate Garnishee order and Attachment Order
+A) Garnishee order is issued by the Court and Attachment Order is issued by Income Tax authorities
+B) Garnishee order in single name does not apply to Joint accounts while Attachment in single name applies to Joint accounts
+C) Both (A) and (B)
+D) Garnishee order shall have the priority treatment over the Attachment order since it
+Answer: C
+
+Q16. Who among the following could not be a customer of a Bank?
+A) A Society
+B) Person with unsound mind
+C) Joint Stock Company
+D) A Partnership Firm
+Answer: B
+
+Q17. Which type of customer, from the following types is not capable of entering into a valid contract with Banks?
+A) Partnership concern
+B) Proprietorship concern
+C) Minors
+D) Illiterate persons
+Answer: C
+
+Q18. If all the partners have to sign for operating the Bank account, then the account operation is known as
+A) Anyone or Survivor
+B) Former or Survivor
+C) Either or Survivor
+D) Joint operation
+Answer: D
+
+Q19. Minors above which age are permitted to open and operate Savings Bank accounts independently on KYC compliance?
+A) 18 years
+B) 14 years
+C) 10 years
+D) 21 years
+Answer: C
+
+Q20. Limited Liability partnership is a
+A) A Body Corporate
+B) Unregistered Partnership
+C) Partnership with Liabilities only
+D) Partners do not share liabilities
+Answer: A

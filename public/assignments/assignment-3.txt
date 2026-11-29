@@ -95,14 +95,14 @@ A) Retail Loans
 B) Corporate Loans
 C) Loans to MSME
 D) Loans against Investment
-Answer: D
+Answer: A
 
 Question 15. The quantum of loan amount in housing loans for construction of a house is decided based on individual assessment of:
 A) Cost of housing site
 B) Cost of housing site + Cost of construction
 C) Cost of housing site + Cost of construction + Cost towards interior decoration, if needed
 D) Project cost submitted by the customer as given by the building contractor
-Answer: B
+Answer: C
 
 Question 16. How are the loans extended for car-taxis and auto-rickshaws categorised?
 A) Public Transport System
@@ -228,7 +228,7 @@ A) 48 months
 B) 54 months
 C) 60 months
 D) 36 months
-Answer: A
+Answer: C
 
 Question 34. The duration of crop loans given for sugarcane cultivation is:
 A) 18 months
@@ -298,7 +298,7 @@ A) Examination of Title to the House Site Property
 B) Examination of all material documents pertaining to the House Site Property
 C) Valuation of the House Site Property
 D) Search Report
-Answer: C
+Answer: D
 
 Question 44. Which one out of the following items/articles is not acceptable for lending against gold jewels?
 A) Gold Ornaments
@@ -340,7 +340,7 @@ A) 13 years
 B) 30 years
 C) 3 years
 D) 7 years
-Answer: B
+Answer: A
 
 Question 50. Which of the following securities could be under "Assignment" charge for bank loans?
 A) Apartments / Flats

@@ -1,0 +1,141 @@
+Chapter: Assignment - Banking Fundamentals DRA Exam
+
+Q1. The Company entity that enables sole-proprietors to be Corporates is
+A) Private Limited Company
+B) OPC
+C) Government Company
+D) LLP
+Answer: B
+
+Q2. Karta is associated with
+A) OPC
+B) LLP
+C) HUF
+D) Trust
+Answer: C
+
+Q3. Which of the following is not correct with regard to duties of a bank?
+A) Sharing the details of customers account to general public
+B) Honouring the cheques issued by customers
+C) Maintaining record of transactions
+D) Collecting cheques deposited by customers
+Answer: A
+
+Q4. In case of a loan against jewels given by a Bank, the Banker is having the relationship of
+A) Bailee
+B) Bailor
+C) Pledger
+D) Pledgee
+Answer: D
+
+Q5. Transactions done by bank based on Customers Authority is
+A) Right to act as per mandate
+B) Right of Lien
+C) Right of set-off
+D) Right of appropriation
+Answer: A
+
+Q6. Rule in Clayton Case is applicable in
+A) Current accounts
+B) Overdraft and Cash Credit accounts
+C) Savings Bank Accounts
+D) Fixed Deposit accounts
+Answer: B
+
+Q7. Which of the following authority issues Garnishee Order?
+A) Customs
+B) Sales and Excise Dept.
+C) Income Tax
+D) Court
+Answer: D
+
+Q8. In case of depositing money transaction in a Bank, the relationship between the Banker and Depositor is
+A) Agent-Principal
+B) Creditor-Debtor
+C) Debtor-Creditor
+D) Drawee-Drawer
+Answer: B
+
+Q9. If a depositor pledges his Fixed Deposit for taking a loan on it, then the relationship between banker and customer is
+A) Agent-Principal
+B) Creditor-Debtor
+C) Pledgee-Pledger
+D) Drawee-Drawer
+Answer: C
+
+Q10. Can a minor be accepted as a borrower?
+A) Yes a minor can be accepted as a borrower as he can sign negotiable instruments
+B) No since a contract with a minor is void ab initio and the bank will not be able to initiate legal proceedings against the minor for recovery of loan
+C) Yes if he is a joint borrower along with a person who is a major
+D) Minor can be a borrower for a temporary period say overdraft in his account
+Answer: B
+
+Q11. In a Partnership firm, what is the maximum number of partners allowed?
+A) 100
+B) 50
+C) 20
+D) No restriction
+Answer: B
+
+Q12. In case of a Private Limited Company what is the minimum amount of paid up capital required?
+A) Rs.10 lakh
+B) Rs.1 lakh
+C) No minimum capital prescribed
+D) None of the above
+Answer: C
+
+Q13. Which one of the following is NOT a right of a lender?
+A) Right of Lien
+B) Right of Set-off
+C) Right of misappropriation
+D) Right to act as per mandate given by the customer
+Answer: C
+
+Q14. Can Minors be allowed to open and operate savings bank accounts independently, if they so desire?
+A) A savings /fixed / recurring bank deposit account can be opened by a minor of any age
+B) Yes only Minors above the age of 10 years may be allowed to open and operate savings bank accounts independently
+C) Minors cannot be allowed to open and operate any bank account independently
+D) None of the above
+Answer: B
+
+Q15. In a Limited Liability Partnership, what is the liability of each partner?
+A) Rs.10 lakh
+B) To the extent of their contribution to the partnership
+C) Unlimited liability
+D) Joint and several liability for the total amount of default
+Answer: B
+
+Q16. Mr. Kamal has borrowed money from your NBFC. Mr. Jamal is a friend of Mr. Kamal and requests you to disclose to him the balance outstanding and overdues in the account. Which one of the statement is TRUE?
+A) The NBFC may disclose the overdues only
+B) The NBFC may disclose both the information orally
+C) Any information can be disclosed only with the consent of Mr. Kamal
+D) Even with consent of Mr. Kamal, NBFC should refuse to disclose the information
+Answer: C
+
+Q17. In case of an Income Tax Attachment order, which one statement is not true?
+A) It applies to money deposited after the receipt of the order by the bank
+B) Right to set off is not available to the banker after receipt of the order
+C) It applies to joint account also
+D) Bank cannot allow operations in the account until the full claim is settled
+Answer: A
+
+Q18. In case the mandate is ‘Former or Survivor’ and in case of death of one of the depositors can the bank allow premature closure of the deposit?
+A) No, the bank cannot allow premature closure of the deposit
+B) Premature withdrawal would require the consent of both the parties
+C) Premature withdrawal would however require the consent of the surviving depositor and the legal heirs of the deceased
+D) Yes, the bank can pre-close the deposit and pay it to the survivor as it was opened under F or S
+Answer: C
+
+Q19. In case of a LLP whether compulsory Audit of accounts is necessary?
+A) Not required
+B) Optional
+C) If the partners so insist
+D) Audit is compulsory if the contribution exceeds Rs.25 lakh or the annual turnover exceeds Rs.40 lakh
+Answer: D
+
+Q20. In case of a One-Person-Company, who can be a Nominee?
+A) Any individual can be a nominee
+B) Nomination not permitted
+C) Only a Natural Person who is an Indian citizen and resides in India can be a Nominee
+D) Any other one person company can be a nominee
+Answer: C

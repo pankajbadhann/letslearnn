@@ -1,0 +1,450 @@
+Chapter: Assignment 8 - Debt Collection, Recovery Agents & Collection Process DRA Exam
+Q1. What is debt collection?
+
+A) Process of pursuing payments of debts owed by individuals or businesses
+B) Process of compiling opinion reports
+C) Process of convincing debtors to work with you
+D) Process of establishing creditors in the market
+
+Answer: A
+
+Q2. Automated compliance software refers to:
+
+A) AI and machine learning powered systems which reduce errors
+B) Better chance of success towards processes
+C) Both A and B
+D) Automated compliance software
+
+Answer: C
+
+Q3. What is an arrangement or agreement between a financial institution and debt recovery agent?
+
+A) Allocation agreement
+B) Contract of agency
+C) Loan agreement
+D) Remittance agreement
+
+Answer: B
+
+Q4. What is included in agency contracts in terms of which the recovery agent will receive appropriate fee for the services rendered to the principal?
+
+A) Remuneration clause
+B) Collection clause
+C) Ethical clause
+D) Rental clause
+
+Answer: A
+
+Q5. What binds the principal and the agent legally?
+
+A) Proposed Recovery Agreement
+B) Proposed Agency Agreement
+C) Accepted Agency Agreement
+D) Accepted Recovery Agreement
+
+Answer: C
+
+Q6. The repossession clause incorporated in the borrower's contract must be ____ valid as per Indian Contract Act.
+
+A) Legally
+B) Officially
+C) Permanently
+D) Moderately
+
+Answer: A
+
+Q7. Debt Recovery or collection agents are employed by ___.
+
+A) Direct Selling/Marketing Agencies
+B) Debt Collection Agencies
+C) Both A and B
+D) Recruiting Agencies
+
+Answer: C
+
+Q8. Who could be the individuals that are entrusted with the job of collection by lenders?
+
+A) Collection agents
+B) Representatives of RBI (Reserve Bank of India)
+C) Insurance agents
+D) Secret agents
+
+Answer: A
+
+Q9. Being a service specialist, who is well versed with laws concerned and procedures and can adhere to compliance requirements?
+
+A) A Compliance Agency
+B) A Financial Agency
+C) An Insurance Agency
+D) A Debt Collection Agency
+
+Answer: D
+
+Q10. When a Debt Collection agency is hired, focus for the financial institution can remain on what?
+
+A) The previous settlements
+B) The core business
+C) The sales
+D) Collection agents
+
+Answer: B
+
+Q11. A ___ can be defined as a person or entity engaged by a financial institution or some other entity for the purpose of collecting specified loans.
+
+A) Special agent
+B) Debt recovery agent
+C) Both A and B
+D) Sales agent
+
+Answer: B
+
+Q12. As per the Guidelines of RBI (Reserve Bank of India), Banks should have which process in place for engagement of recovery agents?
+
+A) A settlement process
+B) A repayment process
+C) A due diligence process
+D) Both B and C
+
+Answer: C
+
+Q13. If the recovery agent is aggressive with the borrower, then the borrower can resort to:
+
+A) Filing a complaint in the police station
+B) In case of no action with police, the borrower can go to civil court
+C) Both A and B
+D) Borrower has no right to complaint
+
+Answer: C
+
+Q14. If the recovery agents forcefully recovered the amount, which case can be filed against them?
+
+A) An extortion case
+B) A theft case
+C) Both A and B
+D) A police case
+
+Answer: A
+
+Q15. The Integrated Ombudsman Scheme, 2021 applicable to Banks and NBFCs was launched by ___.
+
+A) Hon'ble Finance Minister
+B) Hon'ble Prime Minister
+C) RBI (Reserve Bank of India)
+D) IIBF (Indian Institute of Banking & Finance)
+
+Answer: B
+
+Q16. Which scheme defines 'deficiency in service' as the ground for filing a complaint, with a specified list of exclusions?
+
+A) Public Provident Fund Scheme
+B) Kisan Credit Card Scheme
+C) The Integrated Ombudsman Scheme
+D) Grievance Mechanism Scheme
+
+Answer: C
+
+Q17. Companies can use machine learning and artificial intelligence specifically for ___.
+
+A) Receivables management
+B) Personnel management
+C) Infrastructure management
+D) Both A and B
+
+Answer: A
+
+Q18. Collecting dues/receivables is the core function of __________.
+
+A) Debt recovery agents
+B) Customer
+C) Bankers
+D) Organisation
+
+Answer: A
+
+Q19. The laws and regulations which govern debt recovery of a bank's dues apply:
+
+A) To the bank's employees engaged in recovery process
+B) To the recovery agents engaged by the bank
+C) To the bank's employees and its recovery agents
+D) To borrowers only
+
+Answer: C
+
+Q20. When is the court's intervention required to repossess securities?
+
+A) When the security is by way of mortgage of immovable property
+B) When the creditor says
+C) When the debtor demands
+D) Court will not intervene
+
+Answer: A
+
+Q21. As per remittance of funds, amount collected must be remitted immediately or on ______ day.
+
+A) Different
+B) Next 2
+C) Same
+D) New
+
+Answer: C
+
+Q22. A debt recovery agent must take all due care to maintain the _______ of the customer's financial data.
+
+A) Privacy
+B) Duplicacy
+C) History
+D) Both A and C
+
+Answer: A
+
+Q23. In case of home loan, the details of the property mortgaged for security can be found from ___.
+
+A) The Statement of Accounts
+B) The Loan Agreement
+C) The Agency Agreement
+D) The P&L Account
+
+Answer: B
+
+Q24. Under SARFAESI Act, Bank can enforce the mortgage without the intervention of the ______.
+
+A) District
+B) Court
+C) People
+D) Judge
+
+Answer: B
+
+Q25. An important function of the ___ is to report the position and developments regarding client, if any, to the principal on a time-to-time basis.
+
+A) Lender
+B) DRA (Debt Recovery Agent)
+C) Borrower
+D) Guarantor
+
+Answer: B
+
+Q26. The specialized functions of debt recovery agencies include which of the following?
+
+A) Repossessing security and initiating legal action
+B) Tracing vanished debtors
+C) Both A and B
+D) Designing Agency Agreement
+
+Answer: C
+
+Q27. In terms of the loan agreement, and the debt collection agency agreement, the debt recovery agent is legally authorised to what?
+
+A) Collect the specified receivables from the debtors on behalf of RBI (Reserve Bank of India)
+B) Collect the specified receivables from the debtors on behalf of the principal
+C) Both A and B
+D) Collect the specified receivables from the debtors on behalf of the third party
+
+Answer: B
+
+Q28. The funds collected through cheque, draft or cash from the debtor should be sent/deposited by the agent to the lending institution:
+
+A) Altogether, at the end of the month
+B) Immediately or as per accepted periodicity and as per the agency agreement
+C) The funds should not be collected through cheque, draft or cash
+D) After completion of the loan tenure
+
+Answer: B
+
+Q29. The process of finding debtors who are not found, however are defaulters, is called?
+
+A) Tracing debtors
+B) Finding debtors
+C) Looking for debtors
+D) Tracing creditors
+
+Answer: A
+
+Q30. DRA (Debt Recovery Agent) is required to document the important developments and events in which process?
+
+A) Registration process
+B) Collection Process
+C) Allocation Process
+D) Payment Process
+
+Answer: B
+
+Q31. Under which Act, the bank can enforce the mortgage without intervention of court?
+
+A) SARFAESI Act
+B) Companies Act
+C) Contract Act
+D) Stamp Act
+
+Answer: A
+
+Q32. In case the debtor has means and assets but is unwilling to repay the loan. What can be recommended by the debt recovery agent?
+
+A) Legal Action
+B) Offering Settlement
+C) Acts of Violence
+D) Collection Action
+
+Answer: A
+
+Q33. The process in which the financial institution can repossess the asset charged to it is called?
+
+A) Tracing debtors
+B) Remitting collected funds
+C) Repossession of security
+D) Validation of security
+
+Answer: C
+
+Q34. Agent noting the amount collected from customer is part of which function of agent?
+
+A) Book keeping
+B) Tracing debtors
+C) Repossessing security
+D) Maintaining Accounts
+
+Answer: D
+
+Q35. The calls where the customer becomes abusive or threatening should be ___.
+
+A) Deleted from the tracks
+B) Appropriately documented
+C) Reported to the police
+D) Shared for legal proceedings
+
+Answer: B
+
+Q36. Any abusive conversation with the customer must be kept a record of as per which function?
+
+A) Documenting & reporting
+B) Book keeping
+C) Remittance of funds
+D) Maintaining Accounts
+
+Answer: A
+
+Q37. During a collections visit, how should the interactions between the agent and the customer be as per the creditors policy?
+
+A) Civil and Polite
+B) Casual and Polite
+C) Casual and Passive
+D) Civil and Passive
+
+Answer: A
+
+Q38. Agent should collect customer payments through which payment channels?
+
+A) Only through UPI
+B) Only Authorized payment channels
+C) Only on personal account
+D) Any payment channel suitable to the customer
+
+Answer: B
+
+Q39. What should be given before repossession of security and its realization?
+
+A) No notice should be given
+B) Reasonable notice
+C) Legal notice
+D) Legal warning
+
+Answer: B
+
+Q40. What could lead to strict action against the partner and could lead to penalty and termination of services?
+
+A) Adherence of the COC (Code of Conduct) Guidelines
+B) Non-adherence of the COC (Code of Conduct) Guidelines
+C) Both A and B
+D) Only A
+
+Answer: B
+
+Q41. Usually, the recovery agent should contact the customer at which of the following locations?
+
+A) The Agent's residence
+B) The customer's residence
+C) The customer's office/place of work
+D) Both B and C
+
+Answer: D
+
+Q42. Special care and precaution should be taken while dealing with which kind of customers?
+
+A) Female Customers
+B) Elderly Customers
+C) Both A and B
+D) Special Customers
+
+Answer: C
+
+Q43. A DRA (Debt Recovery Agent) should make collection calls to the customer using which number?
+
+A) Personal number
+B) Customer's friend's number
+C) Number advised by the lender/bank to the customer
+D) Number advised by the customer
+
+Answer: C
+
+Q44. A customer has missed their first EMI, how will an agent behave with him during a collections visit? (i) Aggressive (ii) Abusive (iii) Assertive (iv) Empathetic
+
+A) Only (i)
+B) Only (iii)
+C) Both (i) and (ii)
+D) Both (iii) and (iv)
+
+Answer: D
+
+Q45. What is the purpose of calling a customer for collections?
+
+A) To bring the customer's notice about their obligation
+B) To seek the customer's commitment to make the payment
+C) Both A and B
+D) To seek the Principal's commitment to make the payment
+
+Answer: C
+
+Q46. As per the RBI (Reserve Bank of India) Guidelines, the DRA (Debt Recovery Agent) should contact the customer at what time?
+
+A) Between 8:00 AM to 7:00 PM
+B) Between 7:00 AM to 8:00 PM
+C) Between 8:00 AM to 8:00 PM
+D) Between 7:00 AM to 7:00 PM
+
+Answer: A
+
+Q47. The DRA (Debt Recovery Agent) should give which type of information regarding their true business or organization name, the action proposed and consequences for non-payment?
+
+A) Misleading information
+B) Precise/Correct information
+C) Incorrect information
+D) Partial information
+
+Answer: B
+
+Q48. Agents should not promise or commit for any type of ___ on behalf of the bank without prior permission.
+
+A) Written communication
+B) Service related communication
+C) Both A and B
+D) Correction
+
+Answer: C
+
+Q49. At which occasions, the DRA (Debt Recovery Agent) should avoid making calls/visits to collect dues from the customers?
+
+A) Bereavement in the family
+B) Marriage in the family
+C) New Child birth in the family
+D) Flood in the area
+
+Answer: A
+
+Q50. Receivables refers to:
+
+A) Sum of money which have become due
+B) Amount that is payable on due dates
+C) Both A and B
+D) Amount payable on due dates by banks
+
+Answer: C

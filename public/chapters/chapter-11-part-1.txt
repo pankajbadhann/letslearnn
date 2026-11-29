@@ -1,0 +1,140 @@
+Chapter: Loan Recovery Methods – DRA Exam
+Question 1. What is the normal course of action initiated in respect of crop loan accounts where the repayment of loan could not be effected by the borrower due to events like drought/flood?
+A) Categorise the account as Special Mention Account
+B) Preferring Crop Insurance claim
+C) Conversion / rescheduling of existing crop loans and also extending a fresh crop loan
+D) Classifying the account as NPA
+Answer: C
+
+Question 2. What category accounts is exempted from the purview of SARFAESI Act?
+A) Loan accounts where the security offered is an Agricultural Land
+B) Government subsidy backed accounts
+C) Start up units
+D) High Value - Hi-Tech accounts
+Answer: A
+
+Question 3. What are the prescribed outstanding dues and overdues for enforcing SARFAESI Act?
+A) The outstanding dues are 2 lakh and above and overdues are more than 10% of the principal loan amount and interest thereon
+B) The outstanding dues are one lakh and above and overdues are more than 20% of the principal loan amount and interest thereon
+C) The outstanding dues are Rs.5 lakhs and above and overdues are more than 5% of the principal loan amount and interest thereon
+D) The outstanding dues are Rs.10 lakh and above and overdues are more than 1% of the principal loan amount and interest thereon
+Answer: B
+
+Question 4. Who is empowered to issue notice under the SARFAESI Act?
+A) The Branch Manager of the Bank
+B) The Zonal/Regional Head of the Bank of the respective Zone/Region of the Bank
+C) The "Authorised Officer" of the Bank designated for the purpose in the rank/cadre of Scale IV (Chief Manager) and above
+D) A person outsourced like Debt Recovery Agent exclusively for the purpose
+Answer: C
+
+Question 5. As per Section 13(2) of SARFAESI Act, how many days notice period of information has to be given to the borrower for settling the liability before proceeding with further action?
+A) 90 days
+B) 60 days
+C) 30 days
+D) No such notice time for information
+Answer: B
+
+Question 6. What is Lok Adalat?
+A) It is a committee of Bankers for discussing recovery issues
+B) It is a customer grievance redressal mechanism of Bank
+C) It is a Forum having Legal status where disputes/cases pending in the Court of Law or at pre-litigation stage are settled or compromised
+D) It is a Gram Sabha set up for discussing Bank issues
+Answer: C
+
+Question 7. What type of cases are referred to Lok Adalat?
+A) Loans upto Rs.20 lakhs which can be settled amicably between the Borrower and the Lender
+B) Loan cases wherein the borrowers' whereabouts are not known
+C) Loan cases wherein the borrower expired and no fall back security is available
+D) NPA accounts wherein the chances for normal course of recovery is not possible
+Answer: A
+
+Question 8. The recovery process which is a negotiated settlement involving certain amount of sacrifice by the Bank is termed as:
+A) Recovery through Local Recovery Act
+B) Recovery through Compromise Settlement
+C) Recovery through SARFAESI Act
+D) Recovery through Debt Recovery Agent
+Answer: B
+
+Question 9. The Compromise Settlement recovery process is a:
+A) Non-Legal remedy by the Bank
+B) Legal remedy initiated by the Bank
+C) Technical written off process by the Bank
+D) Grievance Redressal mechanism to resolve customer needs
+Answer: A
+
+Question 10. What type of loan cases given in the options do not fit into the mechanism for "One Time Settlement (OTS)"?
+A) The authority approving the settlement proposal did not sanction the loan/advance in question in his/her individual capacity
+B) The Loan cases where the probable/estimated net present value of the realisable securities is more than the settlement amount of the case in question
+C) The Loan cases wherein the provisions of SARFAESI Act could not be enforced
+D) In loan cases of Doubtful or Loss Assets where the chances of recovery are remote
+Answer: B
+
+Question 11. For what type of loan cases "Filing of Suit" becomes unavoidable?
+A) Loan cases wherein no specific security is charged to the Bank excepting the personal assets of the borrower and also the limitation period for the loan documents executed is going to expire shortly
+B) Loan accounts wherein the borrowers are identified as "Wilful Defaulters" who have adequate means to pay which are charged to the bank for loan
+C) Weaker section borrowers who have no means to pay
+D) Farm Loans which are highly affected due to Natural Calamities wherein the fall back security is only agricultural land against which SARFAESI Act could not be enforced
+Answer: A
+
+Question 12. What are Debt Recovery Tribunals (DRTs)?
+A) DRTs are quasi-judicial institutions which have been set up to speed up the process of recovery involving an amount of debt upto Rs.10 Lakhs
+B) DRTs are quasi-judicial institutions which have been set up to speed up the process of recovery involving an amount of debt upto Rs.20 Lakhs
+C) DRTs are quasi-judicial institutions which have been set up to speed up the process of recovery involving an amount of debt of Rs.20 Lakhs or more
+D) An Appellate Tribunal that can be approached by any aggrieved loan borrower for redressal
+Answer: C
+
+Question 13. Taking possession of security under SARFAESI Act, 2002 does not apply to:
+A) Individual Houses
+B) Villas
+C) Apartments
+D) Agricultural Lands
+Answer: D
+
+Question 14. As per the provisions of SARFAESI Act, 2002, possession of the property can be taken by the Bank after the expiry of the notice period of how many days?
+A) 30 days
+B) 45 days
+C) 60 days
+D) 90 days
+Answer: C
+
+Question 15. Under the forum of Lok Adalats, amicable settlement could be arrived between the borrower and lender for Loan amounts upto:
+A) ₹20 lakhs
+B) ₹10 Lakhs
+C) ₹25 lakhs
+D) ₹12.50 lakhs
+Answer: A
+
+Question 16. The principle behind the Compromise settlement in NPA from the Banker's side should be:
+A) To get the offered money from the Borrower
+B) Maximum recovery and minimum sacrifice
+C) Minimum recovery and maximum sacrifice
+D) To get back the money that is available with the borrower
+Answer: B
+
+Question 17. Under Insolvency and Bankruptcy Code (IBC), 2016 the creditor has to approach which of the following authority for recovery proceedings?
+A) RBI
+B) SEBI
+C) NCLT
+D) DRT
+Answer: C
+
+Question 18. With regard to important aspects of loan recoveries, the aspect of loan assessment in a rational manner and loan amount not to be fixed arbitrarily, is covered in which of the following?
+A) Pre-sanction formalities
+B) Adequate and timely Loan
+C) Post-sanction follow-up
+D) Follow-up of recovery
+Answer: A
+
+Question 19. Which of the following is not a natural calamity?
+A) Floods
+B) Arson
+C) Tsunami
+D) Drought
+Answer: B
+
+Question 20. For efficient loan recoveries using the help of Government officials, which mode will be fruitful?
+A) Sending reminders by Registered Post
+B) SMS
+C) Recovery Camps
+D) Tom-Tom announcements
+Answer: D

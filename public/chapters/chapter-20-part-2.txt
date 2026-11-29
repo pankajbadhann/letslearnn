@@ -1,0 +1,180 @@
+Chapter: Assignment 20.2 - Debt Recovery Agent (DRA) Exam
+Q1. Which of the following information need not be available in the sanction letter issued by NBFCs?
+
+A) Sanctioned amount
+B) Annual rate of interest
+C) Terms and conditions
+D) Name and address of the CEO
+
+Answer: D
+
+Q2. Which documents should an NBFC hand over to the borrower after loan sanction?
+
+A) Sanction letter
+B) Copy of the loan agreement
+C) Copy of all enclosures quoted in the loan agreement
+D) All of the above
+
+Answer: D
+
+Q3. If a penalty amount is imposed for the borrower's failure to comply with the terms and conditions of the loan agreement, who determines it?
+
+A) RBI
+B) Board of Directors of the NBFC
+C) Individual branches
+D) IBA
+
+Answer: B
+
+Q4. Which of the following statements is correct regarding loans disbursed by NBFCs?
+
+A) Changes in interest rates and charges shall be applicable prospectively from the date of change
+B) Changes in interest rates and charges shall be effective without any notice
+C) Changes in interest rates and charges shall apply retrospectively after giving notice
+D) NBFC has the right to change interest rates and charges at its discretion
+
+Answer: A
+
+Q5. What is the minimum Net Owned Fund (NOF) required to register as an NBFC-MFI?
+
+A) Rs. 2 crore
+B) Rs. 5 crore
+C) Rs. 50 crore
+D) Rs. 100 crore
+
+Answer: B
+
+Q6. For which type of loans should NBFCs not charge foreclosure charges/prepayment penalties?
+
+A) NBFCs shall not charge foreclosure charges/prepayment penalties on floating-rate term loans sanctioned to individual borrowers for purposes other than business
+B) All business loans to individuals
+C) All fixed-rate loans
+D) None of the above
+
+Answer: A
+
+Q7. Which of the following statements is NOT true?
+
+A) The Board of every applicable NBFC shall formulate an interest rate model considering relevant factors such as cost of funds, margin and risk premium and determine the interest rate to be charged on loans and advances
+B) The approach for gradation of risks and the rationale for charging different interest rates to different categories of borrowers should be disclosed to the borrower in the application form
+C) The approach for gradation of risks and interest rates shall also be made available on the company's website
+D) Information regarding interest rates published on the website need not be updated whenever interest rates change
+
+Answer: D
+
+Q8. In the repossession clause incorporated in the agreement/loan agreement between the borrower and NBFC, which of the following provisions need not be included?
+
+A) Notice period before taking possession
+B) Market value of the security to be repossessed
+C) Procedure for taking possession of the security
+D) Procedure for sale/auction of the asset
+
+Answer: B
+
+Q9. While lending to individuals against the collateral of gold jewellery, which of the following precautions should NBFCs NOT adopt?
+
+A) Proper procedure for valuation of the jewellery received
+B) Internal systems to verify ownership of gold jewellery
+C) Advertisements claiming loan availability within 2–3 minutes
+D) Compliance with RBI-prescribed KYC guidelines
+
+Answer: C
+
+Q10. The Fair Practices Code should be built around which of the following processes?
+
+A) Receipt and verification of applications
+B) Sanction, execution of documents and disbursement of loans
+C) Monitoring of loans during the loan period
+D) All of the above
+
+Answer: D
+
+Q11. Who should ensure that DSA/ DMA/Recovery Agents are properly trained to handle their responsibilities with care and sensitivity?
+
+A) RBI (Reserve Bank of India)
+B) NBFCs (Non-Banking Financial Companies)
+C) IIBF (Indian Institute of Banking and Finance)
+D) None of the above
+
+Answer: B
+
+Q12. In which language should all communications be sent to customers?
+
+A) English language only
+B) Hindi language only
+C) Language understood by the customer
+D) All of the above
+
+Answer: C
+
+Q13. Customers should be informed about the general terms and conditions of the loan along with relevant information affecting the customer's ______.
+
+A) Budget
+B) Principal
+C) Interest
+D) Geographical area
+
+Answer: C
+
+Q14. NBFCs should communicate all sanction terms in writing, including ______.
+
+A) Sanctioned loan amount
+B) Annual rate of interest
+C) Both (A) and (B)
+D) None of the above
+
+Answer: C
+
+Q15. Considering factors such as cost of funds, margin and risk premium, what does the Board of every NBFC determine?
+
+A) Interest to be charged on debentures
+B) Interest to be charged on loans and advances
+C) Interest to be charged to shareholders
+D) Interest to be charged to RBI
+
+Answer: B
+
+Q16. What should be made available on the company's website and published in newspapers whenever updated?
+
+A) Interest rate and approach for gradation of risks
+B) Information about mergers
+C) Changes in company leadership
+D) Lending capacity
+
+Answer: A
+
+Q17. What are the regulatory and Board guidelines on practices to be followed by companies while dealing with customers?
+
+A) Loan Guidelines
+B) Settlement Guidelines
+C) Fair Practices Codes
+D) Fire Evacuation Guidelines
+
+Answer: C
+
+Q18. What is the main purpose of using the Fair Practices Code while dealing with customers?
+
+A) To ensure lenders/NBFCs control money laundering
+B) To ensure lenders/NBFCs adopt unfair practices
+C) To ensure lenders/NBFCs adopt fair practices
+D) To ensure lenders/NBFCs adopt money laundering practices
+
+Answer: C
+
+Q19. Who should refrain from actions that may damage the integrity and reputation of the NBFC and observe strict customer confidentiality?
+
+A) Recovery Agents
+B) Board of Directors
+C) Sales Managers
+D) Shareholders
+
+Answer: A
+
+Q20. What should a Debt Recovery Agent NOT do during recovery efforts?
+
+A) Verbal threats or harassment against any person
+B) Physical threats or harassment against any person
+C) Disrespect the privacy of any person
+D) All of the above
+
+Answer: D

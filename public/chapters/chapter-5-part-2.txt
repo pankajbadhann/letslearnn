@@ -1,0 +1,141 @@
+Chapter: Assignment - Negotiable Instruments Act (NI Act) DRA Exam
+
+Question 1. In case of payment made on cheques with forged signatures,
+A) paying bank is responsible for compensating the loss
+B) collecting bank is responsible for compensating the loss
+C) drawer of the cheque is responsible for compensating the loss
+D) holder of the cheque is responsible for compensating the loss
+Answer: A
+
+Question 2. All cheque forms should be printed in Hindi and English. In what language the customer can write cheques?
+A) Only in English
+B) In English or Tamil only
+C) In any regional language
+D) in Hindi or English or the concerned Regional language
+Answer: D
+
+Question 3. What are all the organisations permitted to print and issue cheque books?
+A) All Mutual Funds
+B) All NBFCs
+C) only Banks
+D) All government departments and banks
+Answer: C
+
+Question 4. What is the standard type of cheque books to be issued by all banks to facilitate electronic processing, and faster clearing?
+A) MICR Cheque books
+B) CTS 2010 Compliant cheque books
+C) Non-MICR cheque books
+D) CTS 2020 Complaint cheque books
+Answer: B
+
+Question 5. In case of a cheque, who is the drawee?
+A) The account holder
+B) Beneficiary
+C) the cheque issuing bank
+D) holder of the cheque
+Answer: C
+
+Question 6. What is a Stale cheque?
+A) A crossed cheque
+B) cheque dated older than 3 months
+C) cheque dated a future date
+D) cheque issued by a state
+Answer: B
+
+Question 7. A bank has obtained undated cheques instead of post dated cheques from a borrower towards repayment of a loan, Who can write the date on the cheque before presentment?
+A) the borrower only
+B) the bank only
+C) any one can write the date
+D) may be presented without the date
+Answer: A
+
+Question 8. The Paying banker observes that the amount written in words and figures on the cheque is different. But the cheque is towards payment of electricity dues. What shall the bank do?
+A) Return the cheque unpaid
+B) Contact the customer and ask him to replace the cheque with a corrected one
+C) Pass the cheque for the amount written in words
+D) Pass the cheque for the amount written in figures
+Answer: A
+
+Question 9. What is the maximum punishment if a person is convicted under Sec.138 of the Negotiable Instruments Act for having issued a cheque without having sufficient funds in his bank account?
+A) 2 years of imprisonment
+B) fine upto twice the amount of the bounced cheque
+C) As per the judge's will and pleasure
+D) imprisonment for a term which may be extended up to two years or with a fine which may extend to twice the amount of the cheque, or with both.
+Answer: D
+
+Question 10. A cheque presented for payment was returned unpaid for want of sufficient funds on 10th Jan 2024 as per the cheque return memo of the bank. On 20th January 2024 the Payee issued a demand notice on the drawer of the cheque asking him to pay within 15 days. By what date the payee should have filed a case under Sec.138 of the NI Act?
+A) Within 45 days from the date of issue of demand notice if payment is not received
+B) 05th February 2024
+C) 25th January 2024
+D) 31st March 2024
+Answer: A
+
+Question 11. Timeframe for collection of cheques drawn on State Capitals / major cities / other locations to be 7/10/14 days respectively. If there is any delay in collection beyond this period, What is the rate of interest to be paid to the customer by the bank for the delayed period?
+A) 12% p.a.
+B) As per the Cheque collection Policy of the bank
+C) Rate of interest payable on FDR for the delayed period
+D) at Savings Bank rate
+Answer: B
+
+Question 12. A is the father of the borrower B and A deposits a cheque crossed Account Payee only drawn favouring A for collection and crediting the cheque amount to the borrower's loan account. Can the bank accept the cheque for repayment?
+A) Since A is the father of B and he himself deposits the cheque, bank may accept
+B) The cheque is towards repayment of the loan. Hence the bank may collect the cheque
+C) Banks are prohibited by RBI from crediting 'account payee' cheque to the account of any person other than the payee named therein.
+D) None of the above
+Answer: C
+
+Question 13. A cheque was presented for payment and the bank paid the cheque. Later on the drawer of the cheque refused to accept the debit as his signature has been cleverly forged. What is the legal position of the bank?
+A) The bank will get protection as the signature of the drawer was cleverly forged
+B) The bank will not get protection however cleverly the signature of the drawer is forged since forgery makes cheque invalid
+C) The bank will get protection as the customer has not taken full care of his cheque book and allowed a forgery happen. Banks advice the customer to take adequate care of the cheque.
+D) Bank has to file a case with the local police station against the forger
+Answer: B
+
+Question 14. What is Special crossing in a cheque?
+A) In special crossing, the cheque bears across its face an addition of the banker's name, with or without the words 'not negotiable'. In this case, the paying banker will pay the amount of cheque only to the banker whose name appears in the crossing or to his collecting agent
+B) The words "Special" will be written on the crossing in the cheque
+C) The crossing made by celebritees on the cheque are called special crossing
+D) None of the above
+Answer: A
+
+Question 15. Within how much time limit a cheque can be re-submitted after being dishonoured?
+A) Within 1 month
+B) Within 2 months
+C) Within 3 months
+D) Within 4 months
+Answer: C
+
+Question 16. Who is the one to issue a cheque to the payee?
+A) A Drawer
+B) A Payor
+C) Both a and b
+D) None of the above
+Answer: A
+
+Question 17. A cheque is dishonoured due to which of the following reasons:
+A) Insufficient funds
+B) Overwriting
+C) The date on the cheque
+D) All of the above
+Answer: D
+
+Question 18. Why are banks are required to adhere to the guidelines and procedures for opening an operating deposit account?
+A) To safeguard against unscrupulous person opening fraudulent bank accounts
+B) To safeguard from unnecessary taxes
+C) To ensure fraudulent activities in the banks
+D) All of the above
+Answer: A
+
+Question 19. Who will compensate the customer if an irregular activity or fraud is practiced by a staff member of a financial institution?
+A) The branch
+B) The staff member
+C) The customer will have to bare the loss
+D) The RBI
+Answer: A
+
+Question 20. If neither the bank nor the customer is at fault, but the banks have to compensate the customers because___
+A) It is a fraud
+B) It is the right of the customer to be compensated
+C) It is part of a Board approved Compensation policy
+D) The customer is threatening legal action
+Answer: C

@@ -1,0 +1,141 @@
+Chapter: Assignment - Cards and ATM – DRA Exam
+
+Question 1. Which one out of the given statement is not correct in respect of "Charge Card"?
+A) Charge Card is a typical variety of Credit Card
+B) In the Charge Card the transactions made by the card Holder are accumulated for a month and charged
+C) Deferred payment in instalments of minimum dues is permissible in the Charge Card
+D) The Card holder is given about 20 to 50 days time to credit his/her account
+Answer: C
+
+Question 2. Once the credit card is swiped in a shop for payment, who reimburse the amount to the Shop owner?
+A) Card Issuing Bank
+B) Merchant Bank or Acquiring Bank
+C) Card Holder
+D) The companies such as - VISA/Master Card/ NPCI which runs the credit card operations
+Answer: B
+
+Question 3. Mr. A who holds a credit card made a transaction on 20th June. He received his Credit Card Statement on 21st July. He is required to pay the dues on or before 4th Aug. How many days credit he would receive in the instant case?
+A) 45 days
+B) 31 days
+C) 44 days
+D) 14 days
+Answer: A
+
+Question 4. Which one out of the given statement is not applicable to "Credit Card"?
+A) Free credit period between 20 and 50 days is available
+B) Reward points are awarded based on usage of cards
+C) Some Banks offer free personal accident insurance cover
+D) The due amount becomes payable in full immediately on the debit of the account
+Answer: D
+
+Question 5. The concept of "Buy now and Pay Later" is relevant to which type of Card?
+A) Charge Card
+B) Credit Card
+C) Both (A) and (B)
+D) Debit Card
+Answer: C
+
+Question 6. The Card holders account is immediately debited when the transaction is made in respect of ---------------.
+A) Charge card
+B) Debit Card
+C) Credit Card
+D) Gift Card
+Answer: B
+
+Question 7. Which one out of the given statement is not suiting the ATM card?
+A) ATM Card is a Debit Card
+B) ATM Card is a credit card
+C) ATM Card can be operated in Pos Machines
+D) ATM Card shall be Smart Card also
+Answer: B
+
+Question 8. What type of Card facilitates payment instead of dipping or swiping in the Terminal?
+A) Contactless Debit and Credit cards
+B) ATM Card
+C) Smart Cards
+D) No such Cards are in use
+Answer: A
+
+Question 9. The Card which works "Near Field technology" which employs radio transmission for capturing features is -------------.
+A) ATM Card
+B) Contactless Debit and credit Cards
+C) Member Card
+D) Smart Card
+Answer: B
+
+Question 10. The hand held devices used by Business Correspondents at Bank Mitra locations are ----------------.
+A) Micro ATMs
+B) Kiosk
+C) I-Pad
+D) Laptops
+Answer: A
+
+Question 11. Rupay Card is issued to customers in association with
+A) NPCI
+B) Master card
+C) Visa International
+D) AMEX
+Answer: A
+
+Question 12. In which type of card the accumulated purchases over a period through the card become payable immediately to the debit of the account?
+A) Rechargeable cards
+B) Charge Card
+C) Credit Card
+D) Debit Card
+Answer: B
+
+Question 13. In the credit card business, who is this party accepting payment through the credit card for the goods sold?
+A) Card Issuing Bank
+B) Merchant Bank
+C) Merchant
+D) Card Holder
+Answer: C
+
+Question 14. For which type of cards, Banks offer EMI for repayment?
+A) Gift Card
+B) Debit card
+C) Credit Card
+D) ATM Card
+Answer: C
+
+Question 15. Please calculate the credit period availed by the credit card holder. Date of Purchase Feb.21,2024. Billing date Mar.20,2024. Pay by date 15 days from billing date.
+A) 43 days
+B) 41 days
+C) 45 days
+D) 40 days
+Answer: A
+
+Question 16. The maximum credit period available in Credit card scheme is
+A) 30 days
+B) 36 days
+C) 45 days
+D) 50 days
+Answer: D
+
+Question 17. Credit card gives the advantage of 'development of a prestigious clientele base' to which of the following?
+A) Credit card Holder
+B) Merchants
+C) Card providing agency
+D) Bankers
+Answer: D
+
+Question 18. For which type of cards, the concept of 'Buy Now, Pay later' is applicable?
+A) Gift Card
+B) Debit card
+C) Credit Card
+D) ATM Card
+Answer: C
+
+Question 19. Contactless terminal for card payments at billing counters is available upto ₹
+A) 2000
+B) 10000
+C) 5000
+D) 3000
+Answer: C
+
+Question 20. The prescribed time limit for resolution of customer complaints in respect of failed ATM transactions is how many working days?
+A) 5 days
+B) 7 days
+C) 3 days
+D) 14 days
+Answer: B

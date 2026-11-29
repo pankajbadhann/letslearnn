@@ -1,0 +1,280 @@
+Chapter: Assignment 14 - Debt Recovery Agent (DRA) Exam
+Q1. Agent noting the amount collected from customer is part of which function of agent?
+A) Book keeping
+B) Tracing debtors
+C) Repossessing security
+D) None of the above
+Answer: A
+
+Q2. Any abusive conversation with the customer must be kept a record of as per which function?
+A) Documenting & reporting
+B) Book keeping
+C) Remittance of funds
+D) None of the above
+Answer: A
+
+Q3. Which are the specialized functions of debt recovery agencies?
+A) Tracing the debtors
+B) Repossessing security
+C) Initiating legal action
+D) All of the above
+Answer: D
+
+Q4. Collecting dues/receivables is the core function of __________
+A) Debt recovery agents
+B) Customer
+C) Bankers
+D) Organisation
+Answer: A
+
+Q5. Receivables refers to:
+A) Sum of money which have become due
+B) Amount that is payable on due dates
+C) Both A and B
+D) None of the above
+Answer: C
+
+Q6. In remittance of collected funds, draft/cash must be deposited to the __________
+A) Lending institution
+B) Customer's bank
+C) Agent's bank
+D) All of the above
+Answer: A
+
+Q7. Once the agent collects money from the customer, what should he do to document the receipt of payment?
+A) Statement of amount should be sent to the financial institution
+B) Customer's acknowledgement to be kept as a record
+C) Records to be maintained in chronological order
+D) All of the above
+Answer: D
+
+Q8. In the function of book keeping, the agent must maintain which of the below in chronological order?
+A) Debtor's list received from the financial institution
+B) List of remittances made to the financial institution
+C) List of collections made by the agent
+D) All of the above
+Answer: D
+
+Q9. Important events and developments or escalations are to be _____ by the recovery agent.
+A) Photographed
+B) Documented
+C) Assembled
+D) Ignored
+Answer: B
+
+Q10. Some banks/NBFCs may even require the agents to _____ conversations with the debtors.
+A) Speak about
+B) Photograph
+C) Record
+D) Write down
+Answer: C
+
+Q11. When can a debtor initiate legal action against the debtor?
+A) When the debtor has means and ways to pay but does not make payment
+B) Obtain instructions from bank
+C) Obtain consent from bank
+D) After all 3 are fulfilled, an agent can initiate legal action
+Answer: D
+
+Q12. Debt collection agencies due to their nationwide presence have a computerized _________ to find customers.
+A) Database
+B) App
+C) Process
+D) AI Bot
+Answer: A
+
+Q13. Tracing debtors is done by the debt collection agency which saves considerable ____ and _____ for the credit institution.
+A) Peace and happiness
+B) Time and money
+C) Cost and peace
+D) Resources and travel
+Answer: B
+
+Q14. What is the process of debt collection agents who reach out to relevant sources to collect information about customers?
+A) Compiling opinion reports
+B) Tracing debtors
+C) Initiating legal action
+D) None of the above
+Answer: B
+
+Q15. What are some of the sources through which opinion reports are compiled?
+A) Business references
+B) Bank references
+C) Credit information articles
+D) All of the above
+Answer: D
+
+Q16. Can we count credit application forms of defaulters which are submitted to creditors to compile opinion reports of customers?
+A) Yes, they can be counted
+B) No, those cannot be counted
+C) No, they are confidential
+D) None of the above
+Answer: C
+
+Q17. Under SARFAESI Act, Bank can enforce the mortgage without the intervention of the ______.
+A) District
+B) Court
+C) People
+D) Judge
+Answer: B
+
+Q18. The process of finding debtors who are not found but are defaulters is called?
+A) Tracing debtors
+B) Finding debtors
+C) Looking for debtors
+D) None of the above
+Answer: A
+
+Q19. The information relating to the debtor—income, assets, guarantors—helps in:
+A) Deciding upon the action to be taken on the debtor
+B) Feasibility of taking legal action on the debtor
+C) Compiling opinion reports
+D) All of the above
+Answer: D
+
+Q20. The process in which the financial institution can repossess the asset charged to it is called?
+A) Tracing debtors
+B) Remitting collected funds
+C) Repossession of security
+D) None of the above
+Answer: C
+
+Q21. A recovery agent is entitled to collect the specified dues from the debtors on behalf of the principal in terms of the:
+A) Loan agreement between the debtor and the creditor
+B) Authorization letter by the creditor to the agent
+C) Both A and B above
+D) None of the above
+Answer: C
+
+Q22. The function(s) of recovery agents under an Agency agreement include:
+A) Only collection of the specified dues from the customers
+B) Only documenting and reporting collections/developments to the principal
+C) Only remitting the collection of dues to the principal
+D) All of the above
+Answer: D
+
+Q23. In a home loan recovery case, the particulars of the property mortgaged (i.e., the security) for the loan can be found from:
+A) The loan agreement between the debtor and the lender and its schedule
+B) The loan application form submitted by the debtor to the lender
+C) Both of the above
+D) None of the above
+Answer: C
+
+Q24. The recovery agents of a bank should follow:
+A) Only the debt recovery policy and procedure of the bank (principal)
+B) Only the directives of RBI on recovery agents engaged by banks
+C) Only the Model Policy on collection of dues etc. framed by IBA
+D) All of the above
+Answer: D
+
+Q25. The laws and regulations which govern debt recovery of a bank's dues apply:
+A) To the bank's employees engaged in recovery process
+B) To the recovery agents engaged by the bank
+C) To the bank's employees and its recovery agents
+D) To borrowers only
+Answer: C
+
+Q26. When is the court's intervention required to repossess securities?
+A) When the security is by way of mortgage of immovable property
+B) When the creditor says
+C) When the debtor demands
+D) None of the above
+Answer: A
+
+Q27. As per remittance of funds, amount collected must be remitted immediately or on ______ day.
+A) Different
+B) Next 2
+C) Same
+D) New
+Answer: C
+
+Q28. A debt recovery agent must take all due care to maintain the _______ of the customer's financial data.
+A) Privacy
+B) Duplicacy
+C) History
+D) None of the above
+Answer: A
+
+Q29. In case of home loan, the details of the property mortgaged for security can be found from ___.
+A) The Statement of Accounts
+B) The Loan Agreement
+C) The Agency Agreement
+D) None of the above
+Answer: B
+
+Q30. The statement of accounts will show which of the following information about the debtor?
+A) Dues receivable
+B) Amount collected and remitted
+C) Balance yet to be collected
+D) All of the above
+Answer: D
+
+Q31. An important function of the ___ is to report the position and developments regarding client, if any, to the principal on a time-to-time basis.
+A) Lender
+B) DRA (Debt Recovery Agent)
+C) Borrower
+D) Guarantor
+Answer: B
+
+Q32. The specialized functions of debt recovery agencies include which of the following?
+A) Repossessing security and initiating legal action
+B) Tracing vanished debtors
+C) Both A and B
+D) None of the above
+Answer: C
+
+Q33. In terms of the loan agreement and the debt collection agency agreement, the debt recovery agent is legally authorised to what?
+A) Collect the specified receivables from the debtors on behalf of RBI
+B) Collect the specified receivables from the debtors on behalf of the principal
+C) Both A and B
+D) None of the above
+Answer: B
+
+Q34. The funds collected through cheque, draft or cash from the debtor should be sent/deposited by the agent to the lending institution:
+A) Altogether, at the end of the month
+B) Immediately or as per accepted periodicity and as per the agency agreement
+C) The funds should not be collected through cheque, draft or cash
+D) After completion of the loan tenure
+Answer: B
+
+Q35. The minimum requirements of bookkeeping for any recovery agent will include which of the following?
+A) Lists of debtors and their ledger accounts received from the principal
+B) Lists of remittances to the principal
+C) Copies of loan/advances agreements between the debtors and the bank
+D) All of the above
+Answer: D
+
+Q36. DRA (Debt Recovery Agent) is required to document the important developments and events in which process?
+A) Registration process
+B) Collection Process
+C) Allocation Process
+D) None of the above
+Answer: B
+
+Q37. Under which Act can the bank enforce the mortgage without intervention of court?
+A) SARFAESI Act
+B) Companies Act
+C) Contract Act
+D) Stamp Act
+Answer: A
+
+Q38. In case the debtor has means and assets but is unwilling to repay the loan, what can be recommended by the debt recovery agent?
+A) Legal Action
+B) Offering Settlement
+C) Acts of Violence
+D) All of the above
+Answer: A
+
+Q39. Debt collecting agencies act as tracing agents of defaulters/debtors who have disappeared and are not traceable by the financial institution with the help of which of the following?
+A) Nationwide presence
+B) Large resources
+C) Computerized database
+D) All of the above
+Answer: D
+
+Q40. To formulate opinion reports for recovery of dues, which references are used?
+A) Business/Bank references
+B) Credit information agencies and Chamber of Commerce
+C) Employers and credit application forms of the defaulters submitted to the creditors
+D) All of the above
+Answer: D

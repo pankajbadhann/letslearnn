@@ -1,0 +1,141 @@
+Chapter: Assignment - KYC and Banking Fundamentals DRA Exam
+
+Q1. A new customer wants to open a savings bank account in the Bank branch. As he has been recently transferred to the current place by his Employer, he could not submit his latest address proof. What is the decision to be taken in this case for compliance of "Know Your Customer" (KYC) guidelines of RBI?
+A) Tell politely that the account cannot be opened for want of address proof
+B) Ask the new customer to bring any of the existing customer of the Bank for the purpose of introduction/reference
+C) Letter of allotment of accommodation from Employer is acceptable for limited purpose of address with a condition to submit valid KYC documents within 3 months
+D) Tell the customer that the matter shall be referred to the Higher Authorities for proper directives
+Answer: C
+
+Q2. Which one of the given documents is not an "Officially Valid Document" for the purpose of KYC compliance?
+A) Electricity Bill which is one month old
+B) Job Card issued by NREGA signed by an official of the State Government
+C) e-KYC process
+D) Visiting Card issued by the Organisation
+Answer: D
+
+Q3. An alternate method of customer identification for KYC verification is
+A) Making field visit and making enquiries in the locality about the customer
+B) Video based Customer Identification Process (V-CIP) / e-KYC process
+C) Verifying documents pertaining to his/her earlier banking connections
+D) Getting letter of undertaking from the customer for submission of KYC documents early
+Answer: B
+
+Q4. Small accounts that are opened with self attested details for KYC is valid for a period of ---------
+A) 6 months only
+B) 12 months only without any extension period
+C) 12 months only with a further extension of 12 more months period to continue
+D) Initial 24 months period without any further extension
+Answer: C
+
+Q5. For opening the account of a Company which one among the given documents is not necessary?
+A) MoA and AoA of the Company
+B) PAN of the Company
+C) Address proof of the Company
+D) PAN of Key shareholders of the Company
+Answer: D
+
+Q6. The legal document that serves as the foundation of a Partnership Firm defining the terms of the Partnership agreement among its members is
+A) Registration Certificate
+B) Registered Partnership Deed
+C) Power of Attorney
+D) Mandate given to Managing Partner for operations of the Firm
+Answer: B
+
+Q7. The valid documents for activity proof while opening the account in respect of "Sole Proprietary Concerns" is
+A) Ownership document / Tenancy agreement for the shop to be opened by the SP Concerns
+B) Registration Certificate / GST Certificate and Trade Licence issued by Municipal Authorities
+C) References from the existing customers of the Shop of SP Concerns
+D) References from the local Traders association
+Answer: B
+
+Q8. An initiative of the Ministry of Electronics & IT (MeitY) which provides access to authentic virtual documents for KYC is ------------
+A) Digital Locker
+B) e-KYC
+C) Video based Customer Identification Process (V-CIP)
+D) No such facility is available
+Answer: A
+
+Q9. For "High Risk Accounts", periodic updation of KYC has to be done at least every--------
+A) Six Months
+B) Two years
+C) Three years
+D) Five years
+Answer: B
+
+Q10. What is the simple procedure available to facilitate to get back the amount lying in the account in the event of death of the sole depositor without any further legal formality?
+A) Indicating Nominee
+B) Giving Power of Attorney
+C) Mentioning the legal heirs
+D) Suggesting the name of Family Lawyer
+Answer: A
+
+Q11. Which one out of the given statements is not correct in respect of "Nomination"?
+A) Nomination cannot be made in favour of Association, Society, Trusts
+B) More than one nomination can be done in respect of Joint accounts by the Depositors individually
+C) Nomination may be varied or cancelled by the depositor in a prescribed manner during his/her lifetime
+D) Nomination confers upon the Nominee only the right to receive the amount of deposit from the Banking company
+Answer: B
+
+Q12. Under "Money Laundering", the act of concealing the source of money through a series of transactions and book-keeping tricks is termed as ----------
+A) Placement
+B) Hoarding
+C) Layering
+D) Integration
+Answer: C
+
+Q13. For what type of accounts given the "Minimum balance rules" could not be applied as per RBI directives?
+A) Operating Savings Bank Account
+B) Inoperative Accounts
+C) Premium Current Accounts
+D) Hybrid Accounts
+Answer: B
+
+Q14. What is the general periodicity for calculation of interest in respect of Term deposit accounts?
+A) Daily as per core banking solution provision
+B) Monthly
+C) Banks are free to decide the periodicity for the purpose of compounding
+D) Quarterly
+Answer: D
+
+Q15. The banking business hours for branches operating in rural areas is prescribed by ----------
+A) Reserve Bank of India (RBI)
+B) NABARD
+C) Bank by themselves
+D) Local State Government
+Answer: C
+
+Q16. EB Bill or LPG connection refill bill submitted for address proof must be less than how many months?
+A) 3
+B) 2
+C) 6
+D) 12
+Answer: C
+
+Q17. In Small Accounts opened by Banks, how much is the maximum amount of balance be held at any point of time?
+A) ₹ 100000
+B) ₹ 300000
+C) ₹ 50000
+D) ₹ 200000
+Answer: A
+
+Q18. Banks are required to monitor the transactions in the newly opened accounts for at least how many months?
+A) 9
+B) 3
+C) 12
+D) 6
+Answer: D
+
+Q19. For Medium Risk accounts, periodic updation of KYC is to be done in how many years?
+A) 8
+B) 2
+C) 5
+D) 10
+Answer: C
+
+Q20. Digilocker provides a cloud storage space that is linked to
+A) PAN
+B) Voter-Id
+C) Smart Ration Card
+D) Aadhaar Number
+Answer: D

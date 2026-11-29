@@ -1,0 +1,180 @@
+Chapter: Assignment 12 - Debt Recovery Agent (DRA) Exam
+Q1. What type of loan accounts are not entrusted to Debt Recovery Agents by Banks/NBFCs for collection operations?
+
+A) On Time Repayment (OTR) accounts
+B) Non-OTR accounts wherein the dues payable are within a month
+C) Default accounts having past dues of one or more EMIs payable
+D) NPA accounts
+
+Answer: A
+
+Q2. Which information/data need not be shared with DRA while assigning the collection work?
+
+A) Name and address of the borrower
+B) Loan details of the defaulted account
+C) Contact number of the defaulting borrower
+D) Possible concessions/sacrifices that shall be offered to the defaulted loan account
+
+Answer: D
+
+Q3. What is not an acceptable reason quoted by the borrower for loan default?
+
+A) Excess borrowings made exceeding his/her repayment capacity
+B) Adequate surplus income could not be generated because of prevailing economic/market conditions
+C) Income from the activity is just meeting family needs, leaving no surplus for EMI payment
+D) The loan was extended without any request by him/her at a social function organised in their village
+
+Answer: D
+
+Q4. Which account is given more thrust or focus by the lender for recovery by DRA?
+
+A) Default loan account wherein two EMIs are past due and the third EMI is just due for payment
+B) Loan account having past dues within 60 days
+C) Loan account having past dues within 30 days
+D) NPA account
+
+Answer: A
+
+Q5. What type of information should not be given by the DRA for prompting payment of default dues?
+
+A) Once the past dues are paid, his/her credit score will improve
+B) Reputation loss will be avoided by paying the past dues
+C) Payment of past dues shall prevent legal action by the lender
+D) Once the past dues are paid, a fresh loan will be given
+
+Answer: D
+
+Q6. Under what type of situation should the DRA not discuss loan dues with the borrower?
+
+A) When the customer is attending a social function in the area with relatives around
+B) When the borrower is available for a personal meeting in his/her office
+C) When the DRA finds the borrower alone in a street while travelling in the area for collection
+D) When the DRA happens to meet the borrower on his/her farm while doing farm operations
+
+Answer: A
+
+Q7. If the lender's company policy does not allow cash collection by DRAs, what is the easiest option available when the defaulting customer offers full cash payment?
+
+A) Advising the borrower to pay through an electronic channel
+B) Contacting the Branch Manager and requesting suitable staff to collect cash at the location
+C) Taking the borrower to the nearest branch of the company to remit the cash
+D) Accepting cash in anticipation of approval from the lending company
+
+Answer: A
+
+Q8. What is the expected function of the DRA when the borrower says that payment will be made soon?
+
+A) Record the information in the official pad/note for sharing with the lender later
+B) Send an SMS about the information collected to the branch unit immediately
+C) Ask the borrower the probable date of payment, follow up and record it as the Promise to Pay (PTP) date
+D) Persuade the customer for immediate payment of even a part amount of dues
+
+Answer: C
+
+Q9. If the borrower asks the DRA to meet in the late evening beyond permissible hours, what should the DRA do?
+
+A) Seek permission from the Branch Manager, explaining that the proposed meeting is with the borrower's consent
+B) Politely refuse the request and ask for another suitable occasion to meet
+C) Inform the customer about the time and date of the next possible meeting
+D) Inform the borrower to come to the lender's branch the next day
+
+Answer: B
+
+Q10. If the DRA comes to know that the borrower deliberately avoids personal meetings by quoting flimsy reasons over the phone, what is the possible further action?
+
+A) Expressing anger over the phone and warning of further action
+B) Making a surprise visit to the residence/office the next day
+C) Informing the branch unit about the borrower's avoidance and requesting a joint meeting
+D) Noting the details gathered and reporting to the branch unit about the recovery actions initiated
+
+Answer: C
+
+Q11. What type of action should be avoided by the DRA while making a personal visit and discussing recovery of dues?
+
+A) Entering into a verbal duel with the borrower after prolonged discussions
+B) Informing the borrower about the consequences of late payments and their impact
+C) Asking the borrower to provide a Promise to Pay (PTP) date
+D) Sending an SMS requesting entry when the DRA is restricted from entering certain residential buildings
+
+Answer: A
+
+Q12. What type of courteous statement is expected from the DRA while leaving the borrower when dues remain unpaid despite prolonged discussion?
+
+A) This time I am leaving. But next time, make sure to pay to avoid further action
+B) Thanks for your time. I hope you may pay as promised
+C) No more personal meetings are possible since I discussed everything today. Be ready to face further action from the lender
+D) I understand your economic situation; however, the borrowed amount has to be paid in full since there is no other option
+
+Answer: B
+
+Q13. What should debt recovery agents avoid to maintain ethical standards?
+
+A) Regular follow-ups
+B) Threatening debtors
+C) Sending reminders
+D) Being polite in conversations
+
+Answer: B
+
+Q14. What should a debt recovery agent verify before contacting a debtor?
+
+A) The debtor's employment status
+B) The debtor's contact details
+C) The outstanding loan amount
+D) Amount of loan taken
+
+Answer: B
+
+Q15. Which type of communication is considered best practice for DRAs when interacting with borrowers?
+
+A) Aggressive and demanding
+B) Friendly and empathetic
+C) Authoritative and rigid
+D) Indifferent and neutral
+
+Answer: B
+
+Q16. Why is it important for recovery agents to follow ethical guidelines?
+
+A) To expedite the recovery process
+B) To maintain the institution's reputation
+C) To avoid offering further loans
+D) To increase the agent's commission
+
+Answer: B
+
+Q17. A debt recovery agent is dealing with a debtor who cannot pay the full amount immediately but can make smaller, regular payments. What should the agent do?
+
+A) Insist on full payment immediately
+B) Threaten legal action if full payment is not made
+C) Negotiate a repayment plan that the debtor can manage
+D) Ignore the debtor's proposal and stop contacting them
+
+Answer: C
+
+Q18. During a face-to-face meeting, a debtor becomes aggressive and uncooperative. How should the debt recovery agent respond?
+
+A) Argue back and threaten the debtor with legal consequences
+B) Stay calm, try to de-escalate the situation and suggest rescheduling the meeting
+C) Leave the meeting immediately and never contact the debtor again
+D) Report to the bank/NBFC to debar him from further credit
+
+Answer: B
+
+Q19. A debtor disputes the amount owed, claiming that the charges are incorrect. What should the debt recovery agent do?
+
+A) Ignore the debtor's claim, ask him to contact the bank and demand payment
+B) Review the account details and provide a clear explanation or correction if necessary
+C) Threaten legal action to intimidate the debtor into paying
+D) Refer the debtor to another DRA and avoid further communication
+
+Answer: B
+
+Q20. A debtor indicates that they have recently lost their job and cannot make payments for the next few months. How should the debt recovery agent handle this situation?
+
+A) Insist on immediate payment regardless of the debtor's circumstances
+B) Offer to discuss alternative repayment options and possibly a temporary hold on payments
+C) Close the case as uncollectible
+D) Threaten to seize the debtor's assets
+
+Answer: B

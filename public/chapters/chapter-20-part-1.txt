@@ -1,0 +1,180 @@
+Chapter: Assignment 20 - Debt Recovery Agent (DRA) Exam
+Q1. What is Fair Practices Code (FPC) and what is its purpose?
+
+A) Giving fair treatment to all customers irrespective of their economic status
+B) Regulatory guidelines on practices to be used in companies while dealing with customers
+C) Keeping the infrastructure of the Company fair and user-friendly for better customer service
+D) Exhibiting proactive behaviour in dealing with customers
+
+Answer: B
+
+Q2. Which one of the following options does not come under the Fair Practices Code (FPC)?
+
+A) Soliciting customers
+B) Hours of calling the customer
+C) Facilitating the customer to express his common grievance through Social Media for resolution
+D) Keeping privacy of customer information on loan details
+
+Answer: C
+
+Q3. As per FPC, all communications to the customer should be:
+
+A) In the language understood by the customer
+B) In vernacular language only
+C) Uniformly in English only
+D) Read out for the understanding of the customer in detail
+
+Answer: A
+
+Q4. As per Fair Practices Code (FPC), what is an important thing expected from NBFC upon loan sanction?
+
+A) Informing the customer that the loan is offered as per his/her request and repayment is to be regular
+B) Conveying in writing all the terms and conditions of loan sanction and explaining the same in vernacular as understood by the borrower
+C) Giving a copy of sanction and asking the borrower to acknowledge
+D) Giving back all the credentials collected from the borrower
+
+Answer: B
+
+Q5. What type of rate of interest is to be charged for the loan extended by NBFCs?
+
+A) Simple interest rate
+B) Annualised floating rate
+C) Flat rate
+D) Compounding interest rate covering all the incidental charges
+
+Answer: B
+
+Q6. What should NBFCs do once the loan given is fully paid and closed by the borrower?
+
+A) Giving closure intimation to the borrower and guarantor, if any
+B) Assuring fresh loan to the borrower as and when needed
+C) Releasing all securities given, subject to any legitimate right or lien for any other claim against the borrower
+D) Taking a backup of all data/information pertaining to the customer in the loan system for future use
+
+Answer: C
+
+Q7. For what type of loans extended by NBFCs is the repossession clause applicable?
+
+A) Personal loans
+B) Consumer loans
+C) Vehicle loans
+D) Credit card dues
+
+Answer: C
+
+Q8. What type of borrowers are extended loans by NBFC-MFIs?
+
+A) Mid-corporate companies dealing with consumer durables
+B) Farm Producer Companies acting as facilitators for farmers
+C) Weaker-section borrowers living below the poverty line
+D) Salaried-class people for housing
+
+Answer: C
+
+Q9. Which one of the following features is more important for an NBFC extending loans against gold jewellery?
+
+A) Adequate storage space/facility for safe keeping and custody of pledged jewels
+B) Availability of a jewel appraiser for assaying
+C) Assaying machinery for assessing the quality of jewels
+D) Availability of skilled staff for handling the portfolio
+
+Answer: A
+
+Q10. Which one of the following exhibits/display items does not fit into the statutory exhibits/displays to be made in the branch premises of Banks/NBFCs?
+
+A) Business hours board
+B) Exhibits showing the loan product features
+C) Break hours for lunch
+D) Exhibit on Grievance Redressal mechanism, including the name of Grievance Redressal Officer
+
+Answer: C
+
+Q11. If the Code of Conduct is violated by the DRA, who is made responsible for such lapses?
+
+A) Concerned Debt Recovery Agent for having violated the code
+B) Concerned Bank/NBFC as Principal, which engaged the Agent without proper assessment and training
+C) Concerned borrower customer who instructed the DRA, leading to violation of the Code
+D) Concerned supervisory official under whose control the DRA operates
+
+Answer: B
+
+Q12. Who is empowered to initiate action against erring Banks/NBFCs for non-compliance/violation of Fair Practices Code, including imposing penalties?
+
+A) Regulator of the Banks/NBFCs concerned
+B) Aggrieved customer/borrower
+C) Grievance Redressal Officer
+D) Board of Banks/NBFCs concerned
+
+Answer: A
+
+Q13. Fair Practices Code for NBFCs is aimed at regulating:
+
+A) Customer Service
+B) Lending Institutions
+C) Lending modes
+D) Lending rates
+
+Answer: A
+
+Q14. What type of interest should be informed to borrowers through NBFC as per the Code?
+
+A) Annualised rates
+B) Monthly rates
+C) Quarterly rates
+D) Half-yearly rates
+
+Answer: A
+
+Q15. Changes in interest rates and charges by NBFC could be implemented from:
+
+A) Retrospective date
+B) Prospective date
+C) As and when decided by the NBFC, even if retrospective or from month beginning
+D) While interest rates could be prospective, charges could be from retrospective date
+
+Answer: B
+
+Q16. As per the FPC Code for NBFCs, which of the following is to be shared transparently on the website of NBFC?
+
+A) Margin
+B) Other charges
+C) Processing fees
+D) Approach for gradation of risks
+
+Answer: D
+
+Q17. In the loan card issued by NBFCs-MFI, the entries in the loan card should be in which language?
+
+A) English
+B) Vernacular language
+C) Hindi
+D) Operational language of the MFI
+
+Answer: B
+
+Q18. Under which context is a person not eligible for NBFC-MFI loan sanction?
+
+A) Member of SHG
+B) Member of JLG
+C) Member in more than one SHG or JLG
+D) Member requiring supplementary dose of finance
+
+Answer: C
+
+Q19. As per FPC, the recovery of MFI loans should generally be done at which of the following places?
+
+A) Central designated place
+B) Place of work
+C) Permanent address given
+D) Contact address
+
+Answer: A
+
+Q20. As per the Fair Practices Code for applicable NBFCs, all communications to the borrower shall be in what language?
+
+A) English
+B) Hindi
+C) In the vernacular language or a language understood by the borrower
+D) Any Indian language
+
+Answer: C

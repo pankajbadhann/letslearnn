@@ -1,0 +1,360 @@
+Chapter: Assignment 13 – Debt Recovery and Collection (DRA Exam)
+Q1. What are the objectives of Debt Recovery Policy?
+
+A) The Debt Recovery Policy of the Bank provides guiding principles to Bank employees or authorised agents in their recovery efforts and interaction with debtors
+B) The policy and procedures laid down for recovery will conform to legal and regulatory guidelines
+C) Both (A) and (B)
+D) None of the above
+
+Answer: C
+
+Q2. What is Debt Collection?
+
+A) Process of pursuing payments of debts owed by individuals or businesses
+B) Process of compiling opinion reports
+C) Process of convincing debtors to work with you
+D) Process of establishing creditors in the market
+
+Answer: A
+
+Q3. Organisations that specialise in debt collection are called:
+
+A) Debt Collection Agencies
+B) Customer Service Agencies
+C) Consultancy
+D) None of the above
+
+Answer: A
+
+Q4. What are some of the advantages of engaging Collection Agencies?
+
+A) Experienced in collection and recovering debts
+B) Agencies are well versed with concerned laws
+C) Financial institutions can focus on their core business while agencies focus on collection
+D) All of the above
+
+Answer: D
+
+Q5. What are the disadvantages of hiring a Collection Agency?
+
+A) They cost money
+B) Can cause reputation risk if customers are not dealt with courteously
+C) Both (A) and (B)
+D) None of the above
+
+Answer: C
+
+Q6. The term 'Debt Recovery Agent' comprises three separate words:
+
+A) Loan, Recovery and Agent
+B) Debt, Recovery and Agent
+C) Payment, Debt and Person
+D) Collector, Debt and Loan
+
+Answer: B
+
+Q7. The difference between Collection and Recovery is:
+
+A) Collection refers to repayment made by the customer, and recovery starts once the customer defaults in making payment of the given amount
+B) Collection is the act of collecting money and recovery is the same
+C) Collection is the process and recovery is an art
+D) None of the above
+
+Answer: A
+
+Q8. In an Agency Contract, what are the two parties called?
+
+A) Principal and Agent
+B) Principal and Student
+C) Agent and Bank
+D) Agent and Organisation
+
+Answer: A
+
+Q9. The Debt Recovery arrangement between the Principal and Agent can be created in three ways:
+
+A) By an express agreement in writing
+B) Express agreement specifying terms and conditions of the arrangement
+C) Relationship could be ascertained by facts and circumstances
+D) All of the above
+
+Answer: D
+
+Q10. Acceptance by ______ is required for the Debt Recovery Agreement.
+
+A) Principal and Agent
+B) Agent and Agency
+C) Agency and Customer
+D) Customer and Organisation
+
+Answer: A
+
+Q11. What does the Debt Recovery Agreement contain?
+
+A) Main terms and conditions agreed by Principal and Agent
+B) New laws of Principal and Agent
+C) Main conditions of Principal and Agent
+D) None of the above
+
+Answer: A
+
+Q12. The Code of Conduct shared in the Debt Recovery Agreement must be in line with what?
+
+A) Rights and duties of Recovery Agent
+B) RBI's directives and instructions of the Code of Conduct
+C) Managers of Recovery Agents
+D) All of the above
+
+Answer: B
+
+Q13. To ensure due notice and appropriate authorisation, Banks should ______ the borrower about the details of Recovery Agency/Agents.
+
+A) Inform
+B) Ask
+C) Meet
+D) Call
+
+Answer: A
+
+Q14. If the borrower does not receive details of the Recovery Agency, what should the Agent carry to validate their identity?
+
+A) Copy of the notice, authorisation letter from the Bank and their ID card
+B) Copy of customer invoice
+C) Copy of Bank's authorisation
+D) Both (B) and (C)
+
+Answer: A
+
+Q15. Banks should have a mechanism whereby the borrower's grievances regarding the recovery process can be addressed.
+
+A) Yes, it is correct
+B) No mechanism is needed
+C) Maybe
+D) None of the above
+
+Answer: A
+
+Q16. What are the two primary things that Recovery Agents need to be trained on?
+
+A) Agents must be properly trained to handle cases sensitively
+B) Financial institutions must ensure proper training is given to agents
+C) Both (A) and (B)
+D) None of the above
+
+Answer: C
+
+Q17. The repossession clause incorporated in the borrower's contract must be ______ valid as per the Indian Contract Act.
+
+A) Legally
+B) Officially
+C) Permanently
+D) Moderately
+
+Answer: A
+
+Q18. What do Credit Counsellors do?
+
+A) Provide suitable counselling for borrowers
+B) Keep the funds of borrowers
+C) Make debt for borrowers
+D) All of the above
+
+Answer: A
+
+Q19. If the Recovery Agent is aggressive with the borrower, then the borrower can resort to:
+
+A) Filing a complaint at the Police Station
+B) If no action is taken by the Police, the borrower can approach the Civil Court
+C) Both (A) and (B)
+D) Borrower has no right to complain
+
+Answer: C
+
+Q20. Borrower rights include:
+
+A) Right to Notice and Fair Value
+B) Right to be Heard and Claim the Balance
+C) Right to be Treated Properly
+D) All of the above
+
+Answer: D
+
+Q21. Can the DRA offer any discount to the customer in repayment?
+
+A) Yes, they can offer a discount
+B) No, they cannot offer any discount or commit any amount
+C) DRA cannot make any verbal or written commitment
+D) Both (A) and (C)
+
+Answer: B
+
+Q22. Which of the following behaviours can be termed as harassment by a Recovery Agent?
+
+A) Reaching the customer multiple times a day
+B) Reaching out to customers on social media
+C) Threatening or contacting the customer's relatives/friends
+D) All of the above
+
+Answer: D
+
+Q23. What are the recent trends in Collection Systems?
+
+A) Online payment options
+B) Automated compliance software
+C) Ramp-up of self-service options
+D) All of the above
+
+Answer: D
+
+Q24. As per ramp-up of self-service options, what should the Financial Institution include on its website?
+
+A) Self-pay options
+B) Check payment
+C) Register a dispute
+D) All of the above
+
+Answer: D
+
+Q25. Automated Compliance Software refers to:
+
+A) AI and Machine Learning-powered systems which reduce errors
+B) Better chance of success towards processes
+C) Both (A) and (B)
+D) Automated Compliance Software
+
+Answer: C
+
+Q26. What is an arrangement or agreement between a Financial Institution and a Debt Recovery Agent?
+
+A) Allocation Agreement
+B) Contract of Agency
+C) Loan Agreement
+D) Remittance Agreement
+
+Answer: B
+
+Q27. What is included in Agency Contracts in terms of which the Recovery Agent will receive appropriate fees for services rendered to the Principal?
+
+A) Remuneration Clause
+B) Collection Clause
+C) Ethical Clause
+D) All of the above
+
+Answer: A
+
+Q28. What legally binds the Principal and the Agent?
+
+A) Proposed Recovery Agreement
+B) Proposed Agency Agreement
+C) Accepted Agency Agreement
+D) Accepted Recovery Agreement
+
+Answer: C
+
+Q29. Which of the following are the main elements of a Debt Recovery arrangement?
+
+A) Specific task to be accomplished and Code of Conduct in the procedure
+B) Details of Debt Recovery Policy and procedure of Bank/NBFC
+C) Rights and duties of the Agent
+D) All of the above
+
+Answer: D
+
+Q30. Debt Recovery or Collection Agents are employed by:
+
+A) Direct Selling/Marketing Agencies
+B) Debt Collection Agencies
+C) Both (A) and (B)
+D) None of the above
+
+Answer: C
+
+Q31. Who could be the individuals entrusted with the job of collection by lenders?
+
+A) Collection Agents
+B) Representatives of RBI
+C) Insurance Agents
+D) Secret Agents
+
+Answer: A
+
+Q32. Being a service specialist, who is well versed with concerned laws and procedures and can adhere to compliance requirements?
+
+A) A Compliance Agency
+B) A Financial Agency
+C) An Insurance Agency
+D) A Debt Collection Agency
+
+Answer: D
+
+Q33. When a Debt Collection Agency is hired, the Financial Institution can remain focused on what?
+
+A) Previous Settlements
+B) The Core Business
+C) The Sales
+D) All of the above
+
+Answer: B
+
+Q34. A ______ can be defined as a person or entity engaged by a Financial Institution or some other entity for the purpose of collecting specified loans.
+
+A) Special Agent
+B) Debt Recovery Agent
+C) Both (A) and (B)
+D) None of the above
+
+Answer: B
+
+Q35. As per RBI Guidelines, Banks should have which process in place for engagement of Recovery Agents?
+
+A) A Settlement Process
+B) A Repayment Process
+C) A Due Diligence Process
+D) All of the above
+
+Answer: C
+
+Q36. Which of the following are the rights of borrowers?
+
+A) Right to Notice and Right to Fair Value
+B) Right to Claim the Balance and Right to be Treated Politely
+C) Right to be Heard
+D) All of the above
+
+Answer: D
+
+Q37. If Recovery Agents forcefully recover an amount, which case can be filed against them?
+
+A) An Extortion Case
+B) A Theft Case
+C) Both (A) and (B)
+D) None of the above
+
+Answer: A
+
+Q38. The Integrated Ombudsman Scheme, 2021, applicable to Banks and NBFCs, was launched by:
+
+A) Hon'ble Finance Minister
+B) Hon'ble Prime Minister
+C) RBI (Reserve Bank of India)
+D) IIBF (Indian Institute of Banking & Finance)
+
+Answer: B
+
+Q39. Which scheme defines 'Deficiency in Service' as the ground for filing a complaint, with a specified list of exclusions?
+
+A) Public Provident Fund Scheme
+B) Kisan Credit Card Scheme
+C) The Integrated Ombudsman Scheme
+D) None of the above
+
+Answer: C
+
+Q40. Companies can use Machine Learning and Artificial Intelligence specifically for:
+
+A) Receivables Management
+B) Personnel Management
+C) Infrastructure Management
+D) All of the above
+
+Answer: A

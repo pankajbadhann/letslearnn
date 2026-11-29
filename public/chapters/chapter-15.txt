@@ -1,0 +1,360 @@
+Chapter: Assignment 15 - Debt Recovery Agent (DRA) Exam
+Q1. Financial institutions lay down their ___ for collection of past due debts in conformity with the legal and regulatory framework.
+
+A) Policy and Procedure
+B) DRA (Debt Recovery Agents)
+C) Allocation Processes
+D) Recovery Agencies
+
+Answer: A
+
+Q2. The model policy on collection of dues and repossession of security is framed by who?
+
+A) Reserve Bank of India (RBI)
+B) Indian Institute of Banking and Finance (IIBF)
+C) Indian Banks' Association (IBA)
+D) Banks/Financial Institutions
+
+Answer: C
+
+Q3. The financial institution/banks will have to abide by which policy framed by the Indian Banks' Association (IBA) for collection of dues and repossession of security?
+
+A) The model policy
+B) The recovery policy
+C) The repossession policy
+D) All of the above
+
+Answer: A
+
+Q4. Which principles govern the collection policy of most financial institutions?
+
+A) Courtesy
+B) Fair Treatment
+C) Persuasion in interaction with the customers
+D) All of the above
+
+Answer: D
+
+Q5. After entering into a recovery arrangement with recovery agents, the financial institution/bank will furnish them the ___ to collect the dues from the specified debtors.
+
+A) Legal notices
+B) Authorization letters
+C) Both A and B
+D) None of the above
+
+Answer: C
+
+Q6. What must be carried by the recovery agent and shown to the customers on demand?
+
+A) Appropriate authority/Authorisation letter
+B) Legal notices
+C) Settlement letters
+D) All of the above
+
+Answer: A
+
+Q7. Prior to beginning collections of debts owed by the customers, an agent must do which of the following?
+
+A) Read the policy guidelines laid out by the authority
+B) Understand the policy guidelines laid out by the authority
+C) Abide by the policy guidelines laid out by the authority
+D) All of the above
+
+Answer: D
+
+Q8. The intervention of court is required for which process?
+
+A) Recovery process
+B) Repossession of mortgaged immovable property
+C) Allocation process
+D) Loan documentation process
+
+Answer: B
+
+Q9. In case the debtor does not pay the dues, the financial institutions can sell or auction which type of assets?
+
+A) Charged movable assets
+B) Mortgaged immovable property
+C) Both A and B
+D) None of the above
+
+Answer: C
+
+Q10. A situation where the debtors are willing to pay the dues smoothly without resistance is known as which process?
+
+A) Legal recovery process
+B) Normal recovery process
+C) Difficult recovery process
+D) Asset's possession process
+
+Answer: B
+
+Q11. A situation where the debtors are not willing to pay and are intentionally resisting or avoiding recovery efforts is known as which process?
+
+A) Legal recovery process
+B) Normal recovery process
+C) Difficult recovery process
+D) Asset's possession process
+
+Answer: C
+
+Q12. The recovery agent must follow special process of recovery against which type of debtors?
+
+A) Reluctant defaulters
+B) Rich defaulters
+C) Polite defaulters
+D) Poor defaulters
+
+Answer: A
+
+Q13. Which of the following are the types of recovery processes?
+
+A) Normal recovery process & Legal recovery process
+B) Difficult recovery process & Asset's possession process
+C) Both A and B
+D) None of the above
+
+Answer: C
+
+Q14. Which statements given by the DRA (Debt Recovery Agent) to the customer are not permitted by the law?
+
+A) Account Statements
+B) Misleading Statements
+C) Legal Statements
+D) None of the above
+
+Answer: B
+
+Q15. Which type of language should be used while communicating with the customer verbally or in written?
+
+A) Simple business language
+B) Financial language
+C) Abusive language
+D) Only English language
+
+Answer: A
+
+Q16. In which situation can a bank/financial institution share the customer's account with any third party?
+
+A) When the customer has provided a written permission
+B) When requested by the tax authority
+C) When requested by the court
+D) All of the above
+
+Answer: D
+
+Q17. What does debt collection policy of a financial institution/bank provide to the employees or authorized agents in their recovery efforts and interaction with the debtors?
+
+A) Advice
+B) Authority over the mortgaged property
+C) Guiding principles
+D) All of the above
+
+Answer: C
+
+Q18. As per the normal recovery process, the DRA (Debt Recovery Agent) should not exceed which authority?
+
+A) The authority given by the bank/financial institution
+B) The authority given by the customer
+C) The authority given by the agency
+D) All of the above
+
+Answer: A
+
+Q19. The agent should ___ the recovery policy, procedure etc. which is prescribed by the bank or financial institution.
+
+A) Violate
+B) Breach
+C) Not violate and breach
+D) Both A and B
+
+Answer: C
+
+Q20. Which type of calls made by the DRA (Debt Recovery Agent) can be perceived as Harassment?
+
+A) Anonymous calls
+B) Bunched calls
+C) Both A and B
+D) None of the above
+
+Answer: C
+
+Q21. What begins when the recovery agent is notified by the financial institution about the name, the telephone number, and the address of the customer?
+
+A) A settlement procedure
+B) A normal recovery procedure
+C) A legal procedure
+D) All of the above
+
+Answer: B
+
+Q22. The recovery agent has been authorized by the ___ to collect the past due debt from the customer.
+
+A) RBI (Reserve Bank of India)
+B) Guarantor
+C) Financial Institution
+D) None of the above
+
+Answer: C
+
+Q23. The customer gets notified by the financial institution of which of the following details of the recovery agent for collection of the outstanding dues?
+
+A) Name
+B) Telephone Number
+C) Both A and B
+D) None of the above
+
+Answer: C
+
+Q24. When should a recovery agent disclose their identity and authority?
+
+A) First instance on call with the customer
+B) End of the call
+C) After repossession of the security
+D) None of the above
+
+Answer: A
+
+Q25. The calls where the customer becomes abusive or threatening should be ___.
+
+A) Deleted from the tracks
+B) Appropriately documented
+C) Reported to the police
+D) Shared for legal proceedings
+
+Answer: B
+
+Q26. Which of the following conditions need to be satisfied before visiting a customer for debt collection?
+
+A) The debtor has been notified of the amount due and of the name of the collection agent
+B) The debtor has not paid the due amount within the days of grace and the dues are still outstanding
+C) The collection agent has taken an appointment from the debtor for the visit
+D) All of the above
+
+Answer: D
+
+Q27. During a collections visit, how should the interactions between the agent and the customer be as per the creditors' policy?
+
+A) Civil and Polite
+B) Casual and Polite
+C) Casual and Passive
+D) Civil and Passive
+
+Answer: A
+
+Q28. Agent should collect customer payments through which payment channels?
+
+A) Only through UPI
+B) Only Authorized payment channels
+C) Only on personal account
+D) Any payment channel suitable to the customer
+
+Answer: B
+
+Q29. What should be given before repossession of security and its realization?
+
+A) No notice should be given
+B) Reasonable notice
+C) Legal notice
+D) All of the above
+
+Answer: B
+
+Q30. What could lead to strict action against the partner and could lead to penalty and termination of services?
+
+A) Adherence of the COC (Code of Conduct) Guidelines
+B) Non-adherence of the COC (Code of Conduct) Guidelines
+C) Both A and B
+D) None of the above
+
+Answer: B
+
+Q31. Usually, the recovery agent should contact the customer at which of the following locations?
+
+A) The Agent's residence
+B) The customer's residence
+C) The customer's office/place of work
+D) Both B and C
+
+Answer: D
+
+Q32. Special care and precaution should be taken while dealing with which kind of customers?
+
+A) Female Customers
+B) Elderly Customers
+C) Both A and B
+D) None of the above
+
+Answer: C
+
+Q33. A DRA (Debt Recovery Agent) should make collection calls to the customer using which number?
+
+A) Personal number
+B) Customer's friend's number
+C) Number advised by the lender/bank to the customer
+D) Number advised by the customer
+
+Answer: C
+
+Q34. A customer has missed their first EMI. How will an agent behave with him during a collections visit? (i) Aggressive (ii) Abusive (iii) Assertive (iv) Empathetic
+
+A) Only (i)
+B) Only (iii)
+C) Both (i) and (ii)
+D) Both (iii) and (iv)
+
+Answer: D
+
+Q35. What is the purpose of calling a customer for collections?
+
+A) To bring the customer's notice about their obligation
+B) To seek the customer's commitment to make the payment
+C) Both A and B
+D) None of the above
+
+Answer: C
+
+Q36. As per the RBI (Reserve Bank of India) Guidelines, the DRA (Debt Recovery Agent) should contact the customer at what time?
+
+A) Between 8:00 AM to 7:00 PM
+B) Between 7:00 AM to 8:00 PM
+C) Between 8:00 AM to 8:00 PM
+D) Between 7:00 AM to 7:00 PM
+
+Answer: A
+
+Q37. The DRA (Debt Recovery Agent) should give which type of information regarding their true business or organization name, the action proposed and consequences for non-payment?
+
+A) Misleading information
+B) Precise/Correct information
+C) Incorrect information
+D) Partial information
+
+Answer: B
+
+Q38. Agents should not promise or commit for any type of ___ on behalf of the bank without prior permission.
+
+A) Written communication
+B) Service related communication
+C) Both A and B
+D) None of the above
+
+Answer: C
+
+Q39. At which occasions should the DRA (Debt Recovery Agent) avoid making calls/visits to collect dues from the customers?
+
+A) Bereavement in the family
+B) Marriage in the family
+C) New Child birth in the family
+D) All of the above
+
+Answer: D
+
+Q40. In regards to physical contact with the customer, what should the DRA (Debt Recovery Agent) do while meeting the customer?
+
+A) Make no physical contact
+B) Do not obstruct the customer's movement
+C) Maintain a reasonable distance with the customer
+D) All of the above
+
+Answer: D

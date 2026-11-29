@@ -1,0 +1,141 @@
+Chapter: Assignment - Banking Operations and KYC DRA Exam
+
+Q1. Which of the following is not correct with regard to obtention of photographs of all depositors?
+A) Need not obtain for Pardanashin women
+B) To be obtained for Resident and NRIs
+C) To obtain for all persons authorised to operate the account
+D) Fresh photographs need not be obtained when an additional account is sought for
+Answer: A
+
+Q2. Nomination can be made in favour of whom?
+A) Society
+B) Individuals
+C) Trust
+D) Association
+Answer: B
+
+Q3. A Current opened during 2022 was not having transactions and was having minimum balance. During February to April 2024, the account witnessed more than 50 transactions amounting to 2 crores. During May 2024 account shows minimum balance. What does this indicate?
+A) Account holder would have returned to the normal business only in 2024.
+B) May be having accounts with multiple Banks.
+C) Possibility of money laundering through the account
+D) Branch Manager would have requested him to regularise the account
+Answer: C
+
+Q4. Which is the first step in Money Laundering?
+A) Accumulation
+B) Layering
+C) Placement
+D) Integration
+Answer: C
+
+Q5. Which standard is to be complied by Banks while issuing cheque books to their customers?
+A) CTS-2000
+B) CTS-2024
+C) CTS-2019
+D) CTS-2010
+Answer: D
+
+Q6. How much is the permissible quantum for SMS alerts sent to the customers by Banks?
+A) On actual usage basis
+B) On flat rate at monthly basis
+C) On flat rate at monthly average messages basis
+D) On flat rate per quarter
+Answer: A
+
+Q7. Identify the non-voucher generating transactions from the following
+A) Issue of Fixed Deposit receipts
+B) Issue of cheque books
+C) Issue of Demand Drafts
+D) Cash deposit in accounts
+Answer: B
+
+Q8. Which of the following is not correct with regard to EMI?
+A) Interest quantum will be decreasing with each instalment
+B) Total EMI amount will be uniform throughout repayment period
+C) Quantum of interest and principal are equal in each instalment
+D) Principal quantum will be increasing every monthly instalment
+Answer: C
+
+Q9. As per RBI guidelines, Banks have to publish monthly MCLR for how many maturities?
+A) 8
+B) 6
+C) 12
+D) 5
+Answer: D
+
+Q10. What is Money Laundering?
+A) Money laundering is the process of illegally making a large amount of money and hiding it to make it look like it was generated from legitimate sources.
+B) Converting black money into white money
+C) Washing soiled cash using laundry powder
+D) All the above
+Answer: A
+
+Q11. Which one of the following is not an Officially Valid Document?
+A) Passport
+B) Driving Licence
+C) School Leaving Certificate
+D) Aadhaar Card
+Answer: C
+
+Q12. When the OVD furnished by the customer does not have updated address and the bank accepts some proof of residence within how much time the customer has to submit OVD with current address?
+A) 1 month
+B) 3 months
+C) 1 year
+D) Not necessary to submit any proof of current address
+Answer: B
+
+Q13. Can a bank account be opened for a person with no officially valid document?
+A) NO
+B) Yes
+C) Only a 'Small account' can be opened for the time being
+D) Depends on bank's policy
+Answer: C
+
+Q14. Upto what amount all term deposits of individuals (held singly or jointly) should, necessarily, have premature withdrawal facility?
+A) Rs. 15 lakh and below
+B) Upto Rs. 1 crore
+C) Upto Rs. 2 crore
+D) No such limit
+Answer: C
+
+Q15. What does CRR stand for as per Section 42 (1) of the Reserve Bank of India Act, 1934?
+A) Cash Reserve Register
+B) Cash Receipt Register
+C) Cash Reserve Ratio
+D) Credit Recovery Register
+Answer: C
+
+Q16. Which one of the following statement refers to a “Non-face-to-face" customer?
+A) A customer who does not show his face to anyone
+B) Customers who open accounts without visiting the branch/offices of the bank or meeting the officials of the bank
+C) A customer who wears a facial mask when he visits the bank
+D) None of the above
+Answer: B
+
+Q17. Banks take steps to ensure that documents, data or information collected under the CDD process is kept up-to-date and relevant by undertaking reviews of existing records at periodicity prescribed by the Reserve Bank. What is this process called?
+A) Due Diligence
+B) Usual verification
+C) Periodic updation of KYC
+D) Customer verification
+Answer: C
+
+Q18. In case of a bank account opened in the name of a minor, what is to be updated when the minor attains the age of 18 years?
+A) Bank may allow the customer to operate the accounts independently
+B) Banks may carry out fresh KYC of such customers
+C) Banks may carry out fresh KYC of such customers and obtain a latest photograph of the customer
+D) Bank need not do anything
+Answer: C
+
+Q19. In case a person who desires to open an account is not able to produce documents and the NBFC decide to open a small account, which of the following are to be monitored?
+A) The account shall remain operational initially for a period of twelve months, within which CDD shall be carried out
+B) Balances in all their accounts taken together shall not exceed rupees fifty thousand at any point of time
+C) The total credit in all the accounts taken together shall not exceed rupees one lakh in a year
+D) All the above
+Answer: D
+
+Q20. A nomination has been made in case of a joint deposit account. When can the nominee receive the deposit amount from the bank?
+A) On the death of any one account holder
+B) Only on the death of all the joint account holders
+C) On the death of any two account holders
+D) Only the legal heirs of the deceased depositor will receive the deposit money
+Answer: B

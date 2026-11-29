@@ -1,0 +1,140 @@
+Chapter: Non-Banking Financial Companies (NBFCs) – DRA Exam
+Question 1. Which out of the given banking functions are not permitted to NBFCs?
+A) Accepting deposits
+B) Selling Third Party Products like Insurance Policies under tie-up
+C) Compliance of Fair Practices code of RBI in collection process
+D) Participation in clearing house operations as part of payment and settlement system
+Answer: D
+
+Question 2. Which one out of the given features does not form part of the basis for classification of NBFCs?
+A) Based on Liabilities
+B) Based on activities
+C) Based on Technology solutions adopted
+D) Based on Equity ownership of Shareholders
+Answer: C
+
+Question 3. What is the category of NBFC whose activities will be investment in shares, debt or lending to Group companies?
+A) Investment and Credit Company (NBFC-ICC)
+B) Investment Company (Core Investment) (NBFC-CIC)
+C) Infrastructure Debt Fund (NBFC-IDF)
+D) Infrastructure Finance Company (NBFC-IFC)
+Answer: B
+
+Question 4. Who is the Regulator for the NBFCs which are involved in Merchant Banking / Stock Broking / Venture Capital Funding?
+A) Securities and Exchange Board of India (SEBI)
+B) Reserve Bank of India (RBI)
+C) Insurance Regulatory and Development Authority of India (IRDAI)
+D) Local State Governments
+Answer: A
+
+Question 5. How the NBFC is classified when it receives deposits under any scheme and maintains the same as per RBI directives?
+A) Deposit taking NBFC (NBFC-D)
+B) Investment Company (Core Investment) (NBFC-CIC)
+C) Residuary Non-Banking Company (RNBC)
+D) Account Aggregator Companies (NBFC-AA)
+Answer: C
+
+Question 6. What are the four Layers of Regulatory structure for NBFCs based on their size/activity and perceived Base riskiness?
+A) Base layer / Middle Layer / Upper layer and Top Layer
+B) Bottom Layer / Lower Middle Layer / Upper Middle Layer and Top layer
+C) Layer First / Second / Third and Fourth
+D) Layer - Grade I / Grade II / Grade III and Grade IV
+Answer: A
+
+Question 7. Which layer of NBFC comprises Non-deposit taking NBFCs with asset size of Rs.1000 crore and above?
+A) NBFC- Base Layer (NBFC-BL)
+B) NBFC- Middle Layer (NBFC-ML)
+C) NBFC-Upper Layer (NBFC-UL)
+D) NBFC- Top Layer (NBFC-TL)
+Answer: B
+
+Question 8. In which Layer of NBFCs, there is a substantial increase in the potential systemic risk?
+A) NBFC- Base Layer (NBFC-BL)
+B) NBFC- Middle Layer (NBFC-ML)
+C) NBFC-Upper Layer (NBFC-UL)
+D) NBFC- Top Layer (NBFC-TL)
+Answer: C
+
+Question 9. In which Layer the Government owned NBFCs are placed as per scale based and activity based regulation?
+A) Base layer only
+B) Base or Middle layer as the case may be
+C) Upper Layer
+D) Top Layer
+Answer: B
+
+Question 10. Why NBFCs are required in the Financial System besides Banks in operation? (Choose the better option)
+A) NBFCs are rather close to the customer's place and have a detailed understanding of them
+B) NBFCs can also contribute to economic growth
+C) NBFCs could help in augmenting employment potential
+D) NBFCs adopt rather easy and customer friendly Standard Operating Procedures (SOPs) as compared to Commercial Banks
+Answer: A
+
+Question 11. To be an NBFC, a Financial Company should constitute how much percentage out of the total assets (net off by intangible assets)?
+A) Not less than 25%
+B) More than 50%
+C) A minimum of 10%
+D) Not exceeding 50%
+Answer: B
+
+Question 12. What type of loans are not extended by NBFC-MFIs?
+A) Unsecured loans
+B) Secured Loans
+C) Agricultural Loans
+D) Business Loans
+Answer: B
+
+Question 13. Which of the following NBFC entities will always remain in the Base layer as per the regulatory structure for NBFCs?
+A) HFC
+B) IFC
+C) NBFC-D
+D) NBFC-P2P
+Answer: D
+
+Question 14. Which of the following does not come under the NBFC-BL (Base Layer)?
+A) NBFC-P2P
+B) NBFC-MGC
+C) NBFC-AA
+D) NBFC-HFC
+Answer: D
+
+Question 15. NBFC accepting deposits from the public must have a minimum period of
+A) 12 months
+B) 6 months
+C) 90 days
+D) 45 days
+Answer: A
+
+Question 16. Which one of the following is not True with regard to NBFCs?
+A) NBFCs cannot accept deposits beyond 60 months
+B) NBFCs can issue cheque books to their depositors
+C) NBFCs cannot participate in payment and clearing systems
+D) DICGC guarantee for depositors not available for NBFCs
+Answer: B
+
+Question 17. What is the asset size of NBFCs, for being considered as systemically important?
+A) ₹200 crores and above
+B) ₹300 crores and above
+C) ₹500 crores and above
+D) ₹1000 crores and above
+Answer: C
+
+Question 18. Which of the following activity is not permitted for NBFCs?
+A) Leasing
+B) Hiring
+C) Chit business
+D) Agricultural implements
+Answer: C
+
+Question 19. Which regulatory authority oversees the functioning of NBFCs in India?
+A) NHB
+B) SEBI
+C) RBI
+D) Ministry of Company Affairs
+Answer: C
+
+Question 20. Which one of the following facilities cannot be provided by a NBFC?
+A) Home loan
+B) Gold Loan
+C) Cheque Book for withdrawal
+D) Personal Loan
+Answer: C

@@ -1,0 +1,141 @@
+Chapter: Assignment - Banking Fundamentals DRA Exam
+
+Q1. CASA denotes
+A) Demand deposits
+B) Hybrid deposits
+C) Term deposits
+D) Government deposits
+Answer: A
+
+Q2. At times "Temporary Overdraft" is allowed in -----------
+A) Savings account
+B) Current Account
+C) Term deposit account
+D) No such facility is possible in bank accounts
+Answer: B
+
+Q3. Basic Savings Bank Account (BSBDA) is permitted to be opened
+A) For all customers irrespective of their economic status
+B) Only for people belongs to "Below Poverty Line category"
+C) Only for small traders for their petty trades
+D) As an additional account to enable the customer for dedicated transactions
+Answer: A
+
+Q4. Term deposit is a time deposit for a fixed period with a
+A) Minimum period of one month and upto 10 years presently
+B) Minimum period of 6 months and upto 10 years presently
+C) Minimum period of 7 days and upto 10 years presently
+D) Minimum period of one year and upto 10 years presently
+Answer: C
+
+Q5. Banks should ensure that any remittance has to be effected only by debit to the customer account when the amount involved exceeds
+A) Rs.25000
+B) Rs.50000
+C) Rs.One lakh
+D) No such restriction
+Answer: D
+
+Q6. What is the minimum amount to be remitted through Real Time Gross Settlement (RTGS) mode?
+A) Rs.50000
+B) Rs.One lakh
+C) Rs.2 lakhs
+D) Rs.5 lakhs
+Answer: C
+
+Q7. Which Electronic Funds Transfer system presently operates in batches?
+A) SWIFT
+B) NEFT
+C) RTGS
+D) IMPS
+Answer: B
+
+Q8. IMPS (Interbank Mobile Payment Service) is a funds transfer service through --------
+A) Mobile phones / Internet banking / ATM
+B) National Unified USSD Platform
+C) Aadhar Enabled Payment System (AEPS)
+D) Aadhar Payments Bridge System
+Answer: A
+
+Q9. Which mode of Electronic Funds Transfer system facilitates remittance of funds faster through any feature phone even without internet connection?
+A) Immediate Payment Service
+B) National Unified USSD Platform
+C) Unified Payment Service 123 PAY
+D) Bharat QR
+Answer: C
+
+Q10. Which popular small savings scheme account can be opened at post offices and select branches of Public/Private Sector banks?
+A) Senior Citizen Savings Scheme (SCSS)
+B) Sukanya Samriddhi Yojana (SSY)
+C) Public Provident Fund (PPF)
+D) Atal Pension Yojana (APY)
+Answer: C
+
+Q11. PPF account can be opened for a duration of --------- years which can be further extended by -------- years (Complete the sentence by filling up the blanks)
+A) 10 years and 5 years respectively
+B) 15 years and 5 years respectively
+C) 10 years and 10 years respectively
+D) 5 years and 5 years respectively
+Answer: B
+
+Q12. Atal Pension Yojana is a Government scheme which is focussed on old age security and can be subscribed by a person aged between --------
+A) 18 years and 40 years
+B) 18 years and 50 years
+C) 18 years and 58 years
+D) 18 years and 60 years
+Answer: A
+
+Q13. What is the maximum investment amount that can be deposited under Senior Citizen Savings Scheme (SCSS)?
+A) Rs.10 lakhs
+B) Rs.15 lakhs
+C) Rs.20 lakhs
+D) Rs.25 lakhs
+Answer: C
+
+Q14. The entities who facilitate e-commerce sites and merchants to accept various payment instruments from the customers are ---------
+A) Business Correspondents
+B) Payment Aggregators / Payment Gateways
+C) Merchant Bankers
+D) Business Facilitators
+Answer: B
+
+Q15. Senior Citizen Savings Scheme can be opened by individual persons between the ages ----------
+A) 40 years and 60 years
+B) 50 years and 60 years
+C) Retired civilian employees above 55 years and below 60 years
+D) No such age ceiling
+Answer: C
+
+Q16. For which type of account, a Bank does not pay interest to the account holder?
+A) Current accounts
+B) Recurring Deposit
+C) Money Multiplier Deposit
+D) Savings Bank account
+Answer: A
+
+Q17. In BSBDA accounts, the withdrawals per month including ATM is capped at
+A) 8
+B) 12
+C) 4
+D) 30
+Answer: C
+
+Q18. Upto what amount each depositor in a Bank is insured for both principal and interest held in same capacity and same right?
+A) ₹ 2.5 lakhs
+B) ₹ 2 lakhs
+C) ₹ 1 lakh
+D) ₹ 5 lakhs
+Answer: D
+
+Q19. Which type of deposit enables a customer to deposit an agreed amount in the same account every month for a contracted period?
+A) Fixed Deposit
+B) Recurring Deposit
+C) Money Multiplier Deposit
+D) Savings Bank account
+Answer: B
+
+Q20. Banks have capped the acceptance of cash upto which amount for Remittances like DD, TT etc.?
+A) ₹ 50000
+B) ₹ 1 lakh
+C) ₹ 20000
+D) ₹ 25000
+Answer: A

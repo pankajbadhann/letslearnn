@@ -1,0 +1,140 @@
+Chapter: Non-Banking Financial Companies (NBFCs) – DRA Exam
+Question 1. What is the minimum credit rating required for an NBFC to accept deposits from the public?
+A) BBB
+B) AAA
+C) A+
+D) BB
+Answer: A
+
+Question 2. What are the types of NBFCs that primarily deal with the acquisition of shares, stocks, bonds and debentures?
+A) Asset Finance Company (NBFC-AFC)
+B) Infrastructure Finance Company (NBFC-IFC)
+C) Investment Company (NBFC-IC)
+D) Loan Company (NBFC-LC)
+Answer: C
+
+Question 3. How many layers are there in the regulatory structure for NBFCs based on their size, activity and perceived risk?
+A) 4
+B) 6
+C) 3
+D) 8
+Answer: A
+
+Question 4. If an NBFC defaults in repayment of deposits, what action can depositors take?
+A) Depositors can approach the Company Law Board to recover their deposits
+B) Depositors can approach the Consumer Forum to recover their deposits
+C) Depositors can file a civil suit in court to recover their deposits
+D) All of the above
+Answer: D
+
+Question 5. What is the minimum and maximum period for which Residuary NBFCs can accept deposits from the date of receipt of such deposits?
+A) 12 months and 84 months
+B) 36 months and 60 months
+C) 12 months and 60 months
+D) 12 months and 72 months
+Answer: A
+
+Question 6. Under which layer of the regulatory structure for NBFCs is the NBFC-Peer to Peer Lending Platform (NBFC-P2P) placed?
+A) Base Layer
+B) Middle Layer
+C) Upper Layer
+D) Top Layer
+Answer: A
+
+Question 7. What is a Systemically Important NBFC?
+A) NBFCs that are very important to the country
+B) NBFCs having a good system for lending
+C) NBFCs whose activities have an impact on the overall economy and financial stability
+D) NBFCs owned by large companies
+Answer: C
+
+Question 8. What is the ceiling prescribed by RBI for IPO funding per borrower by NBFCs?
+A) Rs. 10 lakh
+B) Rs. 1 crore
+C) Rs. 50 lakh
+D) No such ceiling
+Answer: D
+
+Question 9. What is a Residuary Non-Banking Company (RNBC)?
+A) A category of NBFC whose principal business is receiving deposits under any scheme or arrangement, but investment is not its principal business
+B) These NBFCs are required to maintain investments as per RBI directives along with liquid assets
+C) Both (A) and (B)
+D) Either (A) or (B)
+Answer: C
+
+Question 10. A company that carries on the business of a financial institution and is not a bank is called a:
+A) Non-Banking Corporation (NBC)
+B) Public Corporation
+C) Financial Corporation
+D) Non-Banking Financial Corporation/Company (NBFC)
+Answer: D
+
+Question 11. Non-Banking Financial Companies (NBFCs) can be in which of the following forms?
+A) Government
+B) Public Limited Companies
+C) Private Limited Companies
+D) All of the above
+Answer: D
+
+Question 12. NBFCs are classified into Deposit-taking NBFCs (NBFC-D) and Non-Deposit-taking NBFCs (NBFC-ND) based on:
+A) Activities
+B) Liabilities
+C) Business activities
+D) None of the above
+Answer: B
+
+Question 13. Which of the following are the sub-categories of Non-Deposit-taking NBFCs (NBFC-ND)?
+A) Systemically Important Non-Deposit-taking NBFCs (NBFC-ND)
+B) Other Non-Deposit-taking NBFCs (NBFC-ND)
+C) Both A and B
+D) None of the above
+Answer: C
+
+Question 14. What is the principal business of an Investment and Credit Company (NBFC-ICC)?
+A) Lending and investment
+B) Financial infrastructure sector
+C) Investment in shares
+D) Facilitating promoters/promoter groups in setting up new banks
+Answer: A
+
+Question 15. What is the full form of NBFC-IDF?
+A) Non-Banking Financial Company – Infrastructure Debt Fund
+B) Non-Banking Financial Company – Infrastructure Deposit Fund
+C) Non-Banking Financial Company – Innovation Deposit Fund
+D) Non-Banking Financial Company – Innovation Debt Fund
+Answer: A
+
+Question 16. Which of the following is a Non-Deposit-taking NBFC that holds shares of banking companies and other financial services companies?
+A) Housing Finance Companies (NBFC-HFC)
+B) Residuary Non-Banking Company (RBNC)
+C) Non-Operative Financial Holding Companies (NBFC-NOFHC)
+D) Mortgage Guarantee Companies (NBFC-MGC)
+Answer: C
+
+Question 17. Who is involved in collecting and providing information about customers' financial assets in a consolidated, organised and retrievable manner to customers or others as specified by the customers?
+A) Mortgage Guarantee Companies (NBFC-MGC)
+B) Account Aggregator Companies (NBFC-AA)
+C) Housing Finance Companies (NBFC-HFC)
+D) Residuary Non-Banking Company (RBNC)
+Answer: B
+
+Question 18. Which of the following is one of the methods of obtaining finance for business?
+A) Peer-to-Business Lending (P2B Lending)
+B) Business-to-Peer Lending (B2P Lending)
+C) Business-to-Business Lending (B2B Lending)
+D) Peer-to-Peer Lending (P2P Lending)
+Answer: D
+
+Question 19. What is the principal business of a Residuary Non-Banking Company (RNBC)?
+A) Receiving securities
+B) Accepting deposits
+C) Receiving advances
+D) All of the above
+Answer: B
+
+Question 20. NBFCs can contribute to the growth of which of the following sectors?
+A) Infrastructure and Transport
+B) Agriculture
+C) Both A and B
+D) None of the above
+Answer: C

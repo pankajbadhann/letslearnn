@@ -1,0 +1,142 @@
+Chapter: Assignment - Loan Documentation – DRA Exam
+
+Question 1. Which one of the following statement is correct?
+A) For Providing personal guarantee to the bank on behalf of a borrower, commission may be paid to the guarantor by the bank
+B) For Providing personal guarantee to the bank on behalf of a borrower, commission may be paid to the guarantor by the borrower
+C) For Providing personal guarantee to the bank on behalf of a borrower, commission may be paid to the guarantor by the borrower and also the bank
+D) No commission or incentive should be paid to the guarantor either by the bank or the borrower
+Answer: D
+
+Question 2. What is the period of limitation for a DPN?
+A) 3 years including the date of execution
+B) 2 years after execution
+C) 3 years excluding the date of execution
+D) DPN has no limitation period
+Answer: C
+
+Question 3. In case of a loan to a partnership firm. Who is required to execute the loan documents to the bank?
+A) Anyone partner on behalf of the firm
+B) All the partners on behalf of the firm
+C) All the partners on behalf of the firm and also on their individual capacity
+D) Only the managing partner of the firm
+Answer: C
+
+Question 4. In case of a loan against listed Equity shares sanctioned to an individual, the DPN got time barred. The borrower refused to renew the document. Will the bank be able to recover the loan?
+A) No. The bank has lost the loan
+B) Since the charge created on the equity shares is Pledge, the bank can invoke the pledge and sell the shares in the market and realise the market sale value and appropriate the proceeds to the loan.
+C) Apart from option b) above, the bank can file a suit for recovery of shortfall if any
+D) Yes by threatening the borrower to pay
+Answer: C
+
+Question 5. How is the loan document to be filled before execution?
+A) All the blanks should be filled
+B) It should be filled with same ink, same handwriting and by the same person in single sitting
+C) It should be filled without any alteration, overwriting or cutting
+D) All the above
+Answer: D
+
+Question 6 of 20
+Where is the Bank required to register Particulars of creation, modification or satisfaction of security interest in hypothecation of plant and machinery, stocks, debts including book debts or receivables, whether existing or future?
+A) Sub Registrar's office
+B) CERSAI
+C) ROC
+D) RTO
+Answer: B
+
+Question 7. If the documents executed by the borrower is allowed to get time barred, what is the remedy for the bank?
+A) The bank can request the borrower to renew the time-barred documents
+B) If there is any part payment made by the borrower with his signature, a fresh limitation will run from the date of part payment
+C) If the loan is secured by mortgage, he may file a mortgage suit for recovery as the mortgage has a longer limitation of 12 years
+D) All the above
+Answer: D
+
+Question 8. What is the initial time period for registration of charges by a company and what is the grace period available for delay in registering the charge?
+A) 30 days and 360 days
+B) 30 days and another 30 days
+C) 30 days and another 270 days
+D) 30 days and 300 days
+Answer: C
+
+Question 9. Whether the mortgage by deposit of title deeds with the bank (Equitable Mortgage) requires stamping and registration?
+A) Yes throughout India
+B) No throughout India
+C) Required in some states and not in some states. Banker has to ascertain whether EM requires compulsory registration in his place of posting
+D) Registration is only optional for the bank
+Answer: C
+
+Question 10. In case of a term loan agreement where the loan is repayable in 6 half yearly equal instalments with interest, what is the limitation period normally?
+A) 3 years from date of loan
+B) 3 years for each instalment from due date of that instalment
+C) 3 years from the end of the repayment period
+D) 3 years from date of first default
+Answer: B
+
+Question 11. The first step in the process of documentation procedure is -:
+A) Filling the document
+B) Selection of correct set of documents
+C) Stamping
+D) None of the above
+Answer: B
+
+Question 12. At the time of renewal or if there is variation in the limit or amount originally sanctioned by the bank, it is necessary to _____________?
+A) Obtain a fresh set of documents
+B) Keep the old documents with certain deeds
+C) Both (a) and (b)
+D) None of the above
+Answer: C
+
+Question 13. Registration of documents executed involves the following steps -:
+A) Registration of charge on movables
+B) Registration of Power of Attorney
+C) Requirement of witness
+D) All of the above
+Answer: D
+
+Question 14. As per the Limitation Act, What is the period of limitation for a DPN?
+A) Three years from the date of execution
+B) Five years from the date of execution
+C) Twelve years from the date of execution
+D) No such limitation period
+Answer: A
+
+Question 15. If a particular document requires registration under Registration Act and is not registered,
+A) It loses its legal validity.
+B) Such a document is rendered inoperative and unenforceable
+C) It becomes inadmissible in evidence
+D) All of the above
+Answer: D
+
+Question 16. A loan document should be stamped in accordance with the Indian Stamp Act.
+A) Yes
+B) No
+C) Incorrect
+D) None of the above
+Answer: A
+
+Question 17. Which of the below step is important for loan documentation?
+A) Selection of correct set of documents
+B) Stamping and valid documents
+C) Execution and legal formalities
+D) All of the above
+Answer: D
+
+Question 18. As per the Stamp Act, a document executed in India shall be stamped:
+A) Only before execution
+B) At any time, but before filing suit
+C) Within 30 days after execution
+D) Before or at the time of execution
+Answer: D
+
+Question 19. One of the following statements is not true:
+A) The Court cannot condone delay in filing suit, if the document is time-barred.
+B) If a demand promissory note is not stamped before or at the time of execution in India, the defect can be set right by paying penalty.
+C) When the borrower acknowledges the debt before the expiry of limitation period, the period of limitation is extended by one more period.
+D) If the borrower makes part payment into the loan account before the expiry of limitation period, the period of limitation is extended by one more period.
+Answer: A
+
+Question 20. Under the Companies Act, 2013 a charge includes:
+A) Mortgage
+B) Promissory Note
+C) Bill of Exchange
+D) Letter of credit
+Answer: A

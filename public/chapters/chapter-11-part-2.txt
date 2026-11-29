@@ -1,0 +1,140 @@
+Chapter: Loan Recovery Methods – DRA Exam
+Question 1. Who is empowered to issue notices under SARFAESI Act for recoveries of Bank Loans?
+A) Bank Manager
+B) Bank Zonal Manager
+C) Concerned Local Courts
+D) Authorised Officer
+Answer: D
+
+Question 2. Arriving at Compromise settlement between the lender and the borrower, is done through the process of
+A) Negotiation
+B) Discussion
+C) Lender Discretion
+D) Borrower Discretion
+Answer: A
+
+Question 3. Which value will be vital, while arriving at a compromise proposal?
+A) Value of securities declared at the time of sanction
+B) Present Value of securities as per market trends
+C) Value of securities as assessed by the Bank
+D) Present realisable value of securities estimated conservatively
+Answer: D
+
+Question 4. Which of the following is a court mode of recovery from the borrower?
+A) Compromise Proposal
+B) Filing of suits
+C) One-time settlement
+D) Recoveries through Lok Adalats
+Answer: B
+
+Question 5. Generally the amount negotiated through a compromise proposal must be paid by the borrower within a period of
+A) 30 days
+B) 60 days
+C) 3 months
+D) 7 days
+Answer: C
+
+Question 6. The repayment period for a loan should be fixed based on which one of the following factors?
+A) Borrower's networth
+B) Borrower's expected future cash flows
+C) Borrower's business standing
+D) Borrower's credit worthiness
+Answer: B
+
+Question 7. How many days notice should be given to the borrower by the bank before taking action under SARFAESI Act?
+A) 30 days
+B) 60 days
+C) 45 days
+D) 15 days
+Answer: B
+
+Question 8. Under what legal act Lok Adalats are organised?
+A) Indian Contract Act
+B) Legal Services Authorities Act
+C) DRT Act
+D) SARFAESI Act
+Answer: B
+
+Question 9. Under what conditions can the bank invoke SARFAESI Act in respect of all non-agricultural NPA loan accounts?
+A) Only when the outstanding in the loan account is more than Rs.1 lakh
+B) Only where the overdues are more than 20% of the principal loan amount and interest charged thereon
+C) Only where both conditions (A) and (B) are satisfied
+D) Only where at least one of the conditions (A) and (B) is satisfied
+Answer: C
+
+Question 10. Where shall the bank file a suit for recovery of dues against an agriculturist when the total amount payable with interest is Rs.25,80,000?
+A) Debt Recovery Tribunal of the state where the bank is located
+B) High Court of the State concerned
+C) Supreme Court of India
+D) NCLT
+Answer: A
+
+Question 11. Under IBC 2016, what is the normal time period stipulated for a Corporate Insolvency Resolution Procedure?
+A) 1 year
+B) 180 days
+C) 180 days or within an extended period of 90 days and mandatorily within 330 days overall
+D) As early as possible but within 1 year
+Answer: C
+
+Question 12. Once the bank takes possession of the security under SARFAESI Act and the borrower wants to raise any objection, within how many days the borrower has to approach the DRT?
+A) 7 days
+B) 30 days
+C) 45 days
+D) 15 days
+Answer: C
+
+Question 13. If the notice sent under Sec.13(2) of the SARFAESI Act gets returned undelivered, what should the bank do?
+A) Personally hand deliver the notice
+B) Paste the notice on the last known address of the borrower
+C) A paper publication of the notice may be made in 2 widely published newspapers of which one should be in vernacular language
+D) Paste the notice in some public place near to the residence of the borrower
+Answer: C
+
+Question 14. Under the Insolvency and Bankruptcy Code 2016 (IBC 2016) what is the minimum amount of default to initiate Corporate Insolvency Resolution Procedure (CIRP)?
+A) Rs.10 lakh
+B) Rs. One crore
+C) Rs.10 crore
+D) Rs.50 lakh
+Answer: B
+
+Question 15. In case of a defaulted loan, can the bank proceed against the guarantor first before proceeding against the principal borrower?
+A) Bank can proceed against both simultaneously
+B) Bank can proceed against the guarantor first as the liability of the surety is co-existent with that of the principal debtor
+C) No. Bank has to first proceed against the Principal debtor
+D) Guarantor is not liable until the borrower has been declared insolvent
+Answer: B
+
+Question 16. While considering Compromise Proposals of NPA accounts how the Banks will ensure that the loss to the bank is minimal?
+A) By demanding full amount of overdues from the borrower and guarantor
+B) By comparing the value of the loan to the value of the securities available and obtaining the maximum amount
+C) By ensuring that the NPV of the settlement amount receivable is not less than the NPV of the realisable value of securities
+D) By demanding the Minimum Recoverable Amount as per the Policy of the bank
+Answer: C
+
+Question 17. The SARFAESI was passed in the year?
+A) 2003
+B) 2006
+C) 2002
+D) 2010
+Answer: C
+
+Question 18. Which of the below are the acts for Loan recovery?
+A) SARFAESI Act
+B) Lok Adalat Act
+C) Local Recovery Act
+D) All of the above
+Answer: D
+
+Question 19. DRT’s can entertain cases for recovery for Rs?
+A) 20 Lakhs and above
+B) 10 Lakhs
+C) 50 Lakhs
+D) 100 Lakhs
+Answer: A
+
+Question 20. The SARFAESI Act specifies how many conditions for enforcing the rights by a creditor?
+A) 2
+B) 3
+C) 4
+D) 5
+Answer: C

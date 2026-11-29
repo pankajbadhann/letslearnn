@@ -1,0 +1,141 @@
+Chapter: Assignment - Loans and Advances – DRA Exam
+
+Question 1. What type of loan is undesirable for extending?
+A) Loans for consumption purposes
+B) Loans for speculative purposes
+C) Loans for conducting social functions
+D) Loans for purchase of consumer durables
+Answer: B
+
+Question 2. Which one among the given options is one of the cardinal principles of lending?
+A) Risk diversification
+B) Peer Bank comparison
+C) Market trend analysis of loan products
+D) Customer analysis
+Answer: A
+
+Question 3. In respect of loans and advances being extended, which one among the given options does not fall under the category of "Fall back security"?
+A) Hypothecation of crops for loans given to farmers
+B) Jewels Pledged for Jewel loan
+C) Mortgage of House property for Housing loan
+D) Articles kept in locker of the Bank for safe custody
+Answer: D
+
+Question 4. One among the 5 "Cs" being analysed while lending is "Conditions". Here, "Conditions" refer to -----------------
+A) Physical condition of the borrower customer
+B) Social conditions of the borrower customer
+C) Economic and market conditions of the activity/product being pursued by the borrower customer
+D) Environmental conditions of the locality where the borrower is residing
+Answer: C
+
+Question 5. Credit Information Bureau of India Ltd.(CIBIL) score is a 3 digit number that represents the credit worthiness of a person. What is an ideal score for extending credit?
+A) CIBIL Score in the range between 400 and 500
+B) CIBIL Score in the range between 500 and 600
+C) CIBIL Score of 700 and above
+D) No such ideal score. It is as per the credit decision of the lender
+Answer: C
+
+Question 6. Which factor out of the options given, has more weightage that affects the credit score?
+A) Payment history of the person
+B) Total amount of debt
+C) Loan type and duration of such loan
+D) Total credit enquiries made by the person
+Answer: A
+
+Question 7. Which among the given options is more effective to improve the CIBIL Score?
+A) Offering more additional securities to cover the loan limit being applied
+B) Giving standing instructions to make auto-debit of the loan EMI from the savings account to ensure regular payment of loan dues
+C) Reviewing the Credit Report periodically
+D) Availing low credit
+Answer: B
+
+Question 8. In what type of Loans and advances the "Credit risk" is more?
+A) Fund based loan limit
+B) Non-fund based loan limit
+C) Both Fund and Non-Fund based limits without any difference in credit assessment for risk factor
+D) Loans extended without any fall back securities
+Answer: A
+
+Question 9. Name the type of loan facility which is in the form of running account extended to meet the operating expenses of a Firm?
+A) Bridge Loan
+B) Working Capital Loan (Cash credit/Overdraft)
+C) Retail Loan
+D) Business Loan
+Answer: B
+
+Question 10. What is the types of loan which is repayable on demand?
+A) Loan for purchase of consumer durables
+B) Credit Card facility
+C) Cash Credit/Overdraft
+D) Term loan
+Answer: C
+
+Question 11. The loans extended to High Net Worth Individuals(HNIs) against shares come under the category of --------------.
+A) Retail Loans
+B) Corporate Loans
+C) Loans to MSME
+D) Loans against investment
+Answer: D
+
+Question 12. The quantum of loan amount in Housing Loans for construction of house is decided based on individual assessment of -------------.
+A) Cost of housing site
+B) Cost of housing site + Cost of construction
+C) Cost of housing site + Cost of construction + cost towards interior decoration if needed
+D) Project cost submitted by the customer as given by the Building contractor
+Answer: B
+
+Question 13. How the loans extended for car-taxis and auto-rickshaws are categorised?
+A) Public Transport System
+B) Small Road Transport Operator under Retail category
+C) Commercial vehicles
+D) Small duty vehicles under business category
+Answer: B
+
+Question 14. What types of items/articles given are not permitted for purchase under "Loans for purchase of consumer durables?
+A) Mobiles
+B) Music System
+C) Electric Oven
+D) Jewellery and Gold Ornaments
+Answer: D
+
+Question 15. Loans given for the purchase of Tractors for farm use is classified as -------------------.
+A) Agricultural Loans -Farm Mechanisation
+B) Equipment Loan under MSME
+C) Transport Operator
+D) Vehicle Loans
+Answer: A
+
+Question 16. Name the Scheme which provides credit support to Farmers to meet their cultivation and Investment needs
+A) Pradhan Mantri Fasal Bima Yojana (PMFBY)
+B) Kisan Credit Card Scheme
+C) Pradhan Mantri Mudra Yojana (PMMY)
+D) Pradhan Mantri Awas Yojana (PMAY)
+Answer: B
+
+Question 17. Micro Enterprises under MSME sector is classified based on the investment in Plant and Machinery and Annual turnover respectively as------------------
+A) Rs. 1 Crore and Rs.5 Crore
+B) Rs. 10 Crore and Rs.50 Crore
+C) Rs. 50 Crore and Rs.250 Crore
+D) Rs. 5 Crore and Rs.25 Crore
+Answer: A
+
+Question 18. What is "Shishu" loan?
+A) It is a type of Education loan extended to Minor
+B) It is a type of MUDRA loan wherein loans upto Rs.50000/ is extended for small enterprises
+C) It is a type of MUDRA loan wherein loans from 50001 upto Rs.5 lakh is extended
+D) It is a type of MUDRA loan wherein loans from 5,00,001 upto Rs.10 Lakh is extended
+Answer: B
+
+Question 19. What are "Weaker Section Loans"?
+A) Loans extended to elderly people to meet their Medical expenses
+B) Loans extended only to Women category
+C) Loans extended to both economically and socially weaker section category
+D) Interest free Loans extended to people of no means
+Answer: C
+
+Question 20. The basic aim of Credit Guarantee Fund Trust for Micro and Small Enterprises (CGTMSE) is------------------
+A) To facilitate the entrepreneurs to avail collateral security free loans
+B) To facilitate small business enterprises to have market competitive cover against Corporate Business Giants
+C) To facilitate and encourage Start up units to avail loan facility with minimum security available with them
+D) To provide 100% guarantee coverage for credit if account becomes default / NPA
+Answer: A

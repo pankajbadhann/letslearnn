@@ -1,0 +1,450 @@
+Chapter: Assignment 6 – Banking Fundamentals DRA Exam
+Q1. What steps the Bank must take, before taking a decision to proceed legally or recall of the loan?
+
+A) Newspaper advertisement about the recovery
+B) Reminder through Post card
+C) Written notice to borrower demanding repayment
+D) Serve legal notice to the borrower
+
+Answer: C) Written notice to borrower demanding repayment
+
+Q2. Which one of the following is considered as harassment by the lender, in the course of loan recoveries?
+
+A) Meeting the borrower at his residence
+B) Bothering the borrower at odd hours
+C) Meeting the borrower at his place of work as agreed mutually
+D) Calling the borrower in mobile to fix up visit for recovery
+
+Answer: B) Bothering the borrower at odd hours
+
+Q3. Who is named as a 'Wilful Defaulter' by the lender?
+
+A) Who is really unable to pay due to unforeseen losses in business
+B) Who has become disabled due to an accident and unable to run the business
+C) Who could not run the business because of resignation of a key person in business
+D) Who has capacity to repay but delaying indefinitely, evading DRA
+
+Answer: D) Who has capacity to repay but delaying indefinitely, evading DRA
+
+Q4. What is the purpose of the Fair Practices Code for Lenders?
+
+A) To ensure transparency and fairness in every stage of a loan from onboarding to closure
+B) To restrict lenders from offering undue competitive interest rates
+C) To allow lenders complete freedom in loan pricing
+D) To promote unfair practices in loan transactions
+
+Answer: A) To ensure transparency and fairness in every stage of a loan from onboarding to closure
+
+Q5. Which entities are covered by the Fair Practices Code?
+
+A) Banks
+B) NBFC
+C) All Entities regulated by RBI
+D) RBI
+
+Answer: C) All Entities regulated by RBI
+
+Q6. In case of a request for transfer of a loan to another bank by the borrower, within how many days the bank has to communicate its objection, if any?
+
+A) 14 days
+B) 21 days
+C) 1 month
+D) No time limit
+
+Answer: B) 21 days
+
+Q7. What should be mode of disbursement of loans by NBFCs as per Fair Practices Code?
+
+A) Only cash
+B) By cheque or Online transfer to borrower's bank account
+C) Maximum cash disbursement up to Rs. 20,000
+D) Both options (B) & (C)
+
+Answer: D) Both options (B) & (C)
+
+Q8. What is the intent of levying penal interest/charges by banks/NBFCs in case of defaults/non-compliance by the borrower with the terms on which credit facilities were sanctioned?
+
+A) To inculcate a sense of credit discipline
+B) As a revenue enhancement tool over and above the contracted rate of interest
+C) Lending institutions have the operational autonomy to formulate Board-approved policy for levy of penal rates of interest
+D) Both A and C
+
+Answer: D) Both A and C
+
+Q9. As per the Fair Practices Code for lenders, interest on loans disbursed should be charged from which date?
+
+A) Date of sanction of loan
+B) Date of execution of loan agreement
+C) Date of the cheque
+D) Date of actual disbursement of the funds to the customer
+
+Answer: D) Date of actual disbursement of the funds to the customer
+
+Q10. As per the Fair Practices Code for lenders, in the case of disbursal or repayment of loans during the course of the month, how should the interest be calculated on the loan for that month?
+
+A) For all the days in the month
+B) For one complete month
+C) Bank/NBFC should charge interest only for the period (actual number of days in that month) for which the loan was outstanding
+D) Depends on the individual bank/NBFC's policy
+
+Answer: C) Bank/NBFC should charge interest only for the actual number of days for which the loan was outstanding
+
+Q11. At the time of sourcing a loan product, which one of the following will not be provided by banks as part of the loan application form?
+
+A) Information about the interest rates along with the annualised rates of interest, whether floating or fixed
+B) Interest-free period for the loan
+C) Pre-payment options and charges, if any
+D) Fees/charges payable for processing, the amount of such fees refundable if loan is not sanctioned/disbursed
+
+Answer: B) Interest-free period for the loan
+
+Q12. Which out of the given banking functions are not permitted to NBFCs?
+
+A) Accepting deposits
+B) Selling Third Party Products like Insurance Policies under tie-up
+C) Compliance of Fair Practices Code of RBI in collection process
+D) Participation in clearing house operations as part of payment and settlement system
+
+Answer: D) Participation in clearing house operations as part of payment and settlement system
+
+Q13. What should not be used as a substitute for due diligence as a step of assessment of the borrower's loan application?
+
+A) Margin and security
+B) Approach and style
+C) Strict judgement
+D) Relying on a source for information
+
+Answer: A) Margin and security
+
+Q14. NBFCs are not allowed to lend which type of loans because the rate of interest is high and collection through DRAs is not permitted?
+
+A) Personal Loans
+B) Housing Loans
+C) Agricultural Loans
+D) Gold Loans
+
+Answer: C) Agricultural Loans
+
+Q15. ___ is an agreement wherein the lender funds to the borrower with a condition that the borrower will return it along with the interest as per the terms and conditions as agreed upon.
+
+A) Loan
+B) Collateral
+C) Security
+D) Contract
+
+Answer: A) Loan
+
+Q16. Unsecured loans without any collateral are generally which type of loans?
+
+A) Personal Loans
+B) Gold Loans
+C) Vehicle Loans
+D) Home Loan
+
+Answer: A) Personal Loans
+
+Q17. Which loan meets a borrower's immediate financial needs for personal purposes such as house renovation, wedding, medical emergency, or vacation?
+
+A) Secured Loans
+B) Unsecured Loans
+C) Business Loans
+D) Other Loans
+
+Answer: B) Unsecured Loans
+
+Q18. What is the asset created out of the credit facility extended to the borrower and/or which is directly associated with the business/project of the borrower for which the credit facility has been extended?
+
+A) Primary security
+B) Secondary security
+C) Collateral security
+D) Other security
+
+Answer: A) Primary security
+
+Q19. Collateral is demanded for which type of loans?
+
+A) Business Loans
+B) Secured Loans
+C) Unsecured Loans
+D) Both A and B
+
+Answer: D) Both A and B
+
+Q20. Retail loans to customers for purchasing consumer articles like a refrigerator, TV, Laptop, etc. are known as which type of loans?
+
+A) Home Loan
+B) Gold Loans
+C) Business Loans
+D) Consumer Loans/Consumer Durable Loans
+
+Answer: D) Consumer Loans/Consumer Durable Loans
+
+Q21. NBFCs ask for hypothecation of the vehicle and registering the charge with the RTO while providing which loans?
+
+A) Business Loans
+B) Vehicle Loans
+C) Retail Loans
+D) Gold Loans
+
+Answer: B) Vehicle Loans
+
+Q22. Which loans meet the gaps in the funds of business to meet working capital requirements (on a term loan basis), purchase of assets for business or meet emergency requirements such as repairs to machinery?
+
+A) Business Loans by NBFC
+B) Secured Loans by NBFC
+C) Unsecured Loans by NBFC
+D) Personal Loans by NBFC
+
+Answer: A) Business Loans by NBFC
+
+Q23. NBFCs which are specialised in housing finance companies for financing affordable housing are regulated by ___?
+
+A) Reserve Bank of India (RBI)
+B) National Housing Bank
+C) Both A and B
+D) Securities and Exchange Board of India (SEBI)
+
+Answer: A) Reserve Bank of India (RBI)
+
+Q24. What will the NBFCs provide to persons who are interested in investing in IPOs and taking advantage of listing price versus IPO price?
+
+A) Advice them
+B) Finance them
+C) Become their Guardian
+D) Become their Guarantor
+
+Answer: B) Finance them
+
+Q25. In case of small loans up to Rs. 2 lakh, the lenders should convey in _____ the main reason for any rejection of loan applications.
+
+A) Writing
+B) Speech
+C) Verbally
+D) Personally
+
+Answer: A) Writing
+
+Q26. What is Fair Practices Code (FPC) and what is its purpose?
+
+A) Giving fair treatment to all customers irrespective of their economic status
+B) Regulatory guidelines on practices to be used in companies while dealing with the customers
+C) Keeping the infrastructure of the Company in a fair and user-friendly manner for better customer service
+D) Exhibiting proactive behaviour in dealing with the customers
+
+Answer: B) Regulatory guidelines on practices to be used in companies while dealing with the customers
+
+Q27. Which one out of the following options does not come under the Fair Practices Code (FPC)?
+
+A) Soliciting customers
+B) Hours of calling the customer
+C) Facilitating the customer to express his common grievance through Social Media for resolution
+D) Keeping privacy of customer information on loan details
+
+Answer: C) Facilitating the customer to express his common grievance through Social Media for resolution
+
+Q28. As per FPC, all communications to the customer should be __________.
+
+A) In the language understood by the customer
+B) In vernacular language only
+C) Uniformly in English only
+D) Read out for the understanding of the customer in detail
+
+Answer: A) In the language understood by the customer
+
+Q29. As per Fair Practices Code (FPC), what is an important thing expected from NBFC upon loan sanction?
+
+A) Informing the customer that the loan is offered as per his/her request and repayment is to be regular
+B) Conveying in writing all the terms and conditions of loan sanction and explaining the same in vernacular as understood by the borrower
+C) Giving a copy of sanction and asking the borrower to acknowledge
+D) Giving back all the credentials collected from the borrower
+
+Answer: B) Conveying in writing all the terms and conditions of loan sanction and explaining the same in vernacular as understood by the borrower
+
+Q30. What type of rate of interest is to be charged for the loan extended by the NBFCs?
+
+A) Simple interest rate
+B) Annualised floating rate
+C) Flat rate
+D) Compounding interest rate covering all the incidental charges
+
+Answer: B) Annualised floating rate
+
+Q31. What should the NBFCs do once the loan given is fully paid and closed by the borrower?
+
+A) Giving closure intimation to the borrower and guarantor, if any
+B) Assuring fresh loan to the borrower as and when needed
+C) Releasing all securities given subject to any legitimate right or lien for any other claim that may have against the borrower
+D) Taking a backup of all data/information pertaining to the customer in the loan system for future use
+
+Answer: C) Releasing all securities given subject to any legitimate right or lien for any other claim
+
+Q32. For what type of loans extended by NBFCs is the repossession clause applicable?
+
+A) Personal Loans
+B) Consumer Loan
+C) Vehicle Loans
+D) Credit card dues
+
+Answer: C) Vehicle Loans
+
+Q33. What type of borrowers are extended loans by NBFC-MFIs?
+
+A) Mid-Corporate Companies dealing with consumer durables
+B) Farm Producer Companies who act as facilitators for Farmers
+C) Weaker section borrowers living Below Poverty Line
+D) Salaried class people for housing
+
+Answer: C) Weaker section borrowers living Below Poverty Line
+
+Q34. Which one of the given features is more important for the NBFC extending loan against gold jewellery?
+
+A) Adequate storage space/facility for safe keeping/safe custody of jewels pledged
+B) Availability of Jewel appraiser for assaying
+C) Assaying machinery for assessing the quality of jewels
+D) Availability of skilled staff for handling the portfolio
+
+Answer: A) Adequate storage space/facility for safe keeping/safe custody of jewels pledged
+
+Q35. Which one of the following exhibits/display items does not fit into the statutory exhibits/displays to be made in branch premises of Banks/NBFCs?
+
+A) Business hours board
+B) Exhibits showing the Loan Product features
+C) Break hours for Lunch
+D) Exhibit on Grievance Redressal mechanism including the name of Grievance Redressal Officer
+
+Answer: C) Break hours for Lunch
+
+Q36. If the Code of Conduct is violated by the DRA, who is made responsible for such lapses?
+
+A) Concerned Debt Recovery Agent for having violated the code
+B) Concerned Bank/NBFC as Principal who engaged the Agent without making proper assessment of DRA and without giving proper training to DRA on code practices
+C) Concerned borrower customer who instructed the DRA which leads to violation of Code
+D) Concerned Supervisory official under whose control the DRA operates
+
+Answer: B) Concerned Bank/NBFC as Principal
+
+Q37. Who is empowered to initiate actions against erring Banks/NBFCs for non-compliance/violation of Fair Practices Code, including penalty?
+
+A) Regulator of the Banks/NBFCs concerned
+B) Grieved customer/borrower
+C) Grievance Redressal Officer
+D) Board of Banks/NBFCs concerned
+
+Answer: A) Regulator of the Banks/NBFCs concerned
+
+Q38. Fair Practices Code for NBFCs is aimed at regulating:
+
+A) Customer Service
+B) Lending Institutions
+C) Lending modes
+D) Lending rates
+
+Answer: A) Customer Service
+
+Q39. What type of interest should be informed to borrowers through NBFC as per Code?
+
+A) Annualised rates
+B) Monthly rates
+C) Quarterly rates
+D) Half-yearly rates
+
+Answer: A) Annualised rates
+
+Q40. Changes in interest rates and charges by NBFC could be implemented from:
+
+A) Retrospective date
+B) Prospective date
+C) As and when decided by the NBFC, even if retrospective or from month beginning
+D) While interest rates could be from prospective, charges could be from retrospective date
+
+Answer: B) Prospective date
+
+Q41. As per the FPC code for NBFCs, which of the following is to be shared in a transparent manner on the website of NBFC?
+
+A) Margin
+B) Other Charges
+C) Processing Fees
+D) Approach for gradation of risks
+
+Answer: D) Approach for gradation of risks
+
+Q42. In the loan card issued by NBFCs-MFI, the entries in the loan card should be in which of the following languages?
+
+A) English
+B) Vernacular language
+C) Hindi
+D) Operational language of the MFI
+
+Answer: B) Vernacular language
+
+Q43. As per the Fair Practices Code for applicable NBFC, all communications to the borrower shall be in what language?
+
+A) English
+B) Hindi
+C) In the vernacular language or a language as understood by the borrower
+D) Any Indian language
+
+Answer: C) In the vernacular language or a language as understood by the borrower
+
+Q44. Which one of the following information need not be available in the sanction letter given by the NBFCs?
+
+A) Sanctioned amount
+B) Annualised Rate of Interest
+C) Terms and conditions
+D) CEO's name and address
+
+Answer: D) CEO's name and address
+
+Q45. Who should ensure that the DSA/DMA/Recovery Agents are properly trained to handle responsibilities with care and sensitivity?
+
+A) RBI (Reserve Bank of India)
+B) NBFCs (Non-Banking Financial Companies)
+C) IIBF (Indian Institute of Banking and Finance)
+D) Securities and Exchange Board of India (SEBI)
+
+Answer: B) NBFCs (Non-Banking Financial Companies)
+
+Q46. Who will decide the amount of penalty, if charged, for non-compliance of material terms and conditions of loan contract by the borrower?
+
+A) RBI
+B) Board of Directors of the NBFC
+C) Individual Branches
+D) IBA
+
+Answer: B) Board of Directors of the NBFC
+
+Q47. Which one of the following statements is correct in respect of a loan disbursed by an NBFC?
+
+A) Changes in interest rates and charges shall be affected only prospectively
+B) Changes in interest rates and charges shall be affected anytime without notice
+C) Changes in interest rates and charges shall be affected retrospectively after giving notice
+D) The NBFC has a right to change the interest rates and charges at its discretion
+
+Answer: A) Changes in interest rates and charges shall be affected only prospectively
+
+Q48. What shall be the minimum Net Owned Funds required for registering as an NBFC-MFI?
+
+A) Rs. 2 crore
+B) Rs. 5 crore
+C) Rs. 50 crore
+D) Rs. 100 crore
+
+Answer: B) Rs. 5 crore
+
+Q49. For what type of loans shall NBFCs not charge foreclosure charges/pre-payment penalties?
+
+A) NBFCs should not charge any foreclosure charges/pre-payment penalties on any floating-rate term loan sanctioned for purposes other than business to individual borrowers
+B) In respect of all business loans to individuals
+C) All fixed-rate loans sanctioned
+D) Both A and B
+
+Answer: A) Floating-rate term loans sanctioned to individual borrowers for purposes other than business
+
+Q50. Which one of the following statements is NOT true?
+
+A) The Board of each applicable NBFC shall adopt an interest rate model taking into account relevant factors such as cost of funds, margin and risk premium and determine the rate of interest to be charged for loans and advances.
+B) The rate of interest and the approach for gradations of risk and rationale for charging different rates of interest to different categories of borrowers shall be disclosed to the borrower or customer in the application form.
+C) The rates of interest and the approach for gradation of risks shall also be made available on the website of the companies.
+D) The information published on the website or otherwise published need not be updated whenever there is a change in the rates of interest.
+
+Answer: D) The information published on the website need not be updated whenever there is a change in the rates of interest.

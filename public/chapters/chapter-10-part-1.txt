@@ -1,0 +1,141 @@
+Chapter: Prudential Norms – DRA Exam
+
+Question 1. Prudential Norms of RBI means ---------------
+A) Standard Operative Procedure (SOP) stipulated for Banks/NBFCs
+B) Accounting Standards stipulated to comply Audit functions
+C) Guidelines and general norms issued by the Regulating bank for proper and accountable functioning of Banks/NBFCs
+D) Preventive measures suggested for internal functioning of banks/NBFCs
+Answer: C
+
+Question 2. A Non Performing Asset (NPA) account is a ---------------------
+A) Delinquent Account
+B) Irregular account
+C) An account classified as per IRAC norms of RBI which ceases to generate income for the Bank/NBFC
+D) Written off account of the Bank/NBFC
+Answer: C
+
+Question 3. Which one of the given options is fitting to the IRAC norms?
+A) A Demand loan account which remains out of order for more than 60 days but below 90 days
+B) A Term Loan account wherein interest and/or instalment of principal remains unpaid for a period of more than 90 days
+C) A Term Loan account wherein one EMI remains unpaid for a period of more than 30 days but below 90 days
+D) The instalment of principal or interest thereon for a Crop loan remains overdue for one crop season for short duration crops raised
+Answer: B
+
+Question 4. Which one out of the given category of accounts are not exempted from IRAC norms?
+A) Government guaranteed accounts
+B) Loan Accounts against Term deposits/NSCs/LIC policies wherein adequate margin is available
+C) Renegotiated or rescheduled accounts wherein the outstanding debts on an accrual basis over the period covered by the renegotiated/rescheduled extension of credit
+D) Accounts where moratorium has been granted for repayment of interest
+Answer: C
+
+Question 5. As regards the guidelines for "Reversal of income recognised in respect of NPA accounts", which one out of the given options is "an odd one out"?
+A) Entire income recognised but to Bills purchased/discounted
+B) Past Fees/Commission and similar such income
+C) Interest realised in NPA accounts (which is not out of any fresh credit to the borrower)
+D) Entire income recognised in Government Guaranteed accounts
+Answer: C
+
+Question 6. "Special Mention Account" is ---------------
+A) An Irregular/Overdue account
+B) A Written-off account
+C) A Rescheduled account
+D) An NPA account
+Answer: A
+
+Question 7. A Loan Account wherein 3 EMIs of the loan remain unpaid for a period exceeding 90 days but less than 12 months is termed as -----------------.
+A) Irregular account
+B) Substandard Asset
+C) Standard Asset
+D) Special Mention Account
+Answer: B
+
+Question 8. How is the account classified as per IRAC norms, when it remained in Substandard category for a period of 12 months?
+A) Doubtful Asset
+B) Loss Asset
+C) Upgraded NPA account
+D) Degraded NPA account
+Answer: A
+
+Question 9. When the Principal or interest payment in a Term Loan remains as overdue between 61-90 days, it is classified as -----------------
+A) Substandard asset
+B) Special Mention Account - sub category 2 (SMA-2)
+C) Special Mention Account - sub category 0 (SMA-0)
+D) Special Mention Account - sub category 1 (SMA-1)
+Answer: B
+
+Question 10. How is the account classified as per IRAC norms, when it shows symptoms of deficiencies like non-submission of stock statements which are temporary?
+A) IRAC norms are based on record of recovery only and hence the norms are not applicable in the instant case
+B) Special Mention Account (SMA)
+C) Substandard Asset
+D) Irregular Account
+Answer: D
+
+Question 11. When the entire arrears of interest and principal are paid by the customer in the NPA account of Doubtful Asset category, it can be upgraded to -----------------.
+A) Substandard asset
+B) Standard Asset
+C) Upgraded NPA account which needs close credit monitoring
+D) Special Mention Account (SMA)
+Answer: B
+
+Question 12. In case serious credit impairment like frauds are detected in an account, such account shall be classified straight away as -------- as deemed appropriate.
+A) Doubtful or Loss asset
+B) Substandard Asset
+C) Special Mention Account - Sub category 2 (SMA-2)
+D) Account with potential threat
+Answer: A
+
+Question 13. The Loan asset which had remained without repayment of instalment for more than 90 days would be called as
+A) Stressed Asset
+B) Standard asset
+C) Non Performing Asset
+D) Slipped Asset
+Answer: C
+
+Question 14. Which of the following asset classification indicates the improbability of recovering the loan in full?
+A) Standard Asset
+B) Sub-standard Asset
+C) Doubtful asset
+D) Loss Asset
+Answer: C
+
+Question 15. Loan accounts which are showing delayed/defaulted repayments of interest/instalment are known as
+A) Stressed Asset
+B) Standard asset
+C) Non Performing Asset
+D) Slipped Asset
+Answer: A
+
+Question 16. Loans past due from 61 to 90 days from DRA role are classified as
+A) First Bucket
+B) Third Bucket
+C) Second Bucket
+D) Non-performing asset
+Answer: C
+
+Question 17. EMI is due on 06/06/2024 in a Personal Loan account. If this remains uncollected, on what date will it become NPA?
+A) Day-end process on Sept. 3, 2024
+B) Day-end process on Sept. 5, 2024
+C) Day-end process on Sept. 6, 2024
+D) Day-end process on Sept. 4, 2024
+Answer: D
+
+Question 18. When is a cash credit/overdraft account classified as NPA?
+A) If it is overdrawn for more than 90 days
+B) If it remains out of order for more than 90 days
+C) If there is no drawing power for more than 90 days
+D) None of the above
+Answer: B
+
+Question 19. What is the NPA category of an asset which has remained NPA for a period less than or equal to 12 months?
+A) Loss Asset
+B) Doubtful asset
+C) Substandard Asset
+D) Overdue asset
+Answer: C
+
+Question 20. What does Special Mention Account SMA-1 indicate?
+A) Principal or interest overdue
+B) Principal or interest overdue for more than 30 days but less than 61 days
+C) Principal or interest overdue for more than 0 days but less than 31 days
+D) Principal or interest overdue for more than 90 days but less than 120 days
+Answer: B

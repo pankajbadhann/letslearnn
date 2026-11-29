@@ -1,0 +1,141 @@
+Chapter: Assignment - Securities for Loans and Advances – DRA Exam
+
+Question 1. What is the maximum amount of loan on shares that could be sanctioned by Banks to Individuals?
+A) ₹ 5 lakhs
+B) ₹ 10 lakhs
+C) ₹ 15 lakhs
+D) ₹ 20 lakhs
+Answer: D
+
+Question 2. For Vehicle loans given by Banks, the mode of charge on securities is by
+A) Hypothecation
+B) Pledge
+C) Mortgage
+D) Lien
+Answer: A
+
+Question 3. The right of combining of accounts between a debtor and a creditor to arrive at a net balance payable to one or the other is known as
+A) Right of appropriation
+B) Right of Set-off
+C) Right of attachment
+D) Right of Lien
+Answer: B
+
+Question 4. Which one of the following is not a tangible security?
+A) LIC Policy
+B) Mutual Fund Unit
+C) Goodwill
+D) Land and building
+Answer: C
+
+Question 5. Hypothecation has been defined under what Act?
+A) Indian Contract Act
+B) Income Tax Act
+C) Sale of Goods Act
+D) SARFAESI Act
+Answer: D
+
+Question 6. Land and Building offered in addition to the Primary security will be called by what name?
+A) Secondary security
+B) Tertiary security
+C) Collateral security
+D) Immovable security
+Answer: C
+
+Question 7. What is the nature of charge created on a LIC Policy in favour of a bank?
+A) Pledge
+B) Hypothecation
+C) Lien
+D) Assignment
+Answer: D
+
+Question 8. The right of a banker to combine the accounts of a customer is called by what name?
+A) Right of lien
+B) Right of set off
+C) Right of appropriation
+D) Banker's duty
+Answer: B
+
+Question 9. What precaution should a banker take when a security with volatile price movement like cotton is offered as security?
+A) Should not accept the security
+B) Take double the value of the loan to be sanctioned
+C) Stipulate a higher margin for the loan
+D) If the borrower is credit worthy need not worry
+Answer: C
+
+Question 10. What is the type of charge called when some goods are bailed to the bank as security for payment of a debt?
+A) Charge
+B) Pledge
+C) Transfer
+D) Hypothecation
+Answer: B
+
+Question 11. You have given a shirt to the tailor for alteration. The tailor charges exorbitant labour and you dispute it. He is holding on to the shirt until you pay him. What is this charge called?
+A) Particular lien
+B) General lien
+C) Negative lien
+D) Unlawful holding
+Answer: A
+
+Question 12. A mortgage can be created for what type of debt?
+A) Past debt
+B) Present debt
+C) Future debt
+D) All the above
+Answer: D
+
+Question 13. In case of Pledge of goods as security, the bank auctions the goods on default by giving sufficient notice to the borrower and realises more than the loan amount. What shall the bank do with the surplus money after closing the loan account?
+A) The surplus realised may be taken to Income of the bank
+B) The surplus realised less any expenses incurred should be credited to the borrower's account with the bank
+C) The borrower should be informed and the surplus money kept in suspense account
+D) The surplus realised may be shared with the borrower at 50:50
+Answer: B
+
+Question 14. In case of pledge of goods as security, possession of goods is mandatory. Suppose the borrower requests temporary release of goods for some genuine reasons, can the bank release the goods for a temporary period?
+A) No. The goods must at all times be in possession of the bank otherwise the security is lost.
+B) Yes, possession may be released under a facility called Trust Receipt for genuine purposes
+C) It is to be mutually decided by the bank and the borrower
+D) Borrower should close the loan to get back the goods pledged.
+Answer: B
+
+Question 15. You are the owner of a commercial property and you have taken a working capital loan from the bank for your business. The bank puts a condition that you should not alienate the property during the pendency of the loan and insists on an undertaking from you. What is this condition called?
+A) Terms & conditions
+B) Indirect mortgage
+C) Negative Lien
+D) A General charge
+Answer: C
+
+Question 16. Loan against shares, Mutual Fund units, debentures and bonds may be granted to individuals to meet contingencies and personal needs. What is the maximum amount on such loans stipulated by RBI?
+A) Rupees ten lakhs per individual if the securities are held in physical form and Rupees twenty lakhs per individual if the securities are held in dematerialised form
+B) Rs.20 lakh
+C) Rs.10 lakh
+D) Depends on the market value of the shares/units/bonds
+Answer: A
+
+Question 17. Which of the following loans is without any tangible security?
+A) Auto Loans
+B) Consumer Durables Loans
+C) Consumption Loans
+D) Home Loans
+Answer: C
+
+Question 18. Securities may be classified into-:
+A) Personal
+B) Tangible
+C) Primary and collateral
+D) All of the above
+Answer: D
+
+Question 19. Which security can be realised by a sale or transfer?
+A) Intangible
+B) Tangible
+C) Guarantor
+D) Immovable
+Answer: B
+
+Question 20. ______security is the security that is lodged with the Bank by the customer or by a third party.
+A) Collateral
+B) Immovable
+C) Movable
+D) New
+Answer: A

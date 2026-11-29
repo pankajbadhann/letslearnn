@@ -1,0 +1,180 @@
+Chapter: Assignment 6 – Banking Fundamentals (A3) DRA Exam
+Q1. In case the borrower fraudulently disposes of the main security given for the loan, what will be the asset classification of the loan account?
+
+A) NPA
+B) Continue to be a Standard Asset as long as repayments are forthcoming
+C) Classified as Loss Asset
+D) Classified as Sub-standard Asset
+
+Answer: A
+
+Q2. When is an Agricultural Crop Loan classified as NPA?
+
+A) If it is overdue for more than 6 months
+B) If the instalment of principal or interest remains overdue for two crop seasons for short-duration crops
+C) If the instalment of principal or interest remains overdue for one crop season for long-duration crops
+D) Both (B) and (C) above
+
+Answer: D
+
+Q3. Which one of the following types of loans is exempted from NPA classification?
+
+A) Gold Jewels
+B) Loans against NSC (provided adequate margin is available in the accounts)
+C) Loans against Government Securities
+D) Home Loans
+
+Answer: B
+
+Q4. Loans past due between 31 days and 60 days are grouped under which bucket?
+
+A) 1st Bucket
+B) 3rd Bucket
+C) 2nd Bucket
+D) NPA
+
+Answer: C
+
+Q5. Are Prudential Guidelines on Asset Classification applicable to Government-guaranteed borrowal accounts?
+
+A) Not applicable for such accounts
+B) Applicable for all accounts even if guaranteed by Governments
+C) Not applicable for loans guaranteed by Central Government but applicable for loans guaranteed by State Governments
+D) None of the above
+
+Answer: B
+
+Q6. When shall a CC/OD account be treated as 'Out of Order'?
+
+A) If the outstanding balance remains continuously in excess of the sanctioned limit/drawing power for 90 days
+B) If the outstanding balance is less than the sanctioned limit/drawing power but there are no credits continuously for 90 days
+C) If the outstanding balance is less than the sanctioned limit/drawing power but credits are not enough to cover the interest debited during the previous 90 days
+D) If even any one condition under options (A), (B) or (C) above is satisfied
+
+Answer: D
+
+Q7. On classification of a borrowal account as NPA, can the Bank continue to charge interest and take it to the Bank's income account?
+
+A) The Bank can calculate the interest but cannot take it to its income account
+B) The Bank can calculate the interest but cannot take it to its income account and should keep it separately in a Memorandum Account or Interest Realisable Account
+C) The Bank can continue charging and debiting the account as it can be collected in future
+D) The Bank has to waive future interest
+
+Answer: B
+
+Q8. When can an NPA loan be upgraded to Standard Asset?
+
+A) Only when the entire overdue amounts of both principal and interest have been completely paid by the borrower
+B) When overdues of more than 60 days have been repaid
+C) When overdues in Bucket 2 are fully recovered
+D) Once an NPA, always an NPA. The account has to be closed in full
+
+Answer: A
+
+Q9. A customer has a Home Loan, Vehicle Loan and Personal Loan. Due to an accident, the borrower has not paid the EMI for the Personal Loan for 4 months but has been paying the Home Loan and Vehicle Loan EMIs with a delay of 10–15 days. How will the accounts be classified?
+
+A) Personal Loan will be classified as NPA
+B) Since the borrower has been paying the EMIs, all accounts are Standard
+C) All the 3 loans will be classified as NPA
+D) None of the above
+
+Answer: A
+
+Q10. Assets are termed as 'Doubtful' because:
+
+A) Their recovery is improbable
+B) They are NPA for 12 months
+C) Recovery is improbable on the basis of security
+D) All of the above
+
+Answer: D
+
+Q11. Which asset is one where loss has been identified by the Bank?
+
+A) Doubtful Assets
+B) Loss Assets
+C) Sub-standard Assets
+D) None of the above
+
+Answer: B
+
+Q12. Who is required to identify incipient stress before an asset turns NPA?
+
+A) Banks
+B) Customers
+C) Defaulters
+D) All of the above
+
+Answer: A
+
+Q13. As per RBI's circular on Income Recognition, when should a loan account tagged as NPA be upgraded to Standard Asset?
+
+A) When the customer takes a new loan
+B) When the Banker pays pending dues for them
+C) When the entire arrears of principal and interest are paid by the customer
+D) Both (A) and (B)
+
+Answer: C
+
+Q14. How are agricultural advances for short-duration crops calculated before being tagged as NPA?
+
+A) If the dues are pending for two crop seasons
+B) If the dues are not paid immediately after the first bounce
+C) If a new loan is taken without paying the existing loan
+D) Cannot be calculated
+
+Answer: A
+
+Q15. How are Government advances calculated to be tagged as NPA?
+
+A) Only when the Government takes it back
+B) Only when the Government rejects its guarantee when invoked
+C) Both (A) and (B)
+D) None of the above
+
+Answer: D
+
+Q16. What does LPD stand for?
+
+A) Loans per Deposit
+B) Loans Past Due
+C) Late Payment Date
+D) Last Payment Date
+
+Answer: B
+
+Q17. The collection buckets are classified in:
+
+A) Months
+B) Days
+C) Dates
+D) Minutes
+
+Answer: B
+
+Q18. The reason why a DRA collecting in the first bucket is not allotted a case in the second bucket is:
+
+A) To ensure that DRA does not let the case move from one bucket to another
+B) Fee and commission will vary on the account
+C) Loan Past Due time will be more
+D) All of the above
+
+Answer: D
+
+Q19. Loans and advances of Banks appear on which side in their Balance Sheets?
+
+A) Liabilities
+B) Assets
+C) Income
+D) Expenses
+
+Answer: B
+
+Q20. Which category of asset is a Performing Asset?
+
+A) Standard Assets
+B) Doubtful Assets
+C) Sub-standard Assets
+D) Loss Assets
+
+Answer: A

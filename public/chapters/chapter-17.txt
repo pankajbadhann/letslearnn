@@ -1,0 +1,360 @@
+Chapter: Assignment 17 - Debt Recovery Agent (DRA) Exam
+Q1. The generic provisions for rights and duties of agents are contained in:
+
+A) The Constitution of India
+B) The Contract Act
+C) The Companies Act
+D) None of the above
+
+Answer: B
+
+Q2. The generic duties of agents contained in relevant act include:
+
+A) Duty to follow lawful instructions of the principal
+B) Duty to follow lawful and unlawful instructions of the principal
+C) Duty to follow customs of the trade/industry, where instructions of the principal are silent
+D) Both (a) and (c) above
+
+Answer: D
+
+Q3. What are the salient features of ‘Duty Not to Delegate’?
+
+A) An agent cannot further delegate his authority unless permitted by the specific contract with the Principal or established trade practice
+B) The duty not to delegate is based on the Common Law principle of ‘Delegatus non potest delegare’, which means what is delegated cannot be further delegated
+C) Both (a) and (b)
+D) None of the above
+
+Answer: C
+
+Q4. What are the important points to be noted in ‘Duty to follow instructions’, a duty cast on the Agent?
+
+A) The instructions of the principal have to be clear, unambiguous and lawful
+B) It is the duty of the agent to follow only the lawful instructions
+C) If an agent acts contrary to the instructions/directions of the principal, he may be held liable to the principal for the loss suffered due to such default
+D) All of the above
+
+Answer: D
+
+Q5. What does ‘Right to Retainer’ under Section 217 in the Contract Act mean to the Agent?
+
+A) The agent can retain the expenses incurred during the course of agency from the money belonging to the Principal and remit the balance amount to him
+B) The agent can retain any sum due to him as remuneration from the money belonging to the Principal and remit the balance amount to him
+C) Both (a) and (b)
+D) None of the above
+
+Answer: C
+
+Q6. What are the core (normal) functions of a Recovery Agent?
+
+A) The agent collects the Bank's due receivables from the debtor
+B) The agent remits funds collected from debtors to the Bank
+C) The agent devises his accounting and bookkeeping methods, does the bookkeeping and takes care of the Bank's reporting requirements
+D) All of the above
+
+Answer: D
+
+Q7. The generic rights and duties of agents contained in relevant Act:
+
+A) Cannot be modified by the specific agreement between the agents and the Bank
+B) Can only be modified by the agreement between the agents and the Bank
+C) Can be modified, altered and deleted by the specific agreement between the agents and the Bank
+D) None of the above
+
+Answer: C
+
+Q8. Right to remuneration for an Agent refers to:
+
+A) Agency agreement has to state the remuneration
+B) Time of payment also has to be decided
+C) Agency fee is usually decided as per customary practice
+D) All of the above
+
+Answer: D
+
+Q9. The duty of confidentiality is based on:
+
+A) Confidentiality of affairs of customer's accounts
+B) Confidentiality of agent's name
+C) Confidentiality of agency's name
+D) None of the above
+
+Answer: A
+
+Q10. During a collection call, the customer is busy and asks the agent to call after 07:00 PM to guide him to make the payment. What should the agent do?
+
+A) Both (i) and (ii)
+B) Only (i)
+C) Only (ii)
+D) Only (iii)
+
+Answer: A
+
+Q11. Which duty tells the agent not to further give his work to anyone else unless specifically permitted by contract?
+
+A) Duty to communicate
+B) Duty not to delegate
+C) Duty of confidentiality
+D) None of the above
+
+Answer: B
+
+Q12. What is the duty to remit money?
+
+A) Agent must periodically remit money as per the agency agreement
+B) Agent must deposit money collected in his account
+C) Agent must collect and keep all the money
+D) None of the above
+
+Answer: A
+
+Q13. What is the duty to follow instructions?
+
+A) Instructions of the principal should be clear
+B) Agent has to follow only lawful instructions
+C) If an agent acts contrary to the instructions/directions of the principal, he may be held liable for the loss suffered
+D) All of the above
+
+Answer: D
+
+Q14. Which one of the following is not a right of the recovery agent?
+
+A) Right of compensation
+B) Right of indemnity
+C) Right of refusal
+D) Right of remuneration
+
+Answer: C
+
+Q15. If an agency agreement does not provide any behaviour code in the collection process, RBI/IBA codes or guidelines would require the recovery agent to follow them while collecting dues. What is this duty called?
+
+A) Duty to follow instructions
+B) Duty to follow trade customs
+C) Duty to exercise care and skill
+D) Duty to communicate
+
+Answer: B
+
+Q16. Section 218 of the Contract Act provides that an agent is bound to pay all sums received by him on behalf of the principal. What is this duty called in respect of recovery agents?
+
+A) Duty to render accounts
+B) Duty not to delegate
+C) Duty to remit money if collected in cash
+D) None of the above
+
+Answer: C
+
+Q17. When you visit a debtor's house for recovery, the debtor is unavailable, but his father asks you to provide details of the outstanding loan. How will you react?
+
+A) Will inform his father all the details of the loan
+B) Ask his father to pay the current dues and then provide him with the details
+C) Explain to him that the loan details are confidential and cannot be disclosed even to the debtor's father
+D) None of the above
+
+Answer: C
+
+Q18. Financial institutions depend on which codes that are vital given the nature of business of accepting deposits for lending?
+
+A) Employee codes
+B) Moral codes
+C) Data codes
+D) None of the above
+
+Answer: B
+
+Q19. What are Ethics?
+
+A) Moral dependability
+B) Punctuality of fulfilling obligations
+C) Honouring the terms of contracts
+D) All of the above
+
+Answer: D
+
+Q20. What helps banks when they have to deal with dilemmas in the course of business?
+
+A) Ethics
+B) Capital
+C) Assets
+D) Shareholders
+
+Answer: A
+
+Q21. Which practices prevent legal breaches and corrupt activities, protect other stakeholders' interests and enhance brand image?
+
+A) Financial practices
+B) Illegal practices
+C) Ethical practices
+D) None of the above
+
+Answer: C
+
+Q22. Whose interest is safeguarded with the aid of banks' ethical practices?
+
+A) Investor's interest
+B) Depositor's interest
+C) Shareholder's interest
+D) Director's interest
+
+Answer: B
+
+Q23. What is followed by superiors to ensure high ethical standards and preventive and corrective measures against unethical practices by staff?
+
+A) Risk management
+B) Financial management
+C) Well-defined code of ethics
+D) All of the above
+
+Answer: C
+
+Q24. Why have most companies developed formal systems of accountability, oversight and control, known as corporate governance?
+
+A) To remove the opportunity for employees to make more profits
+B) To remove the opportunity for employees to make mistakes in accounts
+C) To remove the opportunity for employees to make unethical decisions
+D) To remove the opportunity for employees to make fun of each other
+
+Answer: C
+
+Q25. ______ helps in minimizing risks, corruption, delays and mismanagement.
+
+A) Corporate Governance
+B) Central Governance
+C) Financial Governance
+D) All of the above
+
+Answer: A
+
+Q26. Some of the benefits achievable by having sound corporate governance practices are:
+
+A) Creates a conducive environment that enables owners and Business Correspondents to achieve objectives in the interest of the organization
+B) Helps the organization achieve its objectives
+C) Both (a) and (b)
+D) None of the above
+
+Answer: C
+
+Q27. Good corporate governance ensures building and maintenance of trust between banks and _____.
+
+A) Customers
+B) Other banks
+C) RBI (Reserve Bank of India)
+D) NBFC (Non-Banking Financial Institutions)
+
+Answer: A
+
+Q28. During a collections visit, the customer insists on talking to someone from his geographic region about the outstanding dues. How will the agent handle this situation?
+
+A) Both (i) and (ii)
+B) Both (i) and (iii)
+C) Only (iii)
+D) Only (iv)
+
+Answer: D
+
+Q29. During a collections visit, the agent realizes that he has shared the wrong loan details with the customer. What will be the next step taken by the agent to rectify this error?
+
+A) Only (i)
+B) Both (i) and (ii)
+C) Only (iii)
+D) Both (iii) and (iv)
+
+Answer: C
+
+Q30. A customer requests the collections agent to call him on his alternative number next time. What should the agent do in this situation?
+
+A) Only (i)
+B) Only (ii)
+C) Both (ii) and (iii)
+D) Only (iv)
+
+Answer: D
+
+Q31. During a collections visit, the customer mentions that house renovations drained all his funds last month. What is the right way for the agent to handle recovery?
+
+A) Only (i)
+B) Only (ii)
+C) Both (ii) and (iii)
+D) Both (iii) and (iv)
+
+Answer: A
+
+Q32. A customer mentions that he requested a Statement of Accounts from the previous agent but has not received it. He will not pay until he receives the documents. How will the agent handle recovery?
+
+A) Only (i)
+B) Only (ii)
+C) Both (ii) and (iii)
+D) Only (iv)
+
+Answer: C
+
+Q33. During a collections visit, the customer claims that he is a lawyer and was threatened by a fake legal notice. He refuses to pay and is willing to escalate. How will the agent handle this situation?
+
+A) Only (i)
+B) Both (i) and (ii)
+C) Only (iii)
+D) Both (iii) and (iv)
+
+Answer: A
+
+Q34. A customer has missed their first EMI and wants to apply for a settlement. How will the agent handle this situation?
+
+A) Only (i)
+B) Both (i) and (ii)
+C) Only (iii)
+D) Both (iii) and (iv)
+
+Answer: B
+
+Q35. A customer is not audible on the call due to network issues. What is the correct procedure for a collections agent?
+
+A) Warn the customer before disconnecting the call
+B) Immediately disconnect the call
+C) Both (ii) and (iii)
+D) Only (iv)
+
+Answer: A
+
+Q36. During a collection call, the customer is busy and asks the agent to call him on Sunday to guide him to make the payment. What should the agent do?
+
+A) Both (i) and (ii)
+B) Only (ii)
+C) Both (i) and (iii)
+D) Only (iii)
+
+Answer: C
+
+Q37. During a collections visit, a customer claims to be a good friend of the Director and insists that the agent provide him a waiver. What will the agent do?
+
+A) Both (i) and (ii)
+B) Only (ii)
+C) Both (i) and (iii)
+D) Only (iii)
+
+Answer: C
+
+Q38. An agent visits a customer and finds that he is his relative. The customer asks for a concession on the outstanding amount. How will the agent handle this situation?
+
+A) Both (i) and (ii)
+B) Only (ii)
+C) Only (iii)
+D) Both (i) and (iv)
+
+Answer: C
+
+Q39. A female customer mentions that she lost her husband a few months ago and is unable to manage her finances. How will the agent handle recovery?
+
+A) Only (i)
+B) Only (ii)
+C) Both (ii) and (iii)
+D) Only (iv)
+
+Answer: B
+
+Q40. During a collections visit, the customer makes the payment but is unhappy with the experience and wants to raise a dispute. How will the agent handle this situation and avoid escalation?
+
+A) Only (i)
+B) Only (ii)
+C) Both (ii) and (iii)
+D) Only (iv)
+
+Answer: D

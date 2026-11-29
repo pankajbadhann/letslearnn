@@ -1,0 +1,450 @@
+Chapter: Assignment 6 – Banking Fundamentals DRA Exam
+Q1. ____ is the regulator for commercial banks in India.
+
+A) Indian Banks Association
+B) Government of India
+C) Reserve Bank of India
+D) SEBI
+
+Answer: C
+
+Q2. The Regulatory Authority for “Capital Market” is:
+
+A) Reserve Bank of India (RBI)
+B) Securities and Exchange Board of India (SEBI)
+C) Insurance Regulatory and Development Authority of India (IRDAI)
+D) Pension Funds Regulatory and Development Authority of India (PFRDA)
+
+Answer: B
+
+Q3. Investment Bankers are also termed as:
+
+A) Equity and Debt Raisers
+B) Merchant Bankers
+C) Brokers
+D) Foreign Institutional Investors (FIIs)
+
+Answer: B
+
+Q4. RBI’s Monetary Policy is a set of policies announced to:
+
+A) Control the overall money supply of the Nation
+B) Manage inflation and achieve economic growth
+C) Both (A) and (B)
+D) Forecast the Government's budgetary provisions for the Nation
+
+Answer: C
+
+Q5. Which one out of the following is not a Commercial Bank?
+
+A) State Bank of India
+B) HDFC
+C) NABARD
+D) Indian Bank
+
+Answer: C
+
+Q6. Which statement is not applicable to Public Sector Banks?
+
+A) They are owned by the Government of India
+B) Majority of the PSUs are listed in the stock market
+C) They come under the category of Commercial Banks
+D) They do Currency Management
+
+Answer: D
+
+Q7. Which of the following is applicable to Payment Banks?
+
+A) They cannot accept deposits of more than Rs. 2 lakhs
+B) They are allowed to provide only demand deposits
+C) They can accept Term Deposits with certain restrictions
+D) Both (A) and (B)
+
+Answer: D
+
+Q8. Regional Rural Banks are jointly owned by the Government of India, State Government and Sponsoring Commercial Bank. Their respective shareholding stakes are:
+
+A) Government of India (15%) / State Government (50%) / Sponsoring Bank (35%)
+B) Government of India (50%) / State Government (15%) / Sponsoring Bank (35%)
+C) Government of India (15%) / State Government (35%) / Sponsoring Bank (50%)
+D) Government of India (50%) / State Government (35%) / Sponsoring Bank (15%)
+
+Answer: B
+
+Q9. The regulatory authority for Cooperative Banks comprises:
+
+A) Only RBI
+B) Only NABARD
+C) Both RBI and NABARD on a shared arrangement basis
+D) Local State Government
+
+Answer: C
+
+Q10. Which one of the following is a non-traditional function of Banks?
+
+A) Acceptance of Deposits
+B) Lending Loans and Advances
+C) Paying Insurance Premium and Utility Bills
+D) Offering Remittance Services
+
+Answer: C
+
+Q11. Small Finance Banks should:
+
+A) Extend a minimum of 75% of their Adjusted Net Bank Credit (ANBC) to the Priority Sector
+B) Ensure at least 50% of their loan portfolio consists of loans up to Rs. 25 lakhs
+C) Both (A) and (B)
+D) Extend all services like Commercial Banks without any restrictions
+
+Answer: C
+
+Q12. Which among the following is the regulatory body responsible for regulation of the Indian Banking System?
+
+A) RBI
+B) SEBI
+C) Government of India
+D) IRDAI
+
+Answer: A
+
+Q13. A bank with restricted or limited functions is known as:
+
+A) Payment Banks
+B) Small Finance Banks
+C) Private Sector Banks
+D) Public Sector Banks
+
+Answer: A
+
+Q14. Which among the following is not a joint owner of RRBs?
+
+A) Government of India
+B) RBI
+C) Sponsoring Bank
+D) State Government
+
+Answer: B
+
+Q15. The offering of services by Banks through a designated App is known as:
+
+A) Tele-Banking
+B) Branch Banking
+C) Internet Banking
+D) Mobile Banking
+
+Answer: D
+
+Q16. The savings account with simplified KYC and no prescribed minimum balance is known as:
+
+A) Bronze Savings Bank Deposit Account
+B) Common Savings Bank Deposit Account
+C) Basic Savings Bank Deposit Account
+D) Gold Savings Bank Deposit Account
+
+Answer: C
+
+Q17. The regulator for controlling shares and stock exchanges is:
+
+A) NSDL
+B) NSE
+C) RBI
+D) SEBI
+
+Answer: D
+
+Q18. Debt and cash management for Central and State Governments is one of the functions of:
+
+A) NSDL
+B) DFS
+C) RBI
+D) SEBI
+
+Answer: C
+
+Q19. Which one of the following is the regulator for NBFCs?
+
+A) SEBI
+B) PFRDA
+C) RBI
+D) SEBI
+
+Answer: C
+
+Q20. Which is the authority to formulate and implement Monetary and Credit Policies in the country?
+
+A) Government of India
+B) RBI
+C) Parliament
+D) State Assembly
+
+Answer: B
+
+Q21. Small Finance Banks are required to lend at least 50% of their loan portfolio to small borrowers with credit limits up to what amount?
+
+A) Rs. 10 lakh
+B) Rs. 25 lakh
+C) Rs. 50 lakh
+D) Rs. 100 lakh
+
+Answer: B
+
+Q22. Registration and Management activities of Urban Co-operative Banks are managed by whom?
+
+A) RBI
+B) State Government
+C) Registrar of Cooperative Societies
+D) Lead Banker of the District
+
+Answer: C
+
+Q23. What is the nature of risk when a bank is unable to meet its payment obligations on time?
+
+A) Default Risk
+B) Liquidity Risk
+C) Market Risk
+D) Operational Risk
+
+Answer: B
+
+Q24. Which one of the following is not a main component of the Indian Financial System?
+
+A) Financial Institutions
+B) Financial Assets
+C) Financial Inclusion
+D) Financial Services
+
+Answer: C
+
+Q25. Which one of the following is not regulated by SEBI?
+
+A) Stock Market
+B) Mutual Funds
+C) Insurance Business
+D) Merchant Bankers
+
+Answer: C
+
+Q26. Regarding bank accounts opened in the name of a Minor, which statement is not correct?
+
+A) Minors above 10 years but below 18 years can operate savings accounts independently
+B) On attaining majority, the erstwhile Minor should confirm the balance in their account
+C) A Minor is permitted to execute bank agreement documents independently
+D) Additional banking facilities such as ATM/Debit Card/Internet Banking are allowed in Minor's accounts with certain precautions
+
+Answer: C
+
+Q27. Regarding accounts opened for Blind Persons, choose the most relevant statement.
+
+A) A joint account can be opened with a close relative and the account opening form is stamped as "Blind Person"
+B) Cash receipts should be made in the presence of a witness, preferably a Bank customer
+C) For withdrawal of money, the account holder need not come personally
+D) Both (A) and (B)
+
+Answer: D
+
+Q28. Regarding a Partnership Firm, the number of Partners is:
+
+A) Minimum 2 and maximum 7
+B) Minimum 2 and maximum 20
+C) Minimum 2 and maximum 50 as prescribed by Central Government and 100 as per Section 464 of Companies Act
+D) Minimum 2 and no cap on maximum
+
+Answer: B
+
+Q29. Which one of the following statements is not applicable to Limited Liability Partnership (LLP)?
+
+A) Partners have the right to manage the business directly
+B) The provisions of the Indian Partnership Act, 1932 are applicable to LLP
+C) LLP should have a minimum of 2 partners, out of whom one should be a resident of India
+D) Registrar of Companies (RoC) has the authority over the incorporation of LLP
+
+Answer: B
+
+Q30. A Public Company is formed with a minimum of _____ persons and maximum of _____ persons.
+
+A) 2 and 100 respectively
+B) 2 and 200 respectively
+C) 7 and no cap respectively
+D) 2 and 50 respectively
+
+Answer: C
+
+Q31. Regarding One Person Company (OPC), which feature is not applicable?
+
+A) OPC is a type of company which has only one person as a member, distinct from its owner
+B) OPC is a hybrid of Sole Proprietorship concern
+C) Non-Resident Indians are not allowed to incorporate OPC
+D) OPC has only one shareholder
+
+Answer: C
+
+Q32. When a Bank extends a loan to its customer, the relationship between the customer and the Bank is:
+
+A) Creditor and Debtor
+B) Debtor and Creditor
+C) Agent and Principal
+D) Beneficiary and Trustee
+
+Answer: A
+
+Q33. The relationship between the Bank and the Customer when the transaction involves collection of Bills/Cheques/Standing Instructions is:
+
+A) Debtor and Creditor
+B) Trustee and Beneficiary
+C) Agent and Principal
+D) Assignee and Assignor
+
+Answer: C
+
+Q34. Under which situation is a Banker not justified in disclosing data/information related to its customer?
+
+A) When disclosures are made as permitted by law
+B) When disclosures are made under the expressed or implied consent of the customer
+C) When disclosures are made in the Bank's interest
+D) When press/social media persons ask for certain details of the customer to make public
+
+Answer: D
+
+Q35. The right of a Banker to combine two or more accounts having debit and credit balances of a customer is called:
+
+A) Right of General Lien
+B) Right of Set-Off
+C) Right of Appropriation
+D) Right to Act as per Mandate
+
+Answer: B
+
+Q36. Differentiate between Garnishee Order and Attachment Order.
+
+A) Garnishee Order is issued by the Court and Attachment Order is issued by Income Tax Authorities
+B) Garnishee Order in a single name does not apply to Joint Accounts, whereas Attachment in a single name applies to Joint Accounts
+C) Both (A) and (B)
+D) Garnishee Order shall have priority over Attachment Order since it is judicial
+
+Answer: A
+
+Q37. Who among the following could not be a customer of a Bank?
+
+A) A Society
+B) Person with Unsound Mind
+C) Joint Stock Company
+D) A Partnership Firm
+
+Answer: B
+
+Q38. Which type of customer is not capable of entering into a valid contract with Banks?
+
+A) Partnership Concern
+B) Proprietorship Concern
+C) Minors
+D) Illiterate Persons
+
+Answer: C
+
+Q39. If all the partners have to sign for operating the Bank account, then the account operation is known as:
+
+A) Anyone or Survivor
+B) Former or Survivor
+C) Either or Survivor
+D) Joint Operation
+
+Answer: D
+
+Q40. Minors above which age are permitted to open and operate Savings Bank accounts independently on KYC compliance?
+
+A) 18 years
+B) 14 years
+C) 10 years
+D) 21 years
+
+Answer: C
+
+Q41. Limited Liability Partnership is a:
+
+A) Body Corporate
+B) Unregistered Partnership
+C) Partnership with Liabilities only
+D) Partners do not share liabilities
+
+Answer: A
+
+Q42. The Company entity that enables sole proprietors to become Corporates is:
+
+A) Private Limited Company
+B) OPC
+C) Government Company
+D) LLP
+
+Answer: B
+
+Q43. Karta is associated with:
+
+A) OPC
+B) LLP
+C) HUF
+D) Trust
+
+Answer: C
+
+Q44. Which of the following is not correct with regard to the duties of a Bank?
+
+A) Sharing the details of customers' accounts with the general public
+B) Honouring the cheques issued by customers
+C) Maintaining records of transactions
+D) Collecting cheques deposited by customers
+
+Answer: A
+
+Q45. In case of a loan against jewels given by a Bank, the Banker has the relationship of:
+
+A) Bailee
+B) Bailor
+C) Pledger
+D) Pledgee
+
+Answer: D
+
+Q46. Transactions done by a Bank based on Customer's Authority are covered under:
+
+A) Right to Act as per Mandate
+B) Right of Lien
+C) Right of Set-Off
+D) Right of Appropriation
+
+Answer: A
+
+Q47. The Rule in Clayton's Case is applicable in:
+
+A) Current Accounts
+B) Overdraft and Cash Credit Accounts
+C) Savings Bank Accounts
+D) Fixed Deposit Accounts
+
+Answer: B
+
+Q48. Which authority issues a Garnishee Order?
+
+A) Customs
+B) Sales and Excise Department
+C) Income Tax Department
+D) Court
+
+Answer: D
+
+Q49. In case of depositing money in a Bank, the relationship between the Banker and Depositor is:
+
+A) Agent-Principal
+B) Creditor-Debtor
+C) Debtor-Creditor
+D) Drawee-Drawer
+
+Answer: C
+
+Q50. If a depositor pledges his Fixed Deposit for taking a loan against it, then the relationship between Banker and Customer is:
+
+A) Agent-Principal
+B) Creditor-Debtor
+C) Pledgee-Pledger
+D) Drawee-Drawer
+
+Answer: C

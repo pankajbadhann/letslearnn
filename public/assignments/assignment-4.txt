@@ -1,0 +1,449 @@
+Chapter: Assignment 7 - Banking Documentation, NPA & Recovery Fundamentals DRA Exam
+Q1. Any document bearing an adhesive stamp which has not been cancelled is treated as:
+
+A) Improper document
+B) Valid document
+C) Unstamped document
+D) No effect in the eyes of Act
+
+Answer: B
+
+Q2. A document is partly filled up the blanks in handwriting and partly typed in the blank spaces. Whether it is in order?
+
+A) It is not in order since it is considered as a document leaving suspicion
+B) Considered as a Problematic document later when produced as evidence
+C) As long as the document is not evidenced it is a valid one
+D) It is in order when the executant/signatory authenticates the same
+
+Answer: D
+
+Q3. What are the columns/pages of the documents are to be signed by the person availing a Bank Loan?
+
+A) At the bottom of all pages of the documents
+B) At pages/places indicated as Loan applicant
+C) In first and last pages of the document
+D) Last page of the document in the place mentioned as "Loan Applicant"
+
+Answer: B
+
+Q4. The date of Demand Loan is 01/03/2021. Date of first debit was on 01/04/2021. What is date of expiry as per the provisions of the Limitation Act?
+
+A) 3/31/2024
+B) 2/29/2024
+C) 2/28/2033
+D) 3/31/2033
+
+Answer: A
+
+Q5. In respect of a Term Loan - the date of document is 01/03/2020 repayable in 48 months. The first instalment commenced from 01/03/2021. The instalment is not paid and continues as default. What is the limitation period here?
+
+A) 2/28/2024
+B) 2/28/2025
+C) 2/28/2023
+D) The document is not barred by limitation
+
+Answer: D
+
+Q6. When the period of limitation expires on a day when the court is closed. What is the remedy to the Banker to proceed with?
+
+A) The Banker could not file a suit. Recovery has to be effected only through private means/ways.
+B) Suit/appeal/application may be instituted on the day when the court reopens
+C) Banker has to seek specific legal opinion to proceed with
+D) Banker shall take a view to write off the loan as legal course for recovery is not possible
+
+Answer: B
+
+Q7. What type of charge on security requires Registration of Charge?
+
+A) Charge on crops under cultivation
+B) Charge on gold jewels that are pledged
+C) Charge on LIC Policy that is assigned
+D) Charge on a house property which is mortgaged
+
+Answer: D
+
+Q8. For banking purpose, what type of document/Instrument/items given in the options require registration?
+
+A) Power of Attorney
+B) Charge on movables
+C) Self Help Groups
+D) Joint Liability Groups
+
+Answer: A
+
+Q9. The first step in the process of documentation procedure is:
+
+A) Filling the document
+B) Selection of correct set of documents
+C) Stamping
+D) Both B and C
+
+Answer: B
+
+Q10. Which of the following enactments will not be applicable for loans taken by Individuals?
+
+A) Indian Contract Act
+B) Companies Act
+C) Limitation Act
+D) Stamps Act
+
+Answer: B
+
+Q11. For properties mortgaged to Bank, the charge is to be registered with:
+
+A) SEBI
+B) RTA
+C) CERSAI
+D) RoC
+
+Answer: C
+
+Q12. For vehicles hypothecated to Bank, the charge is to be registered with:
+
+A) SEBI
+B) RTA
+C) CERSAI
+D) RoC
+
+Answer: B
+
+Q13. Which of the following steps in loan documentation by Banks indicate the signing of documents?
+
+A) Correct set of documents
+B) Stamping
+C) Execution
+D) Filling the document
+
+Answer: C
+
+Q14. Which Act deals with the aspect of keeping loan documents as valid/enforceable/within their life period?
+
+A) Registration Act
+B) Contract Act
+C) Stamp Act
+D) Limitation Act
+
+Answer: D
+
+Q15. To keep the documents live and enforceable, Banks have to obtain which document within 3 years from the borrower?
+
+A) Revival Letter
+B) DPN
+C) Term Loan Agreement
+D) Overdraft agreement
+
+Answer: A
+
+Q16. The charge on loans given to LLP by a Bank is to be registered with:
+
+A) SEBI
+B) RoC
+C) Registrar of Societies
+D) Registrar of Firms
+
+Answer: B
+
+Q17. Which one of the following statements is correct?
+
+A) Loan can be disbursed after sanction
+B) Loan should be disbursed only after complete documentation is done
+C) Loan disbursement and documentation can be simultaneously done
+D) Even if one or two documents are yet to be signed, disbursement need not stop
+
+Answer: B
+
+Q18. When should the Documents be stamped?
+
+A) Stamping of documents may be done at any time
+B) Stamping should be done on or after execution
+C) Stamping should be done on or before execution of documents
+D) Stamping is needed only if we approach a Court for recovery
+
+Answer: C
+
+Q19. As regards the guidelines for "Reversal of income recognised in respect of NPA accounts", which one out of the given options is "an odd one out"?
+
+A) Entire income recognised but to Bills purchased/discounted
+B) Past Fees/Commission and similar such income
+C) Interest realised in NPA accounts (which is not out of any fresh credit to the borrower)
+D) Entire income recognised in Government Guaranteed accounts
+
+Answer: C
+
+Q20. What should be objective and based on the record of recovery?
+
+A) Classification of assets
+B) Income recognition
+C) Both A and B
+D) Reversal of income
+
+Answer: A
+
+Q21. A Loan Account wherein 3 EMIs of the loan remain unpaid for a period exceeding 90 days but less than 12 months is termed as:
+
+A) Irregular account
+B) Substandard Asset
+C) Standard Asset
+D) Special Mention Account
+
+Answer: B
+
+Q22. How the account is classified as per IRAC norms, when it remained in Substandard category for a period of 12 months?
+
+A) Doubtful Asset
+B) Loss Asset
+C) Upgraded NPA account
+D) Degraded NPA account
+
+Answer: A
+
+Q23. When the Principal or interest payment in a Term Loan remains as overdue between 61-90 days, it is classified as:
+
+A) Substandard asset
+B) Special Mention Account - sub category 2 (SMA-2)
+C) Special Mention Account - sub category 0 (SMA-0)
+D) Special Mention Account - sub category 1 (SMA-1)
+
+Answer: B
+
+Q24. How the account is classified as per IRAC norms, when it shows symptoms of deficiencies like non-submission of stock statements which are temporary?
+
+A) IRAC norms is based on record of recovery only and hence the norms are not applicable in the instant case
+B) Special Mention Account (SMA)
+C) Substandard Asset
+D) Irregular Account
+
+Answer: B
+
+Q25. When the entire arrears of interest and principal are paid by the customer in the NPA account of Doubtful Asset category, it can be upgraded to:
+
+A) Substandard asset
+B) Standard Asset
+C) Upgraded NPA account which needs close credit monitoring
+D) Special Mention Account (SMA)
+
+Answer: B
+
+Q26. In case a serious credit impairment like frauds are detected in an account, such account shall be classified straight away as ______ as deemed appropriate. (Complete the sentence with correct option.)
+
+A) Doubtful or Loss asset
+B) Substandard Asset
+C) Special Mention Account - Sub category 2 (SMA-2)
+D) Account with potential threat
+
+Answer: A
+
+Q27. The Loan asset which had remained without repayment of instalment for more than 90 days would be called as:
+
+A) Stressed Asset
+B) Standard asset
+C) Non Performing Asset
+D) Slipped Asset
+
+Answer: C
+
+Q28. Which of the following asset classification indicates the improbability of recovering the loan in full?
+
+A) Standard Asset
+B) Sub-standard Asset
+C) Doubtful asset
+D) Loss Asset
+
+Answer: C
+
+Q29. What are standard assets?
+
+A) Assets that are performing and not NPAs
+B) Assets which are standard in quality
+C) Assets having a standard process
+D) Both A and B
+
+Answer: A
+
+Q30. Loans past due from 61 to 90 days from DRA role are classified as:
+
+A) First Bucket
+B) Third Bucket
+C) Second Bucket
+D) Non-performing asset
+
+Answer: C
+
+Q31. EMI is due on 06/06/2024 in a Personal Loan account. If this remains uncollected, on what date it will become NPA?
+
+A) Day-end-process on Sept. 3, 2024
+B) Day-end-process on Sept. 5, 2024
+C) Day-end-process on Sept. 6, 2024
+D) Day-end-process on Sept. 4, 2024
+
+Answer: C
+
+Q32. When is a cash credit/overdraft account classified as NPA?
+
+A) If it is overdrawn for more than 90 days
+B) If it remains out of order for more than 90 days
+C) If there is no drawing power for more than 90 days
+D) Both A and B
+
+Answer: B
+
+Q33. What is the NPA category of an asset which has remained NPA for a period less than or equal to 12 months?
+
+A) Loss Asset
+B) Doubtful asset
+C) Substandard Asset
+D) Overdue asset
+
+Answer: C
+
+Q34. Who is empowered to issue notice under the SARFAESI Act?
+
+A) The Branch Manager of the Bank
+B) The Zonal/Regional Head of the Bank of the respective Zone/Region of the Bank
+C) The "Authorised Officer" of the Bank designated for the purpose in the rank/cadre of Scale IV (Chief Manager) and above
+D) A person outsourced like Debt Recovery Agent exclusively for the purpose
+
+Answer: C
+
+Q35. As per Section 13(2) of SARFAESI Act, how many days' notice period of information has to be given to the borrower for settling the liability before proceeding with further action?
+
+A) 90 days
+B) 60 days
+C) 30 days
+D) No such notice time for information
+
+Answer: B
+
+Q36. What is Lok Adalat?
+
+A) It is a committee of Bankers for discussing recovery issues
+B) It is a customer grievance redressal mechanism of Bank
+C) It is a Forum having Legal status where disputes/cases pending in the Court of Law or at pre-litigation stage are settled or compromised
+D) It is a Gram Sabha set up for discussing Bank issues
+
+Answer: C
+
+Q37. What type of cases are referred to Lok Adalat?
+
+A) Loans up to Rs.20 lakhs which can be settled amicably between the Borrower and the Lender
+B) Loan cases wherein the borrowers' whereabouts are not known
+C) Loan cases wherein the borrower expired and no fall back security is available
+D) NPA accounts wherein the chances for normal course of recovery are not possible
+
+Answer: A
+
+Q38. The recovery process which is a negotiated settlement involving certain amount of sacrifice by the Bank is termed as:
+
+A) Recovery through Local Recovery Act
+B) Recovery through Compromise Settlement
+C) Recovery through SARFAESI Act
+D) Recovery through Debt Recovery Agent
+
+Answer: B
+
+Q39. The Compromise Settlement recovery process is a:
+
+A) Non-Legal remedy by the Bank
+B) Legal remedy initiated by the Bank
+C) Technical written-off process by the Bank
+D) Grievance Redressal mechanism to resolve customer needs
+
+Answer: A
+
+Q40. What type of loan cases given in the options do not fit into the mechanism for "One Time Settlement (OTS)"?
+
+A) The authority approving the settlement proposal did not sanction the loan/advance in question in his/her individual capacity
+B) The Loan cases where the probable/estimated net present value of the realisable securities is more than the settlement amount of the case in question
+C) The Loan cases wherein the provisions of SARFAESI Act could not be enforced
+
+Answer: B
+
+Q41. For what type of loan cases "Filing of Suit" becomes unavoidable?
+
+A) Loan cases wherein no specific security is charged to the Bank excepting the personal assets of the borrower and also the limitation period for the loan documents executed is going to expire shortly
+B) Loan accounts wherein the borrowers are identified as "Wilful Defaulters" who have adequate means to pay which are charged to the bank for loan
+C) Weaker section borrowers who have no means to pay
+D) Farm Loans which are highly affected due to Natural Calamities wherein the fall back security is only agricultural land against which SARFAESI Act could not be enforced
+
+Answer: A
+
+Q42. What are Debt Recovery Tribunals (DRTs)?
+
+A) DRTs are quasi-judicial institutions which have been set up to speed up the process of recovery involving an amount of debt up to Rs.10 Lakhs
+B) DRTs are quasi-judicial institutions which have been set up to speed up the process of recovery involving an amount of debt up to Rs.20 Lakhs
+C) DRTs are quasi-judicial institutions which have been set up to speed up the process of recovery involving an amount of debt of Rs.20 Lakhs or more
+D) An Appellate Tribunal that can be approached by any aggrieved loan borrower for redressal
+
+Answer: C
+
+Q43. Taking possession of security under SARFAESI Act, 2002 does not apply to:
+
+A) Individual Houses
+B) Villas
+C) Apartments
+D) Agricultural Lands
+
+Answer: D
+
+Q44. As per the provisions of SARFAESI Act, 2002, possession of the property can be taken by the Bank after the expiry of the notice period of how many days?
+
+A) 30 days
+B) 45 days
+C) 60 days
+D) 90 days
+
+Answer: C
+
+Q45. Under the forum of Lok Adalats, amicable settlement could be arrived between the borrower and lender for Loan amounts up to:
+
+A) ₹20 lakhs
+B) ₹10 Lakhs
+C) ₹25 lakhs
+D) ₹12.50 lakhs
+
+Answer: A
+
+Q46. The principle behind the Compromise settlement in NPA from the Banker's side should be:
+
+A) To get the offered money from the Borrower
+B) Maximum recovery and minimum sacrifice
+C) Minimum recovery and maximum sacrifice
+D) To get back the money that is available with the borrower
+
+Answer: B
+
+Q47. Under Insolvency and Bankruptcy Code (IBC), 2016 the creditor has to approach which of the following authority for recovery proceedings?
+
+A) RBI
+B) SEBI
+C) NCLT
+D) DRT
+
+Answer: C
+
+Q48. With regard to important aspects of loan recoveries, the aspect of loan assessment in a rational manner and loan amount not to be fixed arbitrarily, is covered in which of the following?
+
+A) Pre-sanction formalities
+B) Adequate and timely Loan
+C) Post-sanction follow-up
+D) Follow-up of recovery
+
+Answer: A
+
+Q49. Which of the following is not a natural calamity?
+
+A) Floods
+B) Arson
+C) Tsunami
+D) Drought
+
+Answer: B
+
+Q50. For efficient loan recoveries using the help of Government officials, which mode will be fruitful?
+
+A) Sending reminders by Registered Post
+B) SMS
+C) Recovery Camps
+D) Tom-Tom announcements
+
+Answer: C

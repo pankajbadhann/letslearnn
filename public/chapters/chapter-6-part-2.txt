@@ -1,0 +1,141 @@
+Chapter: Assignment - Cards and ATM – DRA Exam
+
+Question 1. Micro ATMs are deployed and used by
+A) Commercial Banks
+B) Small Finance banks
+C) Payment Banks
+D) Business Correspondents
+Answer: D
+
+Question 2. What is the type of card in which the transactions done by the card holder over a specified period are accumlated and debited to his bank account on a particular day called?
+A) Credit Card
+B) Smart Card
+C) Charge Card
+D) Debit card
+Answer: C
+
+Question 3. Which one of the following statements is True?
+A) The Credit card holder must maintain an account with the card issuer's bank
+B) The Credit card holder need not maintain any account with the card issuer's bank
+C) The credit card holder must pay the amount immediately on receipt of the monthly bill
+D) There is no penalty for late payment
+Answer: B
+
+Question 4. What is the financial institution called that partners with businesses to process credit and debit card transactions?
+A) Merchant
+B) card holder
+C) Merchant Acquirer
+D) Card issuing bank
+Answer: C
+
+Question 5. Which one of the following is not a card payment network operator?
+A) VISA
+B) RUPAY
+C) MASTERCARD
+D) BOBCARD
+Answer: D
+
+Question 6. In case of a credit card, what do we call the regular length of time between closing dates of two consecutive bills raised by the card-issuer.
+A) Billing Cycle/Billing Period
+B) Credit cycle
+C) Credit period
+D) Bill interval
+Answer: A
+
+Question 7. What is the maximum amount of revolving credit determined and notified to the cardholder to transact in the credit card account.
+A) The credit limit sanctioned for that particular card holder
+B) No such maximum amount
+C) Rs.5 lakh
+D) None of the above
+Answer: A
+
+Question 8. What is the Interest-Free Credit Period in a Credit Card?
+A) the time period from date of bill to the due date
+B) It is the time period from the date of transaction to the due date of payment, subject to the payment of entire outstanding on or before the payment due date by the cardholder.
+C) the time period between date of transaction to bill date
+D) it is the time period from date of transaction to the date of payment by the card holder
+Answer: B
+
+Question 9. Which one of the following is not an advantage to the merchant in case of a credit card?
+A) Increase in sales
+B) customer preference to the merchant who accepts the card /competition
+C) card gives more spending power to the add on card holders
+D) Avoidance of cost involved in handling cash
+Answer: C
+
+Question 10. Which one of the following is not offered under Card Loyalty/Reward Programme?
+A) Digital coupons
+B) free gift
+C) discounts
+D) cashbacks
+Answer: A
+
+Question 11. What technology is used by contactless debit cards and upto what amount customers can make the payment by waving/tapping the card without PIN?
+A) Information Technology/Rs.5000
+B) Near-Field-communication (NFC) technology/Rs.5000
+C) Near-Field-communication (NFC) technology/Rs.2000
+D) Network WIFI technology/Rs.5000
+Answer: B
+
+Question 12. Micro ATM devices accept all bank cards and use biometrics to secure transaction. What are the services that are not available in a Micro ATM?
+A) Cash deposits
+B) mini statement
+C) issue of demand draft
+D) Funds transfer
+Answer: C
+
+Question 13. The period after which payment is to be made for credit cards after the billing date is called as___
+A) Free Tenure
+B) Credit Limit
+C) Free Credit period
+D) Loan Tenure
+Answer: C
+
+Question 14. What is the primary goal of the "Cashback Offer" in credit cards?
+A) To limit card usage
+B) To provide free insurance
+C) To offer reward points
+D) To promote more card usage
+Answer: D
+
+Question 15. To induce usage of cards, reward points are awarded based on which of the following:
+A) The amount
+B) Type of usage
+C) Both a and b
+D) None of the above
+Answer: C
+
+Question 16. Which of the following is the different ways in which the payment can be made for credit cards after the credit period:
+A) On the due date in full
+B) In instalments
+C) Both a and b
+D) None of the above
+Answer: C
+
+Question 17. Which feature is given in credit cards as an add-on feature?
+A) They are issued with address of the banker
+B) They are issued with the bankers stamp
+C) They are issued with photo
+D) They are issued with a gift card
+Answer: C
+
+Question 18. Free personal accident insurance cover for the card holders ranges from __.
+A) 1 Lakh to 20 Lakh
+B) 1 Lakh to 10 Lakh
+C) 10 Lakh to 20 Lakh
+D) 1 Lakh to 5 Lakh
+Answer: A
+
+Question 19. ___ has announced that it will allow credit cards to be linked with UPI.
+A) SBI (State Bank of India)
+B) RBI (Reserve Bank of India)
+C) Hinduja Bank
+D) IIBF (Indian Institute of Banking and Finance)
+Answer: B
+
+Question 20. What is the basic objective of linking credit cards to UPI?
+A) To provide wider choice of payments
+B) To increase the time taken to make payment
+C) To sell more mobile phones
+D) None of the above
+Answer: A

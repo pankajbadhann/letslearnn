@@ -1,0 +1,141 @@
+Chapter: Assignment - Banking Fundamentals DRA Exam
+
+Q1. Which of the following remittance system is happening in half-hourly intervals throughout the day?
+A) RTGS
+B) NEFT
+C) IMPS
+D) SWIFT
+Answer: B
+
+Q2. Which Banking product, operated by the business correspondent using the Aadhaar authentication allows online transaction through PoS or Kiosk?
+A) IMPS
+B) AEPS
+C) NUUP
+D) APBS
+Answer: B
+
+Q3. BHIM UPI app is pioneered and developed by
+A) NPCI
+B) RBI
+C) NSDL
+D) SWIFT
+Answer: A
+
+Q4. QR based payment solution can be used to make which of the following type of digital payments?
+A) M2P
+B) P2P
+C) P2M
+D) M2M
+Answer: C
+
+Q5. Which of the following small savings scheme is aimed at benefitting girl child aged 10 years or less?
+A) PPF
+B) SCSS
+C) APY
+D) SSY
+Answer: D
+
+Q6. Which among the following is not a demand deposit?
+A) Savings Account
+B) Current Account
+C) Recurring Deposits
+D) Overdue Deposits
+Answer: C
+
+Q7. Issue of cheque book is not a feature of which of the following accounts?
+A) Savings Account
+B) Current Account
+C) Overdrafts
+D) Money Multiplier Deposits
+Answer: D
+
+Q8. What is the rate of interest per annum, if interest earned is ₹1000 on an investment of ₹10000 for 1 year?
+A) 8%
+B) 12.50%
+C) 10%
+D) 9%
+Answer: C
+
+Q9. Minimum duration for acceptance as Fixed Deposits by Banks is
+A) 1 day
+B) 7 days
+C) 14 days
+D) 28 days
+Answer: B
+
+Q10. Which of the following deposits have a pre-fixed amount per month and for a pre-fixed period?
+A) Senior Citizen deposits
+B) Savings Deposits
+C) Money Multiplier Deposits
+D) Recurring Deposits
+Answer: D
+
+Q11. The Deposit insurance by DICGC is not available for which of the following deposits?
+A) Savings Account
+B) Current Account
+C) Recurring Deposits
+D) Inter-bank Deposits
+Answer: D
+
+Q12. What is the maximum number of withdrawals in a Current Account per month?
+A) 50
+B) 100
+C) No restriction at all
+D) Varies from bank to bank
+Answer: D
+
+Q13. At what periodicity, in case of Savings Bank accounts, the interest on the daily balance basis will be paid/credited to the account by banks?
+A) Monthly
+B) Quarterly
+C) Half yearly
+D) Based on the Deposit Policy of each bank
+Answer: B
+
+Q14. What is the minimum period for opening a Fixed Deposit of Rs.2 lakh in a bank?
+A) One month
+B) 7 days
+C) 3 months
+D) 45 days
+Answer: B
+
+Q15. Small Savings Schemes like PPF, SCSS, etc. are promoted and managed by whom?
+A) RBI
+B) Government of India
+C) Individual banks
+D) Post offices
+Answer: B
+
+Q16. Mr. Mishra has one old Savings Bank account in a Bank. As the bank was charging minimum balance charges, he opened a Basic Savings Bank Deposit Account with the same bank. What should he do with the old account?
+A) He could continue the old account
+B) He could keep the minimum required balance and discontinue the operations
+C) He should close the old account within 30 days
+D) None of the above
+Answer: C
+
+Q17. What is the minimum period and maximum amount with which a person aged more than 60 years can open a Senior Citizen Savings Scheme?
+A) 5 years and no maximum
+B) 5 years and Rs.30 lakh
+C) 5 years and Rs.15 lakh
+D) 15 years and Rs.15 lakh
+Answer: B
+
+Q18. If a customer loses the Safe Custody Receipt issued by the Bank, will he be able to get back the valuables from the bank?
+A) He may have to approach the Court of Law
+B) He may have to file an FIR with the Police and inform the bank
+C) He has to indemnify the Bank against any future loss by executing an Indemnity Bond and get the valuables back
+D) If the Branch Manager is known to you, he may waive the return of receipt and hand over the valuables
+Answer: C
+
+Q19. Which one of the following statements is true?
+A) Payment aggregators collect money from customers and transfer to the merchants immediately for each transaction
+B) Payment Aggregators receive payments from customers, pool and transfer them to the merchants after a time period
+C) Payment Aggregators receive payments from customers, pool and transfer them to the merchants immediately
+D) Payment Aggregators receive payments from customers, pool and transfer them to the merchants when asked by RBI
+Answer: B
+
+Q20. Through UPI 123PAY, feature phone users will be able to undertake a host of transactions based on four technology alternatives. Find which one of the following is not correct?
+A) Calling an IVR (interactive voice response) number
+B) App functionality in feature phones
+C) Missed call-based approach
+D) Using Internet connection
+Answer: D

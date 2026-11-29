@@ -1,0 +1,186 @@
+Chapter: Assignment 12.2 - Debt Recovery Agent (DRA) Exam
+Q1. A debtor promises to pay a lump sum amount by a specific date but misses the deadline without any communication. What should the debt recovery agent do next?
+
+A) Assume the debtor is unwilling to pay and close the case
+B) Contact the debtor to understand the reason for the missed payment and reschedule if necessary
+C) Increase the interest rate on the outstanding amount
+D) Claim damages for the missed payment
+
+Answer: B
+
+Q2. A debt recovery agent is dealing with a high-value debtor who consistently misses payments but communicates regularly. What strategy should the agent use?
+
+A) Apply constant pressure through frequent calls and visits
+B) Work with the debtor to understand their financial situation and find a mutually agreeable solution
+C) Immediately recommend legal proceedings
+D) Ignore the debtor's communications and report the debt as non-performing
+
+Answer: B
+
+Q3. When is the debt recovery process initiated?
+
+A) When a debtor is unable to repay a loan
+B) When a creditor is unable to repay a loan
+C) When an NBFC (Non-Banking Financial Company) is unable to repay a loan
+D) All of the above
+
+Answer: A
+
+Q4. Which of the following are the main ways of debt recovery?
+
+A) Through a non-judicial route (Soft Recovery)
+B) Through a judicial route (Hard Recovery)
+C) Both (A) and (B)
+D) None of the above
+
+Answer: C
+
+Q5. One of the main criteria for determining the debt recovery process is the reason for _____.
+
+A) Loan settlement
+B) Loan default
+C) Loan documentation
+D) Loan disbursement
+
+Answer: B
+
+Q6. At the time of disbursement, the customer should be asked to confirm whether they have read all the conditions and accepted them. This ensures that the customer has taken which type of decision?
+
+A) Rushed decision
+B) Informed decision
+C) Irrelevant decision
+D) Uninformed decision
+
+Answer: B
+
+Q7. Who could be involved in the collection of all dues, including amounts not defaulted and/or amounts defaulted?
+
+A) Collections Agent
+B) Insurance Agent
+C) Special Agent
+D) Sales Agent
+
+Answer: A
+
+Q8. An agent calls the customer for payment of dues, but the customer is unavailable. What should the agent do?
+
+A) Only (i)
+B) Both (ii) and (iii)
+C) Only (iv)
+D) Both (iii) and (iv)
+
+Answer: C
+
+Q9. An agent visits a customer for collection of outstanding dues, but the customer explains that they are experiencing a financial crisis due to unexpected medical expenses. How should the agent respond?
+
+A) Demand full payment immediately, regardless of their medical situation
+B) Express empathy, inquire about their medical condition and discuss possible temporary payment adjustments
+C) Ignore their medical situation and insist on the original payment terms
+D) Ask to speak to a relative in the house to make the payment
+
+Answer: D
+
+Correction: The correct answer is B (Only ii).
+
+Q10. A customer becomes verbally aggressive during a debt collection visit, raising their voice and using offensive language. What should the debt recovery agent do?
+
+A) Both (i) and (ii)
+B) Only (ii)
+C) Both (i) and (iii)
+D) Only (iv)
+
+Answer: B
+
+Q11. An agent calls a customer for collection of outstanding dues, but the customer says they are not free and requests a callback. What should the agent do?
+
+A) Ask for a suitable time to call back and hang up after confirming the time
+B) Both (i) and (iv)
+C) Only (iii)
+D) Only (ii)
+
+Answer: A
+
+Q12. An agent calls the customer; however, the customer cuts the call. What should the agent do?
+
+A) Make back-to-back calls until the phone is answered
+B) Wait for some time and call the customer again
+C) Mark a PTP of the customer without speaking
+D) Try to contact the customer on all social media platforms
+
+Answer: D
+
+Correction: The correct answer is B (Only ii).
+
+Q13. An agent visits the customer after 07:00 PM for collections. Is this appropriate as per the guidelines?
+
+A) Both (i) and (ii)
+B) Only (ii)
+C) Both (i) and (iii)
+D) Only (iv)
+
+Answer: A
+
+Q14. An agent visits the customer and a female relative of the customer answers the door. How should the agent behave?
+
+A) Both (i) and (ii)
+B) Only (iii)
+C) Both (iv) and (ii)
+D) Only (iv)
+
+Answer: B
+
+Q15. An agent visits a customer for collection and the customer asks for a bifurcation of the payment. What should the agent do?
+
+A) Advise the customer to call customer service and get the details
+B) Refuse to pay
+C) Explain the steps to view the bifurcation of the amount on the 3in1App
+D) Explain the bifurcation of the amount to the customer
+
+Answer: C
+
+Q16. An agent visits a customer for collections and finds that the customer has passed away. What should the agent do?
+
+A) Console the family and promise them a waiver
+B) Apply for insurance and mark the death of the customer
+C) Don't say anything and visit later
+D) Ask the relative to pay the outstanding dues
+
+Answer: B
+
+Q17. An agent is visiting a senior citizen customer who is unable to understand the process of digital payment. What should the agent do?
+
+A) Force the customer to make a cash payment
+B) Patiently guide the customer to make the payment digitally
+C) Leave without making the collections
+D) Scold the customer
+
+Answer: B
+
+Q18. An agent calls a customer for collections and someone else picks up. What should the agent do?
+
+A) Ask when the customer will be available
+B) Immediately disconnect the call
+C) Ask the third party to make the payment
+D) Give information about the outstanding dues to the third party
+
+Answer: C
+
+Correction: The correct answer is C (Only i).
+
+Q19. An agent visits a customer for collection and the customer wants to raise a settlement. What should the agent do?
+
+A) Refuse the settlement
+B) Ask for the customer's bank account statement
+C) Raise a request to initiate settlement on the customer's behalf after confirmation with the customer
+D) Initiate the settlement and collect the payment
+
+Answer: C
+
+Q20. An agent visits a customer for collection and finds that the customer is going through a grieving situation at their residence. What should the agent do?
+
+A) Console the customer and promise a waiver
+B) Apply for insurance on the loan
+C) Schedule a visit when the customer is not grieving
+D) Ask the customer to pay the outstanding dues
+
+Answer: B

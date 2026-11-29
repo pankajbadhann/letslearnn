@@ -1,0 +1,180 @@
+Chapter: Assignment 18 - Debt Recovery Agent (DRA) Exam
+Q1. What steps must the Bank take before deciding to proceed legally or recall the loan?
+
+A) Newspaper advertisement about the recovery
+B) Reminder through Post card
+C) Written notice to borrower demanding repayment
+D) Serve legal notice to the borrower
+
+Answer: C
+
+Q2. Which one of the following is considered harassment by the lender in the course of loan recoveries?
+
+A) Meeting the borrower at his residence
+B) Bothering the borrower at odd hours
+C) Meeting the borrower at his place of work as mutually agreed
+D) Calling the borrower on mobile to fix up a visit for recovery
+
+Answer: B
+
+Q3. Who is named as a 'Wilful Defaulter' by the lender?
+
+A) Who is really unable to pay due to unforeseen losses in business
+B) Who has become disabled due to an accident and is unable to run the business
+C) Who could not run the business because of resignation of a key person
+D) Who has the capacity to repay but delays indefinitely, evading the DRA
+
+Answer: D
+
+Q4. What is the purpose of the Fair Practices Code for Lenders?
+
+A) To ensure transparency and fairness in every stage of a loan from onboarding to closure
+B) To restrict lenders from offering undue competitive interest rates
+C) To allow lenders complete freedom in loan pricing
+D) To promote unfair practices in loan transactions
+
+Answer: A
+
+Q5. Which entities are covered by the Fair Practices Code?
+
+A) Banks
+B) NBFC
+C) All entities regulated by RBI
+D) RBI
+
+Answer: C
+
+Q6. In case of a request for transfer of a loan to another bank by the borrower, within how many days must the bank communicate its objection, if any?
+
+A) 14 days
+B) 21 days
+C) 1 month
+D) No time limit
+
+Answer: C
+
+Q7. What should be the mode of disbursement of loans by NBFCs as per the Fair Practices Code?
+
+A) Only cash
+B) By cheque or online transfer to the borrower's bank account
+C) Maximum cash disbursement up to Rs. 20,000
+D) Both options (B) and (C)
+
+Answer: B
+
+Q8. What is the intent of levying penal interest/charges by banks/NBFCs in case of defaults/non-compliance by the borrower?
+
+A) To inculcate a sense of credit discipline
+B) As a revenue enhancement tool over and above the contracted rate of interest
+C) Lending institutions have operational autonomy to formulate a Board-approved policy for levy of penal rates of interest
+D) All the above
+
+Answer: A
+
+Q9. As per the Fair Practices Code for lenders, interest on loans disbursed should be charged from which date?
+
+A) Date of sanction of loan
+B) Date of execution of loan agreement
+C) Date of the cheque
+D) Date of actual disbursement of the funds to the customer
+
+Answer: D
+
+Q10. As per the Fair Practices Code for lenders, in case of disbursal or repayment of loans during the course of the month, how should interest be calculated for that month?
+
+A) For all the days in the month
+B) For one complete month
+C) Bank/NBFC should charge interest only for the actual number of days for which the loan was outstanding
+D) Depends on the individual bank/NBFC's policy
+
+Answer: C
+
+Q11. At the time of sourcing a loan product, which one of the following will NOT be provided by banks as part of the loan application form?
+
+A) Information about interest rates along with annualised rates of interest, whether floating or fixed
+B) Interest-free period for the loan
+C) Pre-payment options and charges, if any
+D) Fees/charges payable for processing and the amount refundable if the loan is not sanctioned/disbursed
+
+Answer: B
+
+Q12. Who drafted the Fair Practices Code for lenders?
+
+A) Reserve Bank of India in consultation with Government of India
+B) Private banks
+C) Public sector banks only
+D) All of the above
+
+Answer: A
+
+Q13. After receipt of payment, banks/financial institutions should give _______ of all loan applications.
+
+A) Receipt
+B) Written paper
+C) Mark paid
+D) All of the above
+
+Answer: A
+
+Q14. Financial institutions should inform the ______ if any additional documents are required.
+
+A) Borrower/customer
+B) Banker
+C) Agency
+D) None of the above
+
+Answer: A
+
+Q15. In case of small loans up to Rs. 2 lakh, lenders should convey in _____ the main reason for any rejection of loan applications.
+
+A) Writing
+B) Speech
+C) Verbally
+D) Personally
+
+Answer: A
+
+Q16. What should not be used as a substitute for due diligence as a step of assessment of the borrower's loan application?
+
+A) Margin and security
+B) Approach and style
+C) Strict judgement
+D) Relying on a source for information
+
+Answer: A
+
+Q17. The terms and conditions given by the financial institution after agreeing with the borrower must be given:
+
+A) Verbally to the borrower
+B) In writing and duly certified by the lending institution
+C) Personally shared with the borrower
+D) All of the above
+
+Answer: B
+
+Q18. A copy of the loan agreement along with a copy of all ______ quoted in the loan agreement should be given to the borrower.
+
+A) Enclosures
+B) Other things
+C) Important passwords
+D) Both (B) and (C)
+
+Answer: A
+
+Q19. The loan agreement should clearly stipulate __________ that are solely at the discretion of the lenders.
+
+A) Debit and credit cards
+B) Outcomes of credit
+C) Credit facilities
+D) None of the above
+
+Answer: C
+
+Q20. In case of any growth in business, is the lender obligated to meet further requirements?
+
+A) No, the lender must review credit limits of the business
+B) Yes, the lender is obligated
+C) Yes, the lender must pay for any business growth
+D) Both (A) and (B)
+
+Answer: A

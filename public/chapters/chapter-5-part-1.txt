@@ -1,0 +1,141 @@
+Chapter: Assignment - Negotiable Instruments Act (NI Act) DRA Exam
+
+Q1. The Banker - customer relationship under NI Act is ---------------
+A) Creditor- Debtor
+B) Debtor - Creditor
+C) Beneficiary - Trustee
+D) Agent - Principal
+Answer: B
+
+Q2. Whether an undated cheque can be honoured?
+A) Cannot be paid
+B) Can be paid after filling in the date by the holder while presenting for payment
+C) Should be returned stating as an incomplete instrument presented for payment
+D) Should be referred to the drawer of the instrument
+Answer: B
+
+Q3. How to honour a cheque dated more than three months old?
+A) Cannot be paid since it is a stale cheque
+B) Refer to the drawer to issue a fresh cheque
+C) Can be paid once it is revalidated by the Drawer of the cheque
+D) Ask the holder to alter the date while presenting
+Answer: C
+
+Q4. A cheque is drawn for Rs.10000/-. The drawer of the cheque has filled in the amount in words correctly but he mentioned the same in figure as Rs.1000/-. What the banker can do?
+A) As the drawn amount varies in words and figures, the cheque has to be returned quoting the reason
+B) Banker can pay the cheque after consulting the drawer who can remove the deficiency
+C) Banker can send back the cheque for representation after verifying the deficiency
+D) Banker can return the cheque as invalid
+Answer: A
+
+Q5. The Bank customer tenders an old cheque leaf which does not comply with Cheque Truncation System (CTS) 2010 norms at the Bank counter for acknowledgement. What the Banker can do?
+A) Acknowledgement shall be denied
+B) The customer shall be asked to meet the Branch Manager
+C) Fresh cheque book shall be issued to the customer asking him to surrender the old cheque book
+D) Cheque leaf shall be returned and in lieu of that withdrawal slip shall be given to facilitate payment
+Answer: A
+
+Q6. When a cheque tendered for collection is lost in transit / in clearing process / at paying branch, the responsibility for such loss lies with -------------
+A) The Account holder who tenders the cheque for collection
+B) The Drawer of the cheque
+C) The collecting Banker
+D) The paying Banker
+Answer: C
+
+Q7. The system between the clearing and settlement of cheques based on electronic images is termed as ---------------
+A) Cheque Truncation System (CTS)
+B) Electronic Clearing System (ECS)
+C) Cheque Drop Box facility
+D) CBS Platform
+Answer: A
+
+Q8. An order cheque which has been drawn for Rs.10000/- (Rupees Ten thousand only) is endorsed by the payee by affixing his signature with a word "Pay Rs.5000/- only now." What the Banker can do?
+A) Banker shall refer to the Drawer of the cheque
+B) As the endorsement of the cheque is partial it could not be paid
+C) Banker shall return the cheque to the payee
+D) Banker can effect the payment as per Payee's request
+Answer: B
+
+Q9. What is the validity period of a cheque?
+A) Three months from the date of issue
+B) Three months from the date of presentation for payment
+C) Six months from the date of issue
+D) No such validity period
+Answer: A
+
+Q10. When a payee presents a post-dated cheque with a request to purchase the same for payment, what the Banker can do?
+A) Cheque Purchase facility shall be extended if the cheque is otherwise in order
+B) The cheque can be dishonoured because the order of the Drawer of the Cheque becomes effective only on the date given in the cheque
+C) Banker can honour the cheque for effecting payment
+D) Bank can send back the cheque quoting the reason as "invalid date"
+Answer: B
+
+Q11. In case of any fraud found in banking transactions due to payment of forged cheque, how the compensation is effected?
+A) If the signature of the cheque is forged, then the Drawer of the cheque is held liable
+B) Banker need not pay compensation as the intention of the Drawer is to defraud the Payee without the knowledge of the Bank
+C) As cheque is processed and paid through the system, the Banker is liable to pay compensation
+D) Insurance claim shall be made to effect compensation
+Answer: C
+
+Q12. As per Sec 138 of NI Act, "Dishonour of cheque" for insufficiency etc., of funds in the account, it is treated as a ------------------
+A) Civil offence which can be rectified by remitting adequate funds in the account by the Drawer of the cheque
+B) Criminal offence be punished through judicial means
+C) Routine affair in the said account and the cheque is to be returned to the Drawer with a note "Represent the cheque with required funds"
+D) Bank can send back the cheque quoting the reason as "Refer to drawer"
+Answer: B
+
+Q13. The collecting Bank is having protection under Sec.131 of N I Act if it collects
+A) An order cheque
+B) A bearer cheque
+C) A crossed cheque
+D) A post-dated cheque
+Answer: C
+
+Q14. For how many months from the date of the cheque, it is valid for a transaction?
+A) 6
+B) 3
+C) 12
+D) 2
+Answer: B
+
+Q15. The responsibility of a loss in transit of a cheque given for collection in a bank lies with
+A) The cheque issuing bank
+B) The paying bank
+C) The collecting bank
+D) The person depositing the cheque
+Answer: C
+
+Q16. Which of the following is an example for a Special crossing?
+A) Two parallel transverse lines simply on the face of the cheque with the wording 'A/c Payee'
+B) Two parallel transverse lines simply on the face of the cheque with the wording '& Co.'
+C) Two parallel transverse lines simply on the face of the cheque
+D) Name of the Bank with or without two parallel transverse lines on the face of the cheque
+Answer: D
+
+Q17. Which of the following is not true with regard to the CTS (Cheque Truncation System)?
+A) Speeds up collection of cheques
+B) Reduces reconciliation work
+C) Enhances customer experience
+D) Cheques are to be sent to paying branch physically
+Answer: D
+
+Q18. In case of endorsed cheques, who has the rights to get payment?
+A) Endorsee
+B) Drawer
+C) Payee
+D) Drawee
+Answer: A
+
+Q19. If a cheque gets dishonoured for want of balance in the account, the reason for return will be
+A) Insufficient funds
+B) Mismatched signature
+C) Overwritten cheque
+D) Short balance cheque
+Answer: A
+
+Q20. On the issue of dishonour of cheques, Sec 145 of NI Act,
+A) Permits summary trial
+B) The complainant can give evidence on affidavit
+C) Cognizance on the complaint of the dishonour of the cheque
+D) Mode of service of summons on the accused
+Answer: B

@@ -1,0 +1,141 @@
+Chapter: Assignment - Loan Documentation – DRA Exam
+
+Question 1. Which one out of the given options is more appropriate for documentation, when a loan is extended to Limited Companies?
+A) Getting the documents signed by all the Directors of the Company
+B) Filing charge with Registrar of Companies (RoC) within 30 days of execution of documents
+C) Executing the documents at the place of business of the Company
+D) Executing the documents before affixing the Stamps as per Indian Stamp Act
+Answer: B
+
+Question 2. As per Indian Stamp Act, the time of stamping documents executed in India should be----------------
+A) At the time of execution or after
+B) Before or at the time of execution
+C) After execution of documents
+D) Done within the validity period of documents
+Answer: B
+
+Question 3. Any document bearing an adhesive stamp which has not been cancelled is treated as--------------
+A) Improper document
+B) Valid document
+C) Unstamped document
+D) No effect in the eyes of Act
+Answer: C
+
+Question 4. A document is partly filled up the blanks in handwriting and partly typed in the blank spaces. Whether it is in order?
+A) It is not in order since it is considered as a document leaving suspicion
+B) Considered as a Problematic document later when produced as evidence
+C) As long as the document is not evidenced it is a valid one
+D) It is in order when the executant/signatory authenticates the same
+Answer: D
+
+Question 5. What are the columns/pages of the documents are to be signed by the person availing a Bank Loan?
+A) At the bottom of all pages of the documents
+B) At pages/places indicated as Loan applicant
+C) In first and last pages of the document
+D) Last page of the document in the place mentioned as "Loan Applicant"
+Answer: A
+
+Question 6. The date of Demand Loan is 01/03/2021. Date of first debit was on 01/04/2021. What is date of expiry as per the provisions of the Limitation Act?
+A) 3/31/2024
+B) 2/29/2024
+C) 2/28/2033
+D) 3/31/2033
+Answer: A
+
+Question 7. In respect of a Term loan - the date of document is 01/03/2020 repayable in 48 months. The first instalment commenced from 01/03/2021. The instalment is not paid and continues as default. What is the limitation period here?
+A) 2/28/2024
+B) 2/28/2025
+C) 2/28/2023
+D) The document is not barred by limitation
+Answer: B
+
+Question 8. When the period of limitation expires on a day when the court is closed. What is the remedy to the Banker to proceed with?
+A) The Banker could not file a suit. Recovery has to be effected only through private means/ways.
+B) Suit/appeal/application may be instituted on the day when the court reopens
+C) Banker has to seek specific legal opinion to proceed with
+D) Banker shall take a view to write off the loan as legal course for recovery is not possible
+Answer: B
+
+Question 9. What type of charge on security requires Registration of Charge?
+A) Charge on crops under cultivation
+B) Charge on gold jewels that are pledged
+C) Charge on LIC Policy that is assigned
+D) Charge on a house property which is mortgaged
+Answer: D
+
+Question 10. For banking purpose, what type of document/Instrument/items given in the options require registration?
+A) Power of Attorney
+B) Charge on movables
+C) Self Help Groups
+D) Joint Liability Groups
+Answer: A
+
+Question 11. Who must execute the documents for a HUF?
+A) Karta
+B) CEO
+C) Managing Director
+D) Chairman
+Answer: A
+
+Question 12. Which of the following enactments will not be applicable for loans taken by Individuals?
+A) Indian Contract Act
+B) Companies Act
+C) Limitation Act
+D) Stamps Act
+Answer: B
+
+Question 13. For properties mortgaged to Bank, the charge is to be registered with
+A) SEBI
+B) RTA
+C) CERSAI
+D) RoC
+Answer: C
+
+Question 14. For vehicles hypothecated to Bank, the charge is to be registered with
+A) SEBI
+B) RTA
+C) CERSAI
+D) RoC
+Answer: B
+
+Question 15. Which of the following steps in loan documentation by Banks indicate the signing of documents?
+A) Correct set of documents
+B) Stamping
+C) Execution
+D) Filling the document
+Answer: C
+
+Question 16. Which Act deals with the aspect of keeping loan documents as valid/enforceable/within their life period?
+A) Registration Act
+B) Contract Act
+C) Stamp Act
+D) Limitation Act
+Answer: D
+
+Question 17. To keep the documents live and enforceable, Banks have to obtain which document within 3 years from the borrower?
+A) Revival Letter
+B) DPN
+C) Term Loan Agreement
+D) Overdraft agreement
+Answer: A
+
+Question 18. The charge on loans given to LLP by a Bank is to be registered with
+A) SEBI
+B) RoC
+C) Registrar of Societies
+D) Registrar of Firms
+Answer: B
+
+Question 19. Which one of the following statement is correct?
+A) Loan can be disbursed after sanction
+B) Loan should be disbursed only after complete documentation is done
+C) Loan disbursement and documentation can be simultaneously done
+D) Even if one or two documents are yet to be signed, disbursement need not stop
+Answer: B
+
+Question 20. When should the Documents be stamped?
+A) Stamping of documents may be done at any time
+B) Stamping should be done on or after execution
+C) Stamping should be done on or before execution of documents
+D) Stamping is needed only if we approach a Court for recovery
+Answer: C

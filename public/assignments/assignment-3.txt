@@ -1,0 +1,500 @@
+Chapter: Assignment 6 – Banking Fundamentals (A2) – DRA Exam
+Question 1 of 50
+Which one out of the given statements is not correct in respect of "Charge Card"?
+
+A) Charge Card is a typical variety of Credit Card
+B) In the Charge Card, the transactions made by the cardholder are accumulated for a month and charged
+C) Deferred payment in instalments of minimum dues is permissible in the Charge Card
+D) The cardholder is given about 20 to 50 days' time to credit his/her account
+
+Answer: C
+
+Question 2 of 50
+Once the credit card is swiped in a shop for payment, who reimburses the amount to the shop owner?
+
+A) Card Issuing Bank
+B) Merchant Bank or Acquiring Bank
+C) Card Holder
+D) Companies such as VISA/MasterCard/NPCI which run the credit card operations
+
+Answer: B
+
+Question 3 of 50
+Mr. A, who holds a credit card, made a transaction on 20th June. He received his Credit Card Statement on 21st July. He is required to pay the dues on or before 4th August. How many days' credit would he receive in the instant case?
+
+A) 45 days
+B) 31 days
+C) 44 days
+D) 14 days
+
+Answer: A
+
+Question 4 of 50
+Which one out of the given statements is not applicable to "Credit Card"?
+
+A) Free credit period between 20 and 50 days is available
+B) Reward points are awarded based on usage of cards
+C) Some banks offer free personal accident insurance cover
+D) The due amount becomes payable in full immediately on the debit of the account
+
+Answer: D
+
+Question 5 of 50
+The concept of "Buy Now and Pay Later" is relevant to which type of card?
+
+A) Charge Card
+B) Credit Card
+C) Both (A) and (B)
+D) Debit Card
+
+Answer: C
+
+Question 6 of 50
+The cardholder's account is immediately debited when the transaction is made in respect of:
+
+A) Charge Card
+B) Debit Card
+C) Credit Card
+D) Gift Card
+
+Answer: B
+
+Question 7 of 50
+Which one out of the given statements is not suitable for an ATM card?
+
+A) ATM Card is a Debit Card
+B) ATM Card is a Credit Card
+C) ATM Card can be operated in POS Machines
+D) ATM Card shall be a Smart Card also
+
+Answer: B
+
+Question 8 of 50
+What type of card facilitates payment instead of dipping or swiping in the terminal?
+
+A) Contactless Debit and Credit Cards
+B) ATM Card
+C) Smart Cards
+D) No such cards are in use
+
+Answer: A
+
+Question 9 of 50
+The card which works on "Near Field Communication Technology", employing radio transmission for capturing features, is:
+
+A) ATM Card
+B) Contactless Debit and Credit Cards
+C) Member Card
+D) Smart Card
+
+Answer: B
+
+Question 10 of 50
+The handheld devices used by Business Correspondents at Bank Mitra locations are:
+
+A) Micro ATMs
+B) Kiosk
+C) iPad
+D) Laptops
+
+Answer: A
+
+Question 11 of 50
+RuPay Card is issued to customers in association with:
+
+A) NPCI
+B) MasterCard
+C) Visa International
+D) AMEX
+
+Answer: A
+
+Question 12 of 50
+In which type of card do the accumulated purchases over a period become payable immediately to the debit of the account?
+
+A) Rechargeable Cards
+B) Charge Card
+C) Credit Card
+D) Debit Card
+
+Answer: B
+
+Question 13 of 50
+In the credit card business, who is the party accepting payment through the credit card for the goods sold?
+
+A) Card Issuing Bank
+B) Merchant Bank
+C) Merchant
+D) Card Holder
+
+Answer: C
+
+Question 14 of 50
+The loans extended to High Net Worth Individuals (HNIs) against shares come under the category of:
+
+A) Retail Loans
+B) Corporate Loans
+C) Loans to MSME
+D) Loans against Investment
+
+Answer: D
+
+Question 15 of 50
+The quantum of loan amount in housing loans for construction of a house is decided based on individual assessment of:
+
+A) Cost of housing site
+B) Cost of housing site + Cost of construction
+C) Cost of housing site + Cost of construction + Cost towards interior decoration, if needed
+D) Project cost submitted by the customer as given by the building contractor
+
+Answer: B
+
+Question 16 of 50
+How are the loans extended for car-taxis and auto-rickshaws categorised?
+
+A) Public Transport System
+B) Small Road Transport Operator under Retail Category
+C) Commercial Vehicles
+D) Small Duty Vehicles under Business Category
+
+Answer: B
+
+Question 17 of 50
+Which type of item/article is not permitted for purchase under "Loans for Purchase of Consumer Durables"?
+
+A) Mobiles
+B) Music System
+C) Electric Oven
+D) Jewellery and Gold Ornaments
+
+Answer: D
+
+Question 18 of 50
+Loans given for the purchase of tractors for farm use are classified as:
+
+A) Agricultural Loans – Farm Mechanisation
+B) Equipment Loan under MSME
+C) Transport Operator
+D) Vehicle Loans
+
+Answer: A
+
+Question 19 of 50
+Name the scheme which provides credit support to farmers to meet their cultivation and investment needs.
+
+A) Pradhan Mantri Fasal Bima Yojana (PMFBY)
+B) Kisan Credit Card Scheme
+C) Pradhan Mantri Mudra Yojana (PMMY)
+D) Pradhan Mantri Awas Yojana (PMAY)
+
+Answer: B
+
+Question 20 of 50
+Micro Enterprises under the MSME sector are classified based on investment in Plant and Machinery and Annual Turnover, respectively, as:
+
+A) Rs. 1 Crore and Rs. 5 Crore
+B) Rs. 10 Crore and Rs. 50 Crore
+C) Rs. 50 Crore and Rs. 250 Crore
+D) Rs. 5 Crore and Rs. 25 Crore
+
+Answer: A
+
+Question 21 of 50
+What is a "Shishu" loan?
+
+A) It is a type of Education Loan extended to a minor
+B) It is a type of MUDRA loan wherein loans up to Rs. 50,000 are extended for small enterprises
+C) It is a type of MUDRA loan wherein loans from Rs. 50,001 up to Rs. 5 lakh are extended
+D) It is a type of MUDRA loan wherein loans from Rs. 5,00,001 up to Rs. 10 lakh are extended
+
+Answer: B
+
+Question 22 of 50
+What are "Weaker Section Loans"?
+
+A) Loans extended to elderly people to meet their medical expenses
+B) Loans extended only to women
+C) Loans extended to both economically and socially weaker sections
+D) Interest-free loans extended to people of no means
+
+Answer: C
+
+Question 23 of 50
+The basic aim of Credit Guarantee Fund Trust for Micro and Small Enterprises (CGTMSE) is:
+
+A) To facilitate entrepreneurs to avail collateral security-free loans
+B) To facilitate small business enterprises to have market-competitive cover against corporate business giants
+C) To facilitate and encourage start-up units to avail loan facilities with minimum security available with them
+D) To provide 100% guarantee coverage for credit if the account becomes default/NPA
+
+Answer: A
+
+Question 24 of 50
+Which one of the following 'Cs' mentions the cash flow generated?
+
+A) Character
+B) Capacity
+C) Conditions
+D) Capital
+
+Answer: B
+
+Question 25 of 50
+Which one of the following 'Cs' mentions the money put by the owner into the activity?
+
+A) Character
+B) Capacity
+C) Conditions
+D) Capital
+
+Answer: D
+
+Question 26 of 50
+The maximum range of CIBIL score is:
+
+A) 675
+B) 900
+C) 750
+D) 800
+
+Answer: B
+
+Question 27 of 50
+Of the following four, which has the maximum weightage in the CIBIL score?
+
+A) Credit Exposure
+B) Credit Type and Duration
+C) Payment History
+D) Other Factors
+
+Answer: C
+
+Question 28 of 50
+Which of the following is a Non-Fund Based Credit Facility?
+
+A) Overdrafts
+B) Co-acceptances
+C) Cash Credits
+D) Bills Finance
+
+Answer: B
+
+Question 29 of 50
+The loan given to a business unit by banks for meeting day-to-day expenses is:
+
+A) Working Capital Loan
+B) Bridge Loan
+C) Crop Loan
+D) Term Loan
+
+Answer: A
+
+Question 30 of 50
+Which type of retail loan has almost half the share of total retail loans of banks?
+
+A) Personal Loans
+B) Auto Loans
+C) Home Loans
+D) Trade Loans
+
+Answer: C
+
+Question 31 of 50
+Retail loans, except housing-related loans, generally have a maximum repayment period of:
+
+A) 3 years
+B) 7 years
+C) 24 months
+D) 48 months
+
+Answer: B
+
+Question 32 of 50
+'Step-up Repayment' of home loans means:
+
+A) EMI as a proportion of net take-home pay of the applicant stepping up with each increment of the employee
+B) EMI made zero in initial instalments and stepped up in future instalments
+C) EMI increasing in steps in each repayment
+D) Lower EMI in initial years and higher EMI in later years
+
+Answer: D
+
+Question 33 of 50
+Vehicle loans for the purchase of new two-wheelers are given for a maximum period of:
+
+A) 48 months
+B) 54 months
+C) 60 months
+D) 36 months
+
+Answer: A
+
+Question 34 of 50
+The duration of crop loans given for sugarcane cultivation is:
+
+A) 18 months
+B) 12 months
+C) 9 months
+D) 6 months
+
+Answer: A
+
+Question 35 of 50
+The assets created out of a loan come under which category of security?
+
+A) Intangible Security
+B) Primary Security
+C) Collateral Security
+D) Personal Security
+
+Answer: B
+
+Question 36 of 50
+What are the key aspects to be looked into by the lender while accepting "Third Party Collateral Security"?
+
+A) The quantity and quality of security to cover the loan limit
+B) The tangible and intangible nature of securities being offered
+C) The value, saleability and encumbrance-free ownership of the security being offered
+D) The connection of the third party to the borrower customer
+
+Answer: C
+
+Question 37 of 50
+What is the type of charge on security wherein the physical possession of the security is with the lender (creditor), who offers loans to the borrower (debtor)?
+
+A) Pledge
+B) Hypothecation
+C) Mortgage
+D) Assignment
+
+Answer: A
+
+Question 38 of 50
+What is the nature of security cover available to the lender while extending crop loans to farmers without any collateral security?
+
+A) Crop Insurance Cover
+B) Hypothecation of Crops Raised and to be Raised
+C) Pledge of Crops Harvested
+D) No Security Cover
+
+Answer: B
+
+Question 39 of 50
+When the creditor gets the right to retain possession of only those goods or securities for which the dues have arisen, it is termed as:
+
+A) General Lien
+B) Negative Lien
+C) Specific or Particular Lien
+D) No Lien
+
+Answer: C
+
+Question 40 of 50
+Which one out of the options given is not relevant to "General Lien"?
+
+A) A special contract is needed for exercising General Lien
+B) The right to sell is available under General Lien
+C) General Lien is an implied pledge
+D) No criminal action shall be initiated by the borrower once the lender exercises General Lien
+
+Answer: A
+
+Question 41 of 50
+What type of charge can be enforced by the lender when the borrower customer offers his/her "Book Debts and Accounts Receivable" as security for the intended loan?
+
+A) Hypothecation
+B) Assignment
+C) Pledge
+D) Lien
+
+Answer: B
+
+Question 42 of 50
+What type of charge is relevant and possible in respect of immovable property offered as security?
+
+A) Assignment
+B) Hypothecation
+C) Mortgage
+D) Negative Lien
+
+Answer: C
+
+Question 43 of 50
+What is the odd one out of the given options in general security assessments when a house site is offered as mortgage security by an individual for a housing loan?
+
+A) Examination of Title to the House Site Property
+B) Examination of all material documents pertaining to the House Site Property
+C) Valuation of the House Site Property
+D) Search Report
+
+Answer: C
+
+Question 44 of 50
+Which one out of the following items/articles is not acceptable for lending against gold jewels?
+
+A) Gold Ornaments
+B) Gold Bonds
+C) Primary Gold
+D) Gold Coins
+
+Answer: C
+
+Question 45 of 50
+You give surety for the loan availed by your friend. It would be classified as which type of security?
+
+A) Tangible
+B) Personal
+C) Primary
+D) Collateral
+
+Answer: B
+
+Question 46 of 50
+Immovable properties given as securities for loans to banks are charged under which of the following methods?
+
+A) Mortgage
+B) Pledge
+C) Hypothecation
+D) Assignment
+
+Answer: A
+
+Question 47 of 50
+If the possession of goods or movables given as security for a loan remains with the borrower, then the method is:
+
+A) Mortgage
+B) Lien
+C) Hypothecation
+D) Pledge
+
+Answer: C
+
+Question 48 of 50
+Of the following types of mortgages, which is done by Deposit of Title Deeds and generally preferred by banks?
+
+A) Anomalous
+B) English
+C) Simple
+D) Equitable
+
+Answer: D
+
+Question 49 of 50
+For how many years is the Encumbrance Certificate to be verified by banks for any property offered as security?
+
+A) 13 years
+B) 30 years
+C) 3 years
+D) 7 years
+
+Answer: B
+
+Question 50 of 50
+Which of the following securities could be under "Assignment" charge for bank loans?
+
+A) Apartments / Flats
+B) Deposit Receipts / Gold Ornaments
+C) Book Debts / Receivables
+D) Vehicle
+
+Answer: C

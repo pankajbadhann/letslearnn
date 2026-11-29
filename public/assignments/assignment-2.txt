@@ -33,7 +33,7 @@ B) Rs. 50,000
 C) Rs. One lakh
 D) No such restriction
 
-Answer: D
+Answer: B
 
 Q5. What is the minimum amount to be remitted through Real Time Gross Settlement (RTGS) mode?
 
@@ -105,7 +105,7 @@ B) Rs. 15 lakhs
 C) Rs. 20 lakhs
 D) Rs. 25 lakhs
 
-Answer: C
+Answer: B
 
 Q13. The entities that facilitate e-commerce sites and merchants to accept various payment instruments from customers are:
 
@@ -222,7 +222,7 @@ B) Monthly
 C) Banks are free to decide the periodicity for compounding
 D) Quarterly
 
-Answer: D
+Answer: C
 
 Q26. The banking business hours for branches operating in rural areas are prescribed by:
 
@@ -240,7 +240,7 @@ B) 2 Months
 C) 6 Months
 D) 12 Months
 
-Answer: C
+Answer: B
 
 Q28. In Small Accounts opened by Banks, what is the maximum amount of balance that can be held at any point of time?
 
@@ -249,7 +249,7 @@ B) Rs. 3,00,000
 C) Rs. 50,000
 D) Rs. 2,00,000
 
-Answer: A
+Answer: C
 
 Q29. Banks are required to monitor transactions in newly opened accounts for at least how many months?
 
@@ -267,7 +267,7 @@ B) 2 Years
 C) 5 Years
 D) 10 Years
 
-Answer: C
+Answer: A
 
 Q31. DigiLocker provides cloud storage space that is linked to:
 
@@ -312,7 +312,7 @@ B) Can be paid after filling in the date by the holder while presenting for paym
 C) Should be returned stating that an incomplete instrument has been presented for payment
 D) Should be referred to the drawer of the instrument
 
-Answer: A
+Answer: B
 
 Q36. How can a cheque dated more than three months old be honoured?
 
@@ -339,7 +339,7 @@ B) Customer shall be asked to meet the Branch Manager
 C) Fresh cheque book shall be issued to the customer, asking them to surrender the old cheque book
 D) Cheque leaf shall be returned and a withdrawal slip shall be given to facilitate payment
 
-Answer: A
+Answer: C
 
 Q39. When a cheque tendered for collection is lost in transit, in the clearing process or at the paying branch, the responsibility for such loss lies with:
 

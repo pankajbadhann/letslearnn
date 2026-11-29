@@ -6,7 +6,7 @@ B) Valid document
 C) Unstamped document
 D) No effect in the eyes of Act
 
-Answer: B
+Answer: C
 
 Q2. A document is partly filled up the blanks in handwriting and partly typed in the blank spaces. Whether it is in order?
 
@@ -24,7 +24,7 @@ B) At pages/places indicated as Loan applicant
 C) In first and last pages of the document
 D) Last page of the document in the place mentioned as "Loan Applicant"
 
-Answer: B
+Answer: A
 
 Q4. The date of Demand Loan is 01/03/2021. Date of first debit was on 01/04/2021. What is date of expiry as per the provisions of the Limitation Act?
 
@@ -33,7 +33,7 @@ B) 2/29/2024
 C) 2/28/2033
 D) 3/31/2033
 
-Answer: A
+Answer: B
 
 Q5. In respect of a Term Loan - the date of document is 01/03/2020 repayable in 48 months. The first instalment commenced from 01/03/2021. The instalment is not paid and continues as default. What is the limitation period here?
 
@@ -42,7 +42,7 @@ B) 2/28/2025
 C) 2/28/2023
 D) The document is not barred by limitation
 
-Answer: D
+Answer: A
 
 Q6. When the period of limitation expires on a day when the court is closed. What is the remedy to the Banker to proceed with?
 
@@ -177,7 +177,7 @@ B) Income recognition
 C) Both A and B
 D) Reversal of income
 
-Answer: A
+Answer: B
 
 Q21. A Loan Account wherein 3 EMIs of the loan remain unpaid for a period exceeding 90 days but less than 12 months is termed as:
 
@@ -213,7 +213,7 @@ B) Special Mention Account (SMA)
 C) Substandard Asset
 D) Irregular Account
 
-Answer: B
+Answer: A
 
 Q25. When the entire arrears of interest and principal are paid by the customer in the NPA account of Doubtful Asset category, it can be upgraded to:
 
@@ -249,7 +249,7 @@ B) Sub-standard Asset
 C) Doubtful asset
 D) Loss Asset
 
-Answer: C
+Answer: D
 
 Q29. What are standard assets?
 
@@ -267,7 +267,7 @@ B) Third Bucket
 C) Second Bucket
 D) Non-performing asset
 
-Answer: C
+Answer: B
 
 Q31. EMI is due on 06/06/2024 in a Personal Loan account. If this remains uncollected, on what date it will become NPA?
 
@@ -276,7 +276,7 @@ B) Day-end-process on Sept. 5, 2024
 C) Day-end-process on Sept. 6, 2024
 D) Day-end-process on Sept. 4, 2024
 
-Answer: C
+Answer: D
 
 Q32. When is a cash credit/overdraft account classified as NPA?
 

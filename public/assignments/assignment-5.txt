@@ -303,7 +303,7 @@ B) Tracing debtors
 C) Repossessing security
 D) Maintaining Accounts
 
-Answer: D
+Answer: A
 
 Q35. The calls where the customer becomes abusive or threatening should be ___.
 
@@ -429,7 +429,7 @@ B) Service related communication
 C) Both A and B
 D) Correction
 
-Answer: C
+Answer: A
 
 Q49. At which occasions, the DRA (Debt Recovery Agent) should avoid making calls/visits to collect dues from the customers?
 

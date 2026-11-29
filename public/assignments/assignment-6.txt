@@ -20,14 +20,14 @@ A) Self-Awareness
 B) Self-Regulation
 C) Self-Motivation
 D) Self-Evaluation
-Answer: B
+Answer: C
 
 Q4. If the customer wants to pay in cash, what should the agent do to help?
 A) Take cash from customer and deposit in self account
 B) Take the customer to nearest branch to deposit cash
 C) Ask him to only pay through digital modes
 D) Reschedule the visit
-Answer: C
+Answer: B
 
 Q5. A person or entity engaged by a financial institution for collecting specified loans, advances or other debts is called:
 A) Debt Recovery Agent

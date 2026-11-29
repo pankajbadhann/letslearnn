@@ -249,7 +249,7 @@ B) Minimum 2 and maximum 20
 C) Minimum 2 and maximum 50 as prescribed by Central Government and 100 as per Section 464 of Companies Act
 D) Minimum 2 and no cap on maximum
 
-Answer: B
+Answer: C
 
 Q29. Which one of the following statements is not applicable to Limited Liability Partnership (LLP)?
 
@@ -285,7 +285,7 @@ B) Debtor and Creditor
 C) Agent and Principal
 D) Beneficiary and Trustee
 
-Answer: A
+Answer: B
 
 Q33. The relationship between the Bank and the Customer when the transaction involves collection of Bills/Cheques/Standing Instructions is:
 
@@ -321,7 +321,7 @@ B) Garnishee Order in a single name does not apply to Joint Accounts, whereas At
 C) Both (A) and (B)
 D) Garnishee Order shall have priority over Attachment Order since it is judicial
 
-Answer: A
+Answer: C
 
 Q37. Who among the following could not be a customer of a Bank?
 

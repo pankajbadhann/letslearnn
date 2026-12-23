@@ -1,0 +1,447 @@
+Q1. A bank employs a Debt Collection Agency (DCA) for recovery of loans. Bank's disadvantage is that
+
+A) Bank will be blamed for any misbehaviour of DRA
+B) Bank saves time
+C) Bank could save on legal expenses
+D) Bank could redeploy their own employees for core banking activities
+
+Answer: A) Bank will be blamed for any misbehaviour of DRA
+
+Q2. Which of the following is not a plastic card
+
+A) Credit Card
+B) Prepaid Card
+C) Virtual Card
+D) Debit Card
+
+Answer: C) Virtual Card
+
+Q3. How has RBI framed the Fair Practices Code for Lenders
+
+A) In consultation with the Government of India
+B) In consultation with some banks and financial institutions
+C) In consultation with all banks and financial institutions
+D) In consultation with (a) and (b) only
+
+Answer: C) In consultation with all banks and financial institutions
+
+Q4. Out of the following, banks do not issue cheque book to
+
+A) Blind Person Account
+B) Illiterate Person Account
+C) Minor Account with Guardian
+D) Both (a) and (b) above
+
+Answer: D) Both (a) and (b) above
+
+Q5. While granting loan against the security of Embedded Plant and Machinery, the charge created is known as
+
+A) Mortgage
+B) Pledge
+C) Lien
+D) Hypothecation
+
+Answer: D) Hypothecation
+
+Q6. Effective recovery may be impacted on account of
+
+A) Continuous monitoring
+B) Non-cooperation of the borrower
+C) Systematic approach
+D) Timely action
+
+Answer: B) Non-cooperation of the borrower
+
+Q7. NBFC-MFI are those companies who are providing finance to
+
+A) Individuals living below poverty only
+B) A household whose annual household income does not exceed ₹3 lakh
+C) Backward classes only
+D) Business enterprises in rural area only
+
+Answer: B) A household whose annual household income does not exceed ₹3 lakh
+
+Q8. In case of Fixed Deposits in banks
+
+A) Premature withdrawal is not allowed
+B) Premature withdrawal is allowed at the customer's request, but with a penal/less rate stipulation
+C) Premature withdrawal is allowed at the sole discretion of the bank
+D) No interest is paid in case of premature withdrawal
+
+Answer: B) Premature withdrawal is allowed at the customer's request, but with a penal/less rate stipulation
+
+Q9. State Cooperative Agriculture and Rural Development Bank (SCARDB) is described as
+
+A) Supervisor for cooperative sector
+B) Audit term cooperatives
+C) Long term cooperatives
+D) Regulator for cooperative sector
+
+Answer: C) Long term cooperatives
+
+Q10. Which one is not a feature of Small Finance Bank
+
+A) They are allowed to lend primarily to Urban retail customers only
+B) At least 50% of their loans should be below ₹25 lakh
+C) They are scaled-down versions of Commercial Banks
+D) They are required to provide at least 75% of their total loans to Priority Sector
+
+Answer: A) They are allowed to lend primarily to Urban retail customers only
+
+Q11. If a borrower who has defaulted in paying dues to the bank does not take your calls and is not available at the corresponding address, you would
+
+A) Intrude into the privacy of the borrower's close relatives
+B) Pressurize the guarantor
+C) Take help from the telecom department for tracing the borrower's calls
+D) Check with the bank for the personal and professional references given by the borrower
+
+Answer: D) Check with the bank for the personal and professional references given by the borrower
+
+Q12. Agricultural loans repayable up to a maximum of ___ months are termed as Short Term Loans
+
+A) 12
+B) 18
+C) 6
+D) 9
+
+Answer: B) 18
+
+Q13. The ownership of an auto taken by a borrower under a hire-purchase agreement lies with
+
+A) The borrower right from day one of the loan
+B) The finance company till the last installment is repaid by the borrower
+C) The borrower after the last installment is repaid by the borrower
+D) Both (b) and (c) above
+
+Answer: D) Both (b) and (c) above
+
+Q14. Cheque will always be drawn on a
+
+A) Drawer
+B) Payee
+C) Person
+D) Bank
+
+Answer: D) Bank
+
+Q15. A loan of ₹8,00,000 has been sanctioned under Pradhan Mantri Mudra Yojana. What type of security will the bank ask the borrower to give before disbursing the loan
+
+A) No collateral will be asked
+B) Mortgage of property equal to or above the loan amount
+C) Third party guarantee and mortgage as mentioned in option (b)
+D) Third party guarantee only
+
+Answer: A) No collateral will be asked
+
+Q16. Which of the following is not a source to compile opinion reports on the means and standing of defaulters
+
+A) Bank references
+B) Indian Banks Association
+C) Business References
+D) Chamber of Commerce
+
+Answer: B) Indian Banks Association
+
+Q17. Protection to collecting banker is available under Section 131 of the Negotiable Instruments Act if
+
+A) The cheque bears endorsements
+B) The cheque is crossed before it is presented for collection
+C) No endorsements are on the back of the cheque
+D) The cheque is uncrossed
+
+Answer: B) The cheque is crossed before it is presented for collection
+
+Q18. The ownership of National Savings Certificate (NSC) pledged as security lies with
+
+A) Post Office which issued the NSC
+B) The Borrower
+C) The Lender
+D) Ownership may be either with the borrower or lender depending upon the situation
+
+Answer: B) The Borrower
+
+Q19. A cheque payable to order
+
+A) Can be negotiated only by endorsement and delivery
+B) Can be negotiated by endorsement only
+C) Can be negotiated by delivery only
+D) Can be paid to anyone who presents it
+
+Answer: A) Can be negotiated only by endorsement and delivery
+
+Q20. A CIBIL score is a 3-digit number which ranges from
+
+A) 200 to 500
+B) 300 to 600
+C) 400 to 800
+D) 300 to 900
+
+Answer: D) 300 to 900
+
+Q21. Payment Banks can accept
+
+A) Demand deposits only having day-end balance not exceeding ₹2 lakh per customer
+B) Both Demand Deposit and Current Deposit without any ceiling
+C) Demand deposits only without any ceiling
+D) Term deposits only up to ₹2 lakh per day per customer
+
+Answer: A) Demand deposits only having day-end balance not exceeding ₹2 lakh per customer
+
+Q22. Aadhaar Payments Bridge System (APBS) is meant for
+
+A) Tax refund by Income Tax Department
+B) High-value remittances
+C) Aadhaar to Aadhaar Funds Transfer
+D) EBT and DBT/DBTL payments to individuals by Government
+
+Answer: D) EBT and DBT/DBTL payments to individuals by Government
+
+Q23. Which of the following is not true in respect of NBFCs
+
+A) Deposit insurance cover from DICGC up to ₹2 lakh only is available to depositors of NBFCs whereas bank depositors are eligible up to ₹5 lakh
+B) NBFCs are not part of payment and settlement system and cannot issue cheques drawn on self
+C) NBFCs cannot issue debit cards
+D) NBFCs cannot accept demand deposits
+
+Answer: A) Deposit insurance cover from DICGC up to ₹2 lakh only is available to depositors of NBFCs whereas bank depositors are eligible up to ₹5 lakh
+
+Q24. When does a debtor respond favourably with a DRA
+
+A) When he finds support to his dignity
+B) When he finds support to his self-respect and self-esteem
+C) When DRA gives support to the thoughts and ideas of the debtor
+D) Any of the above
+
+Answer: D) Any of the above
+
+Q25. What are the precautions to be taken by DRAs on visits to customers
+
+A) Respect personal space and maintain adequate distance only
+B) Not to restrict the customer's movements only
+C) Not to enter the customer's residence against the wishes of the customer only
+D) All of the above
+
+Answer: D) All of the above
+
+Q26. From the following, who is responsible for compliance of Fair Practices Code in case of NBFCs
+
+A) Internal Compliance Official Team
+B) NBFC Ombudsman
+C) External Compliance Team
+D) Reserve Bank of India
+
+Answer: A) Internal Compliance Official Team
+
+Q27. Which of the following is not the function of Debt Recovery Agent
+
+A) Tracing the absconding borrowers
+B) Warning the customer
+C) Repossession of the security
+D) Initiating Legal Action
+
+Answer: D) Initiating Legal Action
+
+Q28. The various features of UPI 123 facility among others include: (i) Available on feature phone (ii) Functions without internet connection (iii) Works through calling an IVR (Interactive Voice Response) number (iv) Missed call based facility
+
+A) (i) and (ii) only
+B) (i), (ii) and (iv) only
+C) (i), (ii), (iii) and (iv)
+D) (i), (ii) and (iii) only
+
+Answer: C) (i), (ii), (iii) and (iv)
+
+Q29. If the customer says that he can't afford to repay his dues to the bank, how would you as a DRA react
+
+A) Try to help the customer to the maximum extent possible within the authority you have as an agent
+B) Tell him to take another loan to repay the previous loan
+C) Force the customer verbally and physically to repay his dues
+D) Tell the customer to beg, borrow or steal to repay the loan
+
+Answer: A) Try to help the customer to the maximum extent possible within the authority you have as an agent
+
+Q30. Which of the following is not a feature of a Basic Savings Bank Deposit Account
+
+A) Maximum four withdrawals in a month including ATM withdrawals
+B) No requirement of any minimum balance
+C) Such accounts are opened on the basis of photograph and customer's signatures in the presence of bank officials
+D) Such accounts are opened with KYC compliance
+
+Answer: C) Such accounts are opened on the basis of photograph and customer's signatures in the presence of bank officials
+
+Q31. Banks/Financial Institutions have a duty to exercise due diligence in engaging recovery agencies in terms of
+
+A) The Contract Act, 1872
+B) The IBA Model Policy on Collection of Dues
+C) RBI guidelines on recovery agencies engaged by banks for recovery
+D) All of the above
+
+Answer: D) All of the above
+
+Q32. Once a nomination is made in a deposit account
+
+A) It can only be amended
+B) It is irrevocable
+C) It can be cancelled
+D) It can be both cancelled and amended
+
+Answer: D) It can be both cancelled and amended
+
+Q33. In terms of Insolvency and Bankruptcy Code 2016, the Corporate Insolvency Resolution Process should be completed within a maximum of ___ days including extension and time taken in legal formalities
+
+A) 90
+B) 180
+C) 270
+D) 330
+
+Answer: D) 330
+
+Q34. How would you as a recovery agent persuade your customer to repay his dues to the bank
+
+A) Threaten to send him a legal notice
+B) Build a good rapport with the customer and patiently explain the consequences of not paying
+C) Visit his house several times and intrude upon his privacy
+D) Visit his office several times and complain about him to his colleagues and boss
+
+Answer: B) Build a good rapport with the customer and patiently explain the consequences of not paying
+
+Q35. Debt recovery agents can help in compiling opinion reports
+
+A) On regular borrowers
+B) Even on customers who are not borrowers
+C) It is not their role
+D) On difficult borrowers
+
+Answer: D) On difficult borrowers
+
+Q36. What would your attitude be as a recovery agent during the recovery process
+
+A) Show disrespect to a customer
+B) Be understanding and patient with a customer
+C) Show a posture of superiority towards a customer
+D) Be arrogant towards a customer
+
+Answer: B) Be understanding and patient with a customer
+
+Q37. Know Your Customer (KYC) norms are required to be strictly followed by banks. It means
+
+A) Ensuring smooth resolution of customer complaints
+B) Determining the identity and residence proof of account holders through approved documents
+C) Ensuring that staff members know the customers
+D) Providing improved customer service
+
+Answer: B) Determining the identity and residence proof of account holders through approved documents
+
+Q38. A borrower is under 18 years of age and has not paid the EMI. The guarantor is above 25 years of age. Can you collect the payment from the borrower
+
+A) Yes
+B) No
+
+Answer: B) No
+
+Q39. How should a DRA Agent maintain a relationship with customers
+
+A) By being polite, respectful, and professional
+B) By arguing with customers
+C) By threatening customers
+D) By ignoring customer concerns
+
+Answer: A) By being polite, respectful, and professional
+
+Q40. Mr. K received a parcel at the post office. He is out of the city and cannot collect it himself. He informs his friend to collect the parcel on his behalf. Can the friend collect the parcel
+
+A) Yes, without any authorization
+B) Yes, with proper authorization and ID proof
+C) No, only the postman can collect it
+D) No, the parcel will be cancelled
+
+Answer: B) Yes, with proper authorization and ID proof
+
+Q41. In housing loan, charge is created through: (i) Equitable or registered mortgage of land/house or other immovable property (ii) Hypothecation of house/land (iii) The simple mortgage charge is registered with Registrar of Properties
+
+A) (i) and (iii) only
+B) (ii) only
+C) (i) only
+D) (iii) only
+
+Answer: A) (i) and (iii) only
+
+Q42. Out of the following, which type of security is generally there in case of Personal Loans
+
+A) Only Intangible Security
+B) Either Tangible and Intangible Security
+C) Only Tangible Security
+D) Neither Tangible nor Intangible Security
+
+Answer: D) Neither Tangible nor Intangible Security
+
+Q43. The main components of Indian Financial System include: (i) Financial Institutions (ii) Financial Assets (iii) Financial Services (iv) Financial Markets
+
+A) (i) and (ii) only
+B) (i), (iii) and (iv) only
+C) (i), (ii) and (iii) only
+D) All of the above
+
+Answer: D) All of the above
+
+Q44. The NBFCs engaged in the business of extending housing finance through direct or indirect means are known as
+
+A) Infrastructure Finance Companies
+B) Investment and Credit Companies
+C) Asset Finance Companies
+D) Housing Finance Companies
+
+Answer: D) Housing Finance Companies
+
+Q45. In respect of an Overdraft/Cash Credit account, if the outstanding balance remains continuously in excess of the sanctioned limit/drawing power, the account shall be treated as
+
+A) SMA
+B) NPA
+C) Out of Order
+D) Out of Control
+
+Answer: C) Out of Order
+
+Q46. Deposit taking NBFCs must have minimum investment grade credit rating duly granted by an approved credit rating agency
+
+A) A
+B) BBB-
+C) BBB
+D) AAA
+
+Answer: B) BBB-
+
+Q47. The limitation period of a document is expiring on 26th January 2025 which is a court holiday on account of Republic Day and the court opens on 27th January 2025. In this case
+
+A) The court will admit the bank's suit petition on 27th January as 26th January is a holiday
+B) Permission of the higher court will be required
+C) The bank cannot file suit as limitation expired on 26th January
+D) It is the discretion of the court whether to admit the suit petition on the next day
+
+Answer: A) The court will admit the bank's suit petition on 27th January as 26th January is a holiday
+
+Q48. What is the right to compensation under Section 225 of the Contract Act
+
+A) There is no compensation available for the agent
+B) The DRA can approach the Labour Commissioner for compensation
+C) The principal is liable to compensate the agent for injury caused due to negligence or want of skill of the principal
+D) The author does not provide any compensation
+
+Answer: C) The principal is liable to compensate the agent for injury caused due to negligence or want of skill of the principal
+
+Q49. As per Section 138 of NI Act, payee of a cheque may initiate criminal action if the cheque is returned for the reason
+
+A) Cheque is stale
+B) Insufficient funds
+C) Cheque is post-dated
+D) Drawer has stopped payment for a valid reason
+
+Answer: B) Insufficient funds
+
+Q50. Conversation between the recovery agent and the borrower
+
+A) Should be recorded as per the bank's policy regarding documentation
+B) Should be recorded by using Audio
+C) Should be recorded by using both Audio and Video
+D) Should be recorded by using Video
+
+Answer: A) Should be recorded as per the bank's policy regarding documentation

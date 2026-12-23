@@ -8,11 +8,19 @@ import "./App.css";
 
 const questionFiles = [
   // ASSIGNMENTS (1–10)
-  ...Array.from({ length: 10 }, (_, i) => ({
+  ...Array.from({ length: 9 }, (_, i) => ({
     id: `assignment-${i + 1}`,
     title: `Assignment ${i + 1}`,
     category: "Assignments",
     file: `/assignments/assignment-${i + 1}.txt`,
+  })),
+
+  // NEW ASSIGNMENTS (N1–N8)
+  ...Array.from({ length: 8 }, (_, i) => ({
+    id: `new-assignment-${i + 1}`,
+    title: `New Assignment ${i + 1}`,
+    category: "New Assignments",
+    file: `/new-assignments/new-assignment-${i + 1}.txt`,
   })),
 
   // CHAPTERS 1–12 (TWO PARTS)
@@ -74,7 +82,7 @@ function parseQuestions(data) {
 
     if (!line) continue;
 
-    const qm = line.match(/^(?:Q(?:uestion)?\s*)?(\d+)[.):\-]\s*(.+)$/i);
+    const qm = line.match(/^(?:Q(?:uestion)?\s*)?(\d+)(?:\s+of\s+\d+)?[.):\-]?\s+(.+)$/i);
 
     if (qm) {
       save();
@@ -299,6 +307,17 @@ export default function App() {
         </div>
 
         <div className="category-tabs">
+          <button
+            className={activeCategory === "New Assignments" ? "active" : ""}
+            onClick={() => {
+              setActiveCategory("New Assignments");
+              setActiveFile(null);
+              setQuestions([]);
+              setError("");
+            }}
+          >
+            ✏️ New Assignments
+          </button>   
           <button
             className={activeCategory === "Assignments" ? "active" : ""}
             onClick={() => {

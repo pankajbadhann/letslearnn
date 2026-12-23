@@ -1,0 +1,454 @@
+Questions 1–10
+Q1. The BSBDA contains maximum limit of withdrawals that has been prescribed
+
+A) 2 withdrawals in a week
+B) 6 withdrawals in a month including ATM withdrawal
+C) 4 withdrawals in a month including ATM withdrawal
+D) 5 withdrawals having aggregate amount limit of ₹20,000 in a month
+
+Answer: C) 4 withdrawals in a month including ATM withdrawal
+
+Q2. The Debt Recovery Agreement entered into by banks and DRA's are usually
+
+A) Written agreement
+B) Informal or implied agreement
+C) Agency by ratification
+D) Both (b) and (c)
+
+Answer: A) Written agreement
+
+Q3. When the Principal or Interest of the Asset is in default for more than 90 days, Bank classifies them as
+
+A) Book Debt
+B) Fixed Asset
+C) Standard Asset
+D) Non-Performing Asset
+
+Answer: D) Non-Performing Asset
+
+Q4. DRA can help in compiling opinion report
+
+A) On difficult borrower
+B) On regular borrower
+C) It is not their role
+D) Even on customers who are not borrowers
+
+Answer: A) On difficult borrower
+
+Q5. Digi-Locker is an initiative of
+
+A) Govt. of India
+B) HDFC Bank
+C) RBI
+D) HSBC Bank
+
+Answer: A) Govt. of India
+
+Q6. A bank maintains a Current Account of Mr. D for which a minimum balance of ₹10,000 is to be maintained. The account has a balance of ₹13,452 and a cheque for ₹5,674 is presented through clearing. The cheque is returned as the minimum balance condition will not be complied with after payment. Mr. D claims damages for wrongful dishonour. Which statement is correct
+
+A) Bank is liable for wrongful dishonour since there was sufficient balance in the account to meet the amount of cheque
+B) Bank is liable for wrongful dishonour since there was sufficient balance in the account to meet the amount of cheque
+C) Bank is not liable for the dishonour as customer has not ensured compliance of the minimum balance condition
+D) Bank cannot be held liable as with the passing of the cheque the account will start showing zero balance which is not permissible
+
+Answer: C) Bank is not liable for the dishonour as customer has not ensured compliance of the minimum balance condition
+
+Q7. An Overdue Term Deposit
+
+A) Is payable on demand
+B) Is payable after the limitation period
+C) Not payable when demanded
+D) Payable after a certain period
+
+Answer: A) Is payable on demand
+
+Q8. Identify the correct order of deterioration in health of assets
+
+A) Sub-standard > Standard > Loss > Doubtful
+B) Standard > Sub-standard > Loss > Doubtful
+C) Standard > Sub-standard > Doubtful > Loss
+D) Sub-standard > Standard > Doubtful > Loss
+
+Answer: C) Standard > Sub-standard > Doubtful > Loss
+
+Q9. Salient features of One Person Company (OPC): i. There is no minimum requirement of paid-up share capital ii. NRI can also incorporate OPC iii. A person can have 2 different OPC in his name iv. Shareholder is to name another person who shall become shareholder in case of death
+
+A) (i), (ii) and (iv)
+B) (ii) and (iii)
+C) (i) and (iii)
+D) (ii) and (iv)
+
+Answer: A) (i), (ii) and (iv)
+
+Q10. Which of the following is NOT a public sector bank
+
+A) IDBI
+B) Indian Overseas Bank
+C) Indian Bank
+D) SBI
+
+Answer: A) IDBI
+
+Questions 11–20
+Q11. Before talking to a borrower who has defaulted in repaying his loan to the bank, the first thing to do is
+
+A) Introduce yourself and display the authority letter issued by bank to you
+B) Introduce yourself
+C) Display the authority letter issued by bank
+D) Directly start conversation by reminding borrower
+
+Answer: A) Introduce yourself and display the authority letter issued by bank to you
+
+Q12. In the context of Debt Recovery Agent, it is NOT the job of DRA: i. To recommend legal action against debtor who don’t have means to pay ii. Can recommend legal action where debtor's guarantor has means to pay iii. Cannot recommend legal action as DRA
+
+A) (ii) only
+B) (i) only
+C) (i) and (ii)
+D) (iii) only
+
+Answer: B) (i) only
+
+Q13. Documenting the efforts made for recovery of dues by a DRA should
+
+A) Be done always as a practice
+B) Never be done
+C) Be done sometimes when DRA feels the need
+D) Be done only if there is a request from bank
+
+Answer: A) Be done always as a practice
+
+Q14. What are the circumstances when you should end the visit to a borrower's place with a request that the borrower should call back
+
+A) If only elders are present
+B) If disclosing your identity to family members of borrower becomes necessary
+C) If only minors are present
+D) When either elders or minors are present
+
+Answer: D) When either elders or minors are present
+
+Q15. Savings Accounts may contain some restrictions
+
+A) Number of withdrawals per quarter
+B) Number of deposits in account per quarter
+C) Withdrawal per transaction
+D) None of the above
+
+Answer: A) Number of withdrawals per quarter
+
+Q16. NBFC-MFI are those companies that are providing finance to
+
+A) Household whose annual household income does not exceed ₹3 lakhs
+B) Backward class only
+C) Business enterprises in rural areas
+D) Individuals living below poverty line
+
+Answer: A) Household whose annual household income does not exceed ₹3 lakhs
+
+Q17. Mortgage Security refers to items such as
+
+A) TV, Furniture
+B) LIC Policy, Deposit Receipts, Shares
+C) Land, Building, House
+D) Car, Auto, Motorcycle, Truck
+
+Answer: C) Land, Building, House
+
+Q18. The DRA records the details of amount due collected in
+
+A) Borrower's hypothecation agreement
+B) Inventory statement
+C) DRA Agreement
+D) Account statement
+
+Answer: D) Account statement
+
+Q19. Various features of Micro-ATMs include: (i) It is a hand-held device based on mobile phone (ii) It is a biometric enabled authentication device (iii) It offers an online interoperable low-cost platform
+
+A) Only (i)
+B) Only (iii)
+C) Both (ii) and (iii)
+D) (i), (ii) and (iii) are correct
+
+Answer: D) (i), (ii) and (iii) are correct
+
+Q20. When you meet the customer for the first time for collection
+
+A) Warn him asset/property will be possessed
+B) Warn him of police custody
+C) Warn him of legal notice
+D) Discuss the problem which he is facing in repayment of dues
+
+Answer: D) Discuss the problem which he is facing in repayment of dues
+
+Questions 21–30
+Q21. Ownership of the vehicle purchased under the Term Loan
+
+A) Lies with bank from date of loan
+B) Passes on to the borrower after loan is repaid
+C) Lies with borrower right from day 1 of loan
+D) None of the above
+
+Answer: C) Lies with borrower right from day 1 of loan
+
+Q22. Between you and a defaulting borrower, you are in a more comfortable position than borrower as you have
+
+A) Duty to be sensitive, understanding and helpful
+B) Right to speak with authority
+C) Right to speak with finality
+D) Right to give ultimatum
+
+Answer: A) Duty to be sensitive, understanding and helpful
+
+Q23. Objective of communication between DRA and customer should be: i. Confusing and misleading ii. Clear and precise iii. Threatening and insulting
+
+A) (i) only
+B) (ii) only
+C) (i) and (iii) only
+D) (i), (ii) and (iii)
+
+Answer: B) (ii) only
+
+*Q24. 99# in banking service
+
+A) Online account opening
+B) Cash deposit facility through ATM
+C) Limited banking service on basic feature phone
+D) Cash withdrawal through Micro-ATM
+
+Answer: C) Limited banking service on basic feature phone
+
+Q25. DRA may not negotiate
+
+A) Without approval of Principal
+B) Without approval of Employer
+C) No power with agent
+D) None of the above
+
+Answer: A) Without approval of Principal
+
+Q26. A person with BSBDA Account will not be eligible to open any other savings account. If they do have an account, they must close it within ___ days of opening BSBDA account
+
+A) 60
+B) 30
+C) 20
+D) 90
+
+Answer: B) 30
+
+Q27. Agricultural loans are repayable up to
+
+A) 12 months
+B) 18 months
+C) 9 months
+D) 36 months
+
+Answer: B) 18 months
+
+Q28. Cash Credit account is considered as NPA when
+
+A) It remains irregular for 60 days
+B) It is out of order for 90 days
+C) Stock statement not received for 2 months
+D) None of the above
+
+Answer: B) It is out of order for 90 days
+
+Q29. Normal debtors are those who _____ pay and _____ pay when reminded/persuaded to pay
+
+A) Can; won't
+B) Can; will
+C) Can't; won't
+D) None of the above
+
+Answer: A) Can; won't
+
+Q30. State Cooperative Agriculture and Rural Development Banks (SCARDB) is described as
+
+A) Supervisor of Cooperative sector
+B) Regulator for Cooperative sector
+C) Long-term Cooperative
+D) Short-term Cooperative
+
+Answer: C) Long-term Cooperative
+
+Questions 31–40
+Q31. Which is not an Officially Valid Document (OVD) for KYC
+
+A) PAN Card
+B) Voter ID Card
+C) Population Survey Certificate
+D) Aadhaar Card
+
+Answer: A) PAN Card
+
+Q32. Maximum number of partners required to form LLP
+
+A) Maximum 200 partners
+B) Maximum 20 partners
+C) No limit on maximum number of partners
+D) Only 2 partners
+
+Answer: C) No limit on maximum number of partners
+
+Q33. Communication should be: (i) Civil and Courteous (ii) Loud (iii) Easily understood by the receiver
+
+A) (iii) only
+B) (ii) and (iii) only
+C) (ii) only
+D) (i) and (iii) only
+
+Answer: D) (i) and (iii) only
+
+Q34. Normally agent has to follow the instructions of the principal, however where instructions are silent
+
+A) Every time instructions are to be obtained invariably
+B) There cannot be such occasions where instruction is silent
+C) Agent can perform according to his discretion
+D) Agent has to follow commercial customs and industrial practice
+
+Answer: D) Agent has to follow commercial customs and industrial practice
+
+Q35. After dishonour of cheque on account of insufficient funds, the payee is required to send a notice to the drawer demanding payment of the cheque. To constitute it an offence under Section 138 of NI Act, this should be done
+
+A) Within 15 days from the date of dishonour memo of the bank
+B) Within 30 days from the date of receipt of intimation of dishonour memo
+C) Within 60 days from the date of lodging the cheque into the bank for collection
+D) Within 120 days from the date of the cheque
+
+Answer: B) Within 30 days from the date of receipt of intimation of dishonour memo
+
+Q36. The body language that the recovery agent uses should be
+
+A) Can be at times discourteous
+B) Unclear
+C) Adverse
+D) Comforting
+
+Answer: D) Comforting
+
+Q37. A loan of ₹9 lakh has been granted under Pradhan Mantri Mudra Yojana. In which category does this loan fall
+
+A) Shishu Loans
+B) Kishore Loans
+C) Tarun Loans
+D) None of the above
+
+Answer: C) Tarun Loans
+
+Q38. NBFC-MFIs lend primarily to
+
+A) Corporates
+B) Large traders
+C) MSMEs
+D) Households up to ₹3 lakhs income
+
+Answer: D) Households up to ₹3 lakhs income
+
+Q39. Audit of annual accounts of LLP are done if their income exceeds ___ or turnover exceeds ___
+
+A) ₹25 Lakh & ₹40 Lakh
+B) ₹20 Lakh & ₹40 Lakh
+C) ₹20 Lakh & ₹45 Lakh
+D) ₹25 Lakh & ₹45 Lakh
+
+Answer: A) ₹25 Lakh & ₹40 Lakh
+
+Q40. Which of the following is not a valid ID proof
+
+A) Aadhaar Card
+B) Voter ID Card
+C) Ration Card
+D) PAN Card
+
+Answer: C) Ration Card
+
+Questions 41–50
+Q41. In case of all calls where the customer becomes abusive or threatening, you should
+
+A) Appropriately document such calls
+B) Ignore such calls
+C) Continue to speak to the caller as usual
+D) Return such a call with abusive language
+
+Answer: A) Appropriately document such calls
+
+Q42. In the recovery process, how important is it for a recovery agent to document and record all such information in chronological order for each customer
+
+A) No, it is not at all important as an agent does not have to record any such information
+B) No, it is not very important as the agent should record such information only if he has the time to do so
+C) Yes, it is very important as this would help in sending periodic reports to the bank and can be used as evidence in court in case of any dispute
+D) Both (a) and (b) above
+
+Answer: C) Yes, it is very important as this would help in sending periodic reports to the bank and can be used as evidence in court in case of any dispute
+
+Q43. The right to retainer means that an agent retains the money belonging to the principal for meeting: (i) Expenses incurred during the course of agency (ii) Any sum due to the agent as remuneration (iii) Previous dues for other services rendered
+
+A) (i) and (ii) only
+B) (i) and (iii) only
+C) (i), (ii) and (iii)
+D) (ii) and (iii) only
+
+Answer: A) (i) and (ii) only
+
+Q44. Credit card usage and payment is also popularly known as
+
+A) Buy Now, Pay Now
+B) Buy Now, Pay Later
+C) Buy anytime but pay immediately
+D) Buy now pay now without cash
+
+Answer: B) Buy Now, Pay Later
+
+Q45. Holders of BSBDA Account will not be eligible for opening any other savings bank account in that bank. If a customer has any other existing savings bank account in that bank, he/she
+
+A) Will be required to close it within 30 days from the date of opening BSBDA
+B) Will not be allowed to open a BSBDA
+C) May continue the account till next one year so that he arranges to close the existing savings bank account
+D) May continue the account for withdrawals but no credits will be accepted
+
+Answer: A) Will be required to close it within 30 days from the date of opening BSBDA
+
+Q46. Agricultural loans repayable up to a maximum of ___ months are termed as Short Term Loans
+
+A) 6
+B) 9
+C) 18
+D) 12
+
+Answer: C) 18
+
+Q47. A retail loan is classified as NPA when: i. Principal is overdue for more than 90 days ii. Interest amount is overdue for more than 90 days iii. Principal or interest is overdue for more than a month
+
+A) Only i
+B) Only ii
+C) Only iii
+D) Only i and ii
+
+Answer: D) Only i and ii
+
+Q48. Prakash is an LIC agent. His parcel has come to a post office. He requests his friend Avadhoot to bring the parcel from the post office. What is the role of Prakash in this transaction
+
+A) Agent
+B) Principal
+C) Carrier
+D) None of the above
+
+Answer: B) Principal
+
+Q49. Under which one of the following laws is the banker authorized to disclose information of the customer's account
+
+A) Income Tax Act 1961
+B) Companies Act 1956
+C) Bankers Book Evidence Act 1891
+D) All the above
+
+Answer: D) All the above
+
+Q50. What is taken into consideration for classifying the advances as NPA
+
+A) Available securities
+B) Assets of the borrower
+C) Assets of the guarantor
+D) Record of repayment
+
+Answer: D) Record of repayment

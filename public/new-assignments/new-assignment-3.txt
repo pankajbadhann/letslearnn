@@ -1,0 +1,454 @@
+Questions 1–10
+Q1. When a bank can refuse to give information about customer’s account
+
+A) When bank gets an order from court
+B) When bank gets an order from Income Tax Dept.
+C) When bank gets a request from customer’s friend
+D) When bank gets a request from the customer
+
+Answer: C) When bank gets a request from customer’s friend
+
+Q2. Overdraft shows
+
+A) Balance outstanding
+B) Zero balance in the account
+C) Debit balance in the account
+D) Credit balance in the account
+
+Answer: C) Debit balance in the account
+
+Q3. To avail protection under Section 131 of N.I. Act 1881, customer of a bank means
+
+A) Any person who has come to bank for making transaction
+B) Any person who has come to bank for availing loan
+C) Any person whose account is properly opened in the bank
+D) None of the above
+
+Answer: C) Any person whose account is properly opened in the bank
+
+Q4. Overdraft is normally given in
+
+A) Savings Bank Account
+B) Term Deposit Account
+C) Current Account
+D) Recurring Deposit Account
+
+Answer: C) Current Account
+
+Q5. What is the minimum amount that can be transferred by NEFT
+
+A) 100
+B) 100000
+C) 200000
+D) No minimum limit
+
+Answer: D) No minimum limit
+
+Q6. The main objective of KYC
+
+A) To establish identity and residential address of customer by obtaining proper documents
+B) Loan will not be disbursed even if sanctioned
+C) To create database of customers
+D) To keep watch on suspicious transactions
+
+Answer: A) To establish identity and residential address of customer by obtaining proper documents
+
+Q7. A standard asset is defined as an asset which is
+
+A) Not a Non-Performing Asset
+B) A Doubtful Asset
+C) A Loss Asset
+D) None of the above
+
+Answer: A) Not a Non-Performing Asset
+
+Q8. Joint Accounts can be opened with instructions payable to
+
+A) Either or survivor
+B) Former or survivor
+C) Jointly or survivor
+D) Anyone out of (a), (b) or (c)
+
+Answer: D) Anyone out of (a), (b) or (c)
+
+Q9. A Loan Account should be classified as NPA if the interest is not serviced within
+
+A) 40 days
+B) 30 days
+C) 90 days
+D) 10 days
+
+Answer: C) 90 days
+
+Q10. DRT Act was passed in the Parliament for the purpose of
+
+A) Speedy recovery of debts of banks and financial institutions
+B) Looking into complaints of customers against banks
+C) Reducing frauds in banks
+D) None of the above
+
+Answer: A) Speedy recovery of debts of banks and financial institutions
+
+Questions 11–20
+Q11. Sometimes banks take smaller EMI in the beginning and bigger EMI afterwards. This type of loan repayment is called
+
+A) Step-up loan
+B) Housing loan
+C) Vehicle loan
+D) Cash credit
+
+Answer: A) Step-up loan
+
+Q12. The term loans are given
+
+A) To meet daily expenses
+B) For purchase of consumer durables
+C) To purchase assets of long-term value
+D) To purchase liability
+
+Answer: C) To purchase assets of long-term value
+
+Q13. One Person Company must have minimum one Director and the maximum number of Directors can be
+
+A) 10
+B) 15
+C) 20
+D) 25
+
+Answer: B) 15
+
+Q14. As per Section 138 of NI Act, within how many days can the payee/beneficiary give notice in writing to the drawer after dishonour of a cheque
+
+A) 7 days
+B) 15 days
+C) 30 days
+D) None of the above
+
+Answer: C) 30 days
+
+Q15. Norms for Micro, Small and Medium Enterprises: i. Micro Enterprises: Investment limit ₹1 crore and turnover ₹5 crore ii. Small Enterprises: Investment above ₹1 crore up to ₹10 crore and turnover up to ₹50 crore iii. Medium Enterprises: Investment above ₹10 crore up to ₹50 crore and turnover up to ₹250 crore
+
+A) Micro Enterprises
+B) Small Enterprises
+C) Medium Enterprises
+D) All of the above
+
+Answer: D) All of the above
+
+Q16. Pradhan Mantri Mudra Yojana provides three types of loans/advances to non-agricultural non-corporate entities
+
+A) Shishu Category: Up to ₹50,000
+B) Kishore Category: ₹50,001 to ₹5 Lakhs
+C) Tarun Category: ₹5,00,001 to ₹10 Lakhs
+D) All of the above
+
+Answer: D) All of the above
+
+Q17. Which statement is true about Digital Locker
+
+A) It is a digital wallet for securing documents such as PAN Card, Driving License, Election ID Card
+B) There is no need to carry physical documents
+C) Virtual documents can be shared with government agencies
+D) All of the above
+
+Answer: D) All of the above
+
+Q18. What are the differences between mortgage loans and housing loans
+
+A) Mortgage loan is against residential/commercial property for business, education or other expenses while home loan is for purchase/construction of house
+B) Banks charge higher interest and margins for mortgage loans
+C) Home loans attract lower interest and margins
+D) Mortgages
+
+Answer: D) Mortgages
+
+Q19. Loans can be made against collateral of shares and bonds
+
+A) Such loans are given to individuals to meet financial needs or make investments in capital markets
+B) Minimum loan ₹1 lakh and maximum ₹10 lakh for physical shares and ₹20 lakh for demat shares
+C) Margin of 50% on physical shares and 25% on demat shares
+D) All of the above
+
+Answer: D) All of the above
+
+Q20. What can Mudra loan be taken for
+
+A) Business installment loans, working capital, plant and machinery, office requirements
+B) Auto loan, commercial vehicle loan, two-wheeler loan for business
+C) A and B
+D) None of these
+
+Answer: C) A and B
+
+Questions 21–30
+Q21. Which of the following facilities is not provided by APBS (Aadhaar Payments Bridge System)
+
+A) Transfer of funds using Aadhaar number
+B) Cheque Book for withdrawal
+C) Aadhaar to Aadhaar transfer
+D) Transfer of funds from Government institution to customer
+
+Answer: B) Cheque Book for withdrawal
+
+Q22. Which of the following are the facilities of Micro-ATMs: i. Conduct instant cash transactions ii. Deposit and withdraw funds iii. Balance inquiry
+
+A) (i), (ii) and (iii) are correct
+B) (ii) and (iii) are correct
+C) (i) and (ii) are correct
+D) Only (i) is correct
+
+Answer: A) (i), (ii) and (iii) are correct
+
+Q23. Which of the following is not one of the main components of the Indian Financial System
+
+A) Financial Assets
+B) Financial Services
+C) Financial Assistance
+D) Financial Markets
+
+Answer: C) Financial Assistance
+
+*Q24. 99# is used for
+
+A) Transaction through missed call
+B) Transaction through USSD platform
+C) Transaction through Aadhaar number
+D) Transaction using OEM
+
+Answer: B) Transaction through USSD platform
+
+Q25. If a customer has any other existing savings bank deposit account in the bank where they have opened a Basic Savings Account, within how much time will they have to close it
+
+A) Immediately
+B) 60 days
+C) 90 days
+D) 30 days
+
+Answer: D) 30 days
+
+Q26. Under the Prevention of Money Laundering Act, a customer is defined as a person: i. Engaged in a financial transaction or activity with a reporting entity ii. Engaged in an activity with a reporting entity iii. Engaged in a financial transaction without any institution
+
+A) Both (ii) and (iii)
+B) Both (i) and (ii)
+C) Only (i)
+D) Only (iii)
+
+Answer: B) Both (i) and (ii)
+
+Q27. Digital Locker enables the user to: i. Share documents with government entities ii. Safeguard documents iii. Safeguard accounts linked with documents
+
+A) Only (ii)
+B) Only (iii)
+C) Both (i) and (iii)
+D) Only (i)
+
+Answer: No fully correct option is provided. The correct statements are (i) and (ii).
+
+Q28. What are the collaterals demanded by bank branches facilitating loans under Mudra Scheme
+
+A) As per the terms of the bank branch
+B) No collateral is required for loans under this scheme
+C) Movable security is required as collateral
+D) Immovable security is required as collateral
+
+Answer: B) No collateral is required for loans under this scheme
+
+Q29. How many minimum individuals are required for creation of an LLP
+
+A) 1
+B) 2
+C) 3
+D) 4
+
+Answer: B) 2
+
+Q30. Bank discounts a bill for the borrower, but recovery is pending for 120 days. This bill will fall under which category of assets
+
+A) Performing Asset
+B) Non-Performing Asset
+C) Overdue Asset
+D) Outstanding Asset
+
+Answer: B) Non-Performing Asset
+
+Questions 31–40
+Q31. In case of loss assets, how are they treated in the books of principal's accounts
+
+A) Completely written off
+B) Marked as uncollectible
+C) Marked as receivables
+D) Marked as bad debts
+
+Answer: A) Completely written off
+
+Q32. A 16-year-old minor opened a loan account showing age as 20 years. The loan was guaranteed by Mr. A. The loan defaults and the bank discovers the borrower is a minor. What will the bank do in this scenario
+
+A) Recover from guarantor
+B) File a case
+C) The loan will be void as borrower is a minor
+D) None of the above
+
+Answer: A) Recover from guarantor
+
+Q33. The process of putting together all loans of a customer into one account is
+
+A) Consolidating Debts
+B) Credit Merging
+C) Loan Management
+D) Financial Pooling
+
+Answer: A) Consolidating Debts
+
+Q34. In a housing loan, the charge is created through: i. Simple mortgage with registrar of property ii. Equitable mortgage iii. Hypothecation
+
+A) (ii) and (iii) are correct
+B) (i) and (ii) are correct
+C) Only (ii) is correct
+D) (i), (ii) and (iii) are correct
+
+Answer: B) (i) and (ii) are correct
+
+Q35. Overdraft is which type of facility
+
+A) Demand Finance
+B) Term Finance
+C) Bill Finance
+D) Repayment Receivables/EMI
+
+Answer: A) Demand Finance
+
+Q36. Banks accept nominations for which type of accounts
+
+A) Individuals
+B) Society
+C) Association
+D) Trusts
+
+Answer: A) Individuals
+
+Q37. What is the withdrawal limit of a BSBDA account
+
+A) 10 withdrawals in a month
+B) 4 withdrawals in a month
+C) 2 withdrawals in a month
+D) 5 withdrawals in a month
+
+Answer: B) 4 withdrawals in a month
+
+Q38. If a term loan repayment is not made, after how many days is it typically considered overdue
+
+A) 2-3 days
+B) 3-5 days
+C) 5-7 days
+D) 10-15 days
+
+Answer: A) 2-3 days
+
+Q39. A term loan due date is 23-04-2023. It becomes overdue on
+
+A) 45039
+B) 45040
+C) 45041
+D) 45046
+
+Answer: B) 45040
+
+Q40. Customer has asked not to call between 10:00 AM and 11:00 AM. When will you call the customer
+
+A) 0.4375
+B) 0.4479166666666667
+C) 0.4583333333333333
+D) 0.041666666666666664
+
+Answer: C) 0.4583333333333333
+
+Questions 41–50
+Q41. The right to retainer means: i. The expenses incurred during the course of agency ii. Any sum due to the agent as remuneration iii. Sum due for other charges provided
+
+A) (i), (ii) and (iii) are correct
+B) (ii) and (iii) are correct
+C) (i) and (ii) are correct
+D) Only (i) is correct
+
+Answer: A) (i), (ii) and (iii) are correct
+
+Q42. Recovery staff members should schedule the collection efforts
+
+A) When the borrower has defaulted the payment
+B) When the borrower has raised a dispute
+C) When the borrower is bankrupt
+D) Both (b) and (c)
+
+Answer: A) When the borrower has defaulted the payment
+
+Q43. Which of the following document has been presently excluded from the list of Officially Valid Document (OVD) as per RBI recent guidelines
+
+A) PAN Card
+B) Proof of Aadhaar Card
+C) NAREGA Card
+D) Passport
+
+Answer: A) PAN Card
+
+Q44. Hypothecation agreement in respect of a car loan is executed by the borrower on 15.04.2021 and thereafter the document is renewed by execution/signing of Acknowledgement of Debt by the borrower on 29.02.2024. The validity of the document in the instant case will be extended up to
+
+A) 01.03.2027
+B) 27.02.2027
+C) 02.03.2027
+D) 28.02.2027
+
+Answer: D) 28.02.2027
+
+Q45. If the borrower refuses to pay the dues, it is important to inform
+
+A) Borrower's neighbour
+B) Bank and the supervisor to whom DRA is attached
+C) Borrower's friends
+D) Borrower's relatives
+
+Answer: B) Bank and the supervisor to whom DRA is attached
+
+Q46. Some banks may offer higher EMIs in the initial years and lower EMIs in later years in case of housing loans. This is known as
+
+A) Down repayment
+B) Step-up repayment
+C) Staggered repayment
+D) Regulated repayment
+
+Answer: C) Staggered repayment
+
+Q47. The Debt Recovery Agent is legally entitled to collect specified receivables from debtors on behalf of the principal in terms of
+
+A) Implied Authority
+B) Loan Agreement and Debt Collection Agency Agreement
+C) Indian Contract Act
+D) Oral Agreement
+
+Answer: B) Loan Agreement and Debt Collection Agency Agreement
+
+Q48. In the recent past, how many Nationalised Banks have merged with other Nationalised Banks mainly on account of financial stability norms
+
+A) 10
+B) 11
+C) 8
+D) 9
+
+Answer: A) 10
+
+Q49. A Demand Promissory Note executed on 01.01.2025 will remain valid till
+
+A) 31.12.2037 (12 Years)
+B) 31.12.2028
+C) 01.01.2028
+D) 31.12.2027
+
+Answer: D) 31.12.2027
+
+Q50. A loan of ₹9,00,000 has been granted under Pradhan Mantri Mudra Yojana. In which category of the scheme does this loan fall
+
+A) Shishu
+B) Kishore
+C) Tarun
+D) None of the above
+
+Answer: C) Tarun

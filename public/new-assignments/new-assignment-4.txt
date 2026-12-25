@@ -23,7 +23,7 @@ B) In consultation with some banks and financial institutions
 C) In consultation with all banks and financial institutions
 D) In consultation with (a) and (b) only
 
-Answer: C) In consultation with all banks and financial institutions
+Answer: D) In consultation with (a) and (b) only
 
 Q4. Out of the following, banks do not issue cheque book to
 
@@ -41,7 +41,7 @@ B) Pledge
 C) Lien
 D) Hypothecation
 
-Answer: D) Hypothecation
+Answer: A) Mortgage
 
 Q6. Effective recovery may be impacted on account of
 
@@ -239,7 +239,7 @@ B) Warning the customer
 C) Repossession of the security
 D) Initiating Legal Action
 
-Answer: D) Initiating Legal Action
+Answer: B) Warning the customer
 
 Q28. The various features of UPI 123 facility among others include: (i) Available on feature phone (ii) Functions without internet connection (iii) Works through calling an IVR (Interactive Voice Response) number (iv) Missed call based facility
 
@@ -372,7 +372,7 @@ B) Either Tangible and Intangible Security
 C) Only Tangible Security
 D) Neither Tangible nor Intangible Security
 
-Answer: D) Neither Tangible nor Intangible Security
+Answer: A) Only Intangible Security
 
 Q43. The main components of Indian Financial System include: (i) Financial Institutions (ii) Financial Assets (iii) Financial Services (iv) Financial Markets
 
@@ -408,7 +408,7 @@ B) BBB-
 C) BBB
 D) AAA
 
-Answer: B) BBB-
+Answer: C) BBB
 
 Q47. The limitation period of a document is expiring on 26th January 2025 which is a court holiday on account of Republic Day and the court opens on 27th January 2025. In this case
 

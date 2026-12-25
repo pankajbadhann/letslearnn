@@ -124,7 +124,7 @@ B) If disclosing your identity to family members of borrower becomes necessary
 C) If only minors are present
 D) When either elders or minors are present
 
-Answer: D) When either elders or minors are present
+Answer: C) If only minors are present
 
 Q15. Savings Accounts may contain some restrictions
 
@@ -188,7 +188,7 @@ B) Passes on to the borrower after loan is repaid
 C) Lies with borrower right from day 1 of loan
 D) None of the above
 
-Answer: C) Lies with borrower right from day 1 of loan
+Answer: B) Passes on to the borrower after loan is repaid
 
 Q22. Between you and a defaulting borrower, you are in a more comfortable position than borrower as you have
 
@@ -208,7 +208,7 @@ D) (i), (ii) and (iii)
 
 Answer: B) (ii) only
 
-*Q24. 99# in banking service
+Q24. *99# in banking service
 
 A) Online account opening
 B) Cash deposit facility through ATM
@@ -242,7 +242,7 @@ B) 18 months
 C) 9 months
 D) 36 months
 
-Answer: B) 18 months
+Answer: D) 36 months
 
 Q28. Cash Credit account is considered as NPA when
 
@@ -260,7 +260,7 @@ B) Can; will
 C) Can't; won't
 D) None of the above
 
-Answer: A) Can; won't
+Answer: B) Can; will
 
 Q30. State Cooperative Agriculture and Rural Development Banks (SCARDB) is described as
 
@@ -279,7 +279,7 @@ B) Voter ID Card
 C) Population Survey Certificate
 D) Aadhaar Card
 
-Answer: A) PAN Card
+Answer: C) Population Survey Certificate
 
 Q32. Maximum number of partners required to form LLP
 
@@ -351,7 +351,7 @@ B) ₹20 Lakh & ₹40 Lakh
 C) ₹20 Lakh & ₹45 Lakh
 D) ₹25 Lakh & ₹45 Lakh
 
-Answer: A) ₹25 Lakh & ₹40 Lakh
+Answer: D) ₹25 Lakh & ₹45 Lakh
 
 Q40. Which of the following is not a valid ID proof
 

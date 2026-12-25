@@ -9,7 +9,7 @@ B) (i), (ii), (iii) are correct
 C) (i) and (ii) only
 D) (ii) and (iii) only
 
-Answer: B) (i), (ii), (iii) are correct
+Answer: C) (i) and (ii) only
 
 Q2. Mr. A, a DRA who is very systematic in his work, during his calls he ensures to recap his discussion with customers. A's actions can be classified as:
 
@@ -45,7 +45,7 @@ B) DRA, Bank and Bank borrower
 C) DRA, Bank and only Defaulter Borrower
 D) DRA, Bank and All customers of Bank
 
-Answer: B) DRA, Bank and Bank borrower
+Answer: A) DRA and the Bank
 
 Q6. The retail loan account is classified as NPA, if: i. Principal is in default for more than 90 days ii. Interest is in default for more than 90 days iii. Principal or interest default for one month
 
@@ -252,7 +252,7 @@ B) You feel that it is convenient for you to visit him outside these hours
 C) You feel that it is convenient for the customer family to visit him outside these hours
 D) None of the above
 
-Answer: D) None of the above
+Answer: A) You feel that due to the nature of his employment (e.g. working in shift), customer is available outside these hours
 
 Q29. Overdraft facility is a
 

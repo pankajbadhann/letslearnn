@@ -6,7 +6,7 @@ B) (i), (ii), (iii) are correct
 C) (i) and (ii) only
 D) (ii) and (iii) only
 
-Answer: B) (i), (ii), (iii) are correct
+Answer: C) (i) and (ii) only
 
 Q2. Mr. A, a DRA who is very systematic in his work, during his calls he ensures to recap his discussion with customers. A's actions can be classified as
 
@@ -521,7 +521,7 @@ B) Banks charge higher interest rates and higher margins for mortgage loans
 C) Home loans attract lower interest rates and margins
 D) Mortgages
 
-Answer: A) Customer mortgages residential/commercial property to obtain funds for business, education or other expenses whereas home loan is for purchase/construction of a residential house
+Answer: D) Mortgages
 
 Q59. Loans can be made against collateral of shares and bonds
 
@@ -566,7 +566,7 @@ B) In consultation with some banks and financial institutions
 C) In consultation with all banks and financial institutions
 D) In consultation with (a) and (b) only
 
-Answer: C) In consultation with all banks and financial institutions
+Answer: D) In consultation with (a) and (b) only
 
 Q64. Out of the following, banks do not issue cheque book to
 
@@ -584,7 +584,7 @@ B) Pledge
 C) Lien
 D) Hypothecation
 
-Answer: D) Hypothecation
+Answer: A) Mortgage
 
 Q66. Effective recovery may be impacted on account of
 
@@ -810,7 +810,7 @@ B) 12 months
 C) 18 months
 D) 24 months
 
-Answer: B) 12 months
+Answer: C) 18 months
 
 Q91. In hypothecation, the rights of the assets are with
 

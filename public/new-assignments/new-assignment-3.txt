@@ -208,7 +208,7 @@ D) Financial Markets
 
 Answer: C) Financial Assistance
 
-*Q24. 99# is used for
+Q24. *99# is used for
 
 A) Transaction through missed call
 B) Transaction through USSD platform
@@ -242,7 +242,7 @@ B) Only (iii)
 C) Both (i) and (iii)
 D) Only (i)
 
-Answer: No fully correct option is provided. The correct statements are (i) and (ii).
+Answer: A) Only (ii)
 
 Q28. What are the collaterals demanded by bank branches facilitating loans under Mudra Scheme
 
@@ -279,7 +279,7 @@ B) Marked as uncollectible
 C) Marked as receivables
 D) Marked as bad debts
 
-Answer: A) Completely written off
+Answer: B) Marked as uncollectible
 
 Q32. A 16-year-old minor opened a loan account showing age as 20 years. The loan was guaranteed by Mr. A. The loan defaults and the bank discovers the borrower is a minor. What will the bank do in this scenario
 
@@ -288,7 +288,7 @@ B) File a case
 C) The loan will be void as borrower is a minor
 D) None of the above
 
-Answer: A) Recover from guarantor
+Answer: C) The loan will be void as borrower is a minor
 
 Q33. The process of putting together all loans of a customer into one account is
 
@@ -306,7 +306,7 @@ B) (i) and (ii) are correct
 C) Only (ii) is correct
 D) (i), (ii) and (iii) are correct
 
-Answer: B) (i) and (ii) are correct
+Answer: C) Only (ii) is correct
 
 Q35. Overdraft is which type of facility
 
@@ -342,7 +342,7 @@ B) 3-5 days
 C) 5-7 days
 D) 10-15 days
 
-Answer: A) 2-3 days
+Answer: B) 3-5 days
 
 Q39. A term loan due date is 23-04-2023. It becomes overdue on
 
@@ -370,7 +370,7 @@ B) (ii) and (iii) are correct
 C) (i) and (ii) are correct
 D) Only (i) is correct
 
-Answer: A) (i), (ii) and (iii) are correct
+Answer: C) (i) and (ii) are correct
 
 Q42. Recovery staff members should schedule the collection efforts
 
@@ -397,7 +397,7 @@ B) 27.02.2027
 C) 02.03.2027
 D) 28.02.2027
 
-Answer: D) 28.02.2027
+Answer: B) 27.02.2027
 
 Q45. If the borrower refuses to pay the dues, it is important to inform
 
@@ -415,7 +415,7 @@ B) Step-up repayment
 C) Staggered repayment
 D) Regulated repayment
 
-Answer: C) Staggered repayment
+Answer: B) Step-up repayment
 
 Q47. The Debt Recovery Agent is legally entitled to collect specified receivables from debtors on behalf of the principal in terms of
 
@@ -433,7 +433,7 @@ B) 11
 C) 8
 D) 9
 
-Answer: A) 10
+Answer: D) 9
 
 Q49. A Demand Promissory Note executed on 01.01.2025 will remain valid till
 
